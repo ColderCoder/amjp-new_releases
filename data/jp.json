@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:00:30.769Z",
+  "generatedAt": "2026-11-29T08:00:30.172Z",
   "source": "https://music.apple.com/jp/room/6839813438?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6839813438?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2756,6 +2756,89 @@
       "tagline": null
     },
     {
+      "id": "6822704484",
+      "title": "Girls Like Me",
+      "artist": "Ling Hussle",
+      "url": "https://music.apple.com/jp/album/girls-like-me/6822704484?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/3d/92/553d923e-10c0-2f8e-d979-710fb4abc346/0.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-27",
+      "trackCount": 15,
+      "kind": "album",
+      "genres": [
+        "R&B/Soul",
+        "Music",
+        "Singer/Songwriter"
+      ],
+      "tagline": "New Album"
+    },
+    {
+      "id": "6822968554",
+      "title": "ACÚSTICO FAR FROM ALASKA (Ao Vivo)",
+      "artist": "Far From Alaska",
+      "url": "https://music.apple.com/jp/album/ac%C3%BAstico-far-from-alaska-ao-vivo/6822968554?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/3a/9b/6f3a9bc6-62d3-f540-a6e1-71a08530141c/0.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-27",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6823201317",
+      "title": "ROBOT TRISTE : Partie 1",
+      "artist": "Vin's",
+      "url": "https://music.apple.com/jp/album/robot-triste-partie-1/6823201317?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/54/92/61549274-c982-167c-c4f3-f79d0a2e10b1/cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-27",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6823296105",
+      "title": "Deja Vu - EP",
+      "artist": "Sarkodie",
+      "url": "https://music.apple.com/jp/album/deja-vu-ep/6823296105?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/26/f2/ad26f20a-6d50-0d42-fe52-f5b9bc7c25e7/823375538745_Cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-27",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Afrobeats",
+        "Music",
+        "African"
+      ],
+      "tagline": "New EP"
+    },
+    {
+      "id": "6823559448",
+      "title": "Zeichen der Bildschirmzeit",
+      "artist": "Tinguely dä Chnächt & Kwest",
+      "url": "https://music.apple.com/jp/album/zeichen-der-bildschirmzeit/6823559448?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/7a/f0/157af073-e51a-55f3-3fc8-fead39e19300/cover_4062851367202.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-27",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6836946746",
       "title": "Vencedor (Remasterizado 2026)",
       "artist": "Valentín Elizalde",
@@ -4518,90 +4601,6 @@
         "Dance",
         "Music",
         "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833420403",
-      "title": "Rapstar 2026 Roots Stage",
-      "artist": "Various Artists",
-      "url": "https://music.apple.com/jp/album/rapstar-2026-roots-stage/6833420403?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/a1/35/21a13522-e63e-d4e5-f947-d8f7d8bf75db/4550796563334_cover.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-22",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6824377444",
-      "title": "ASHES II ASHES",
-      "artist": "YAMAKEN",
-      "url": "https://music.apple.com/jp/album/ashes-ii-ashes/6824377444?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/48/c7/2248c7bb-8efb-52a3-a32e-3d358bb2b92c/4526180781431.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-22",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838037386",
-      "title": "O.M: Operation Mole (Original Soundtrack)",
-      "artist": "Sai Abhyankkar",
-      "url": "https://music.apple.com/jp/album/o-m-operation-mole-original-soundtrack/6838037386?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/84/02/98840215-a100-f63e-5e43-148363a8e948/1200220534807.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-22",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Tamil",
-        "Music",
-        "Indian",
-        "Regional Indian",
-        "Soundtrack"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6828426180",
-      "title": "Nuits Blanches (Bande originale de la série télévisée)",
-      "artist": "Francois de Meyer",
-      "url": "https://music.apple.com/jp/album/nuits-blanches-bande-originale-de-la-s%C3%A9rie-t%C3%A9l%C3%A9vis%C3%A9e/6828426180?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/34/4a/62344a98-cc2e-fef4-a333-8fe24d98964a/3663729484185_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-22",
-      "trackCount": 15,
-      "kind": "album",
-      "genres": [
-        "TV Soundtrack",
-        "Music",
-        "Soundtrack"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6829264641",
-      "title": "L.S.E.D - Lomba Sihir Electronic Division (Vol. 1) - EP",
-      "artist": "Lomba Sihir",
-      "url": "https://music.apple.com/jp/album/l-s-e-d-lomba-sihir-electronic-division-vol-1-ep/6829264641?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/58/6f/99586fdc-a40b-ba51-121e-7a5d76186707/26UM1IM39150.rgb.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-22",
-      "trackCount": 3,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
       ],
       "tagline": null
     },
