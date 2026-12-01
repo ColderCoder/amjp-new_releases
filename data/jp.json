@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:00:32.139Z",
+  "generatedAt": "2026-12-01T08:00:30.910Z",
   "source": "https://music.apple.com/jp/room/6839813438?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6839813438?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2990,6 +2990,126 @@
       "tagline": null
     },
     {
+      "id": "6824983522",
+      "title": "Missa Pro Defunctis",
+      "artist": "Massimo Palombella & Schola Cantorum Venerandae Fabricae",
+      "url": "https://music.apple.com/jp/album/missa-pro-defunctis/6824983522?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ce/e6/c2cee675-3c0c-64cc-ee35-ec5724d1310f/26UM1IM30488.rgb.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-27",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "Classical",
+        "Music",
+        "Renaissance",
+        "Sacred",
+        "Choral"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6825414862",
+      "title": "Winterreise",
+      "artist": "Erdmöbel",
+      "url": "https://music.apple.com/jp/album/winterreise/6825414862?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/96/49/709649f0-be09-5634-6de2-6ad85b779ab8/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-27",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Indie Pop",
+        "Music",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6825795478",
+      "title": "From Silence",
+      "artist": "Guillaume Perret",
+      "url": "https://music.apple.com/jp/album/from-silence/6825795478?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/df/8a/04df8a76-a43b-17aa-c74d-a2db922a6120/3760452690088_cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-27",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Jazz",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6825817260",
+      "title": "Alpensinfonie",
+      "artist": "Heimweh",
+      "url": "https://music.apple.com/jp/album/alpensinfonie/6825817260?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/7e/6f/f77e6f73-c028-e759-8998-11c76e1af8dc/cover_4062851369954.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-27",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6826023539",
+      "title": "Opus 6 for Solo Piano",
+      "artist": "Resonance",
+      "url": "https://music.apple.com/jp/album/opus-6-for-solo-piano/6826023539?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/d6/9f/b5d69f37-e3a2-aa53-f7da-5a4452da7283/7892695824596.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-27",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Classical Crossover",
+        "Music",
+        "Classical",
+        "Piano"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6826162177",
+      "title": "Rue André Bréchet",
+      "artist": "Leto",
+      "url": "https://music.apple.com/jp/album/rue-andr%C3%A9-br%C3%A9chet/6826162177?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/00/7b/98007bfa-9d53-5a1d-55e0-9c1b98fb1947/cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-27",
+      "trackCount": 25,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6826164318",
+      "title": "Comin' Home for Christmas",
+      "artist": "Dick Brave",
+      "url": "https://music.apple.com/jp/album/comin-home-for-christmas/6826164318?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/9a/a3/dc9aa33b-8ca0-5cc5-460b-1f14a23de5fa/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-27",
+      "trackCount": 16,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Holiday",
+        "Christmas: Pop"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6836946746",
       "title": "Vencedor (Remasterizado 2026)",
       "artist": "Valentín Elizalde",
@@ -3290,6 +3410,39 @@
         "Rock y Alternativo"
       ],
       "tagline": null
+    },
+    {
+      "id": "6825436929",
+      "title": "plusjamaisp0vre - EP",
+      "artist": "Keman",
+      "url": "https://music.apple.com/jp/album/plusjamaisp0vre-ep/6825436929?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/69/e1/d969e1da-a6fd-b759-6aa4-450d3976213a/26SYMIM36764.rgb.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-26",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6825479023",
+      "title": "May '91 - EP",
+      "artist": "cityboymoe",
+      "url": "https://music.apple.com/jp/album/may-91-ep/6825479023?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/be/f9/a5bef9f5-0bc1-aa79-7c19-7a8c7c1b5a2f/808391411531.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-26",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop",
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "tagline": "New EP"
     },
     {
       "id": "6826973471",
@@ -4457,156 +4610,6 @@
       "genres": [
         "Rock",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6830439064",
-      "title": "Promise of Wizard the Stage Flowers for You, Magic for the Sky Part1",
-      "artist": "Promise of wizard THE STAGE company",
-      "url": "https://music.apple.com/jp/album/promise-of-wizard-the-stage-flowers-for-you-magic/6830439064?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/38/3e/d1383ea9-b122-e35c-031e-afbf7262f6f3/PA00241293_0_258239_jacket.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-24",
-      "trackCount": 20,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6808597165",
-      "title": "Rainlit Hours - EP",
-      "artist": "Hitori",
-      "url": "https://music.apple.com/jp/album/rainlit-hours-ep/6808597165?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/06/ef/6406efe6-3d2c-b375-d93d-4d6bb1db28b9/5059449449548.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-24",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833255927",
-      "title": "In Search of a Light",
-      "artist": "ZOO-MIN-SHA",
-      "url": "https://music.apple.com/jp/album/in-search-of-a-light/6833255927?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/8f/55/808f55e0-783b-810b-a146-ceeb5032f2ea/4525853904597.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-24",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6828306001",
-      "title": "Love For The Dawn",
-      "artist": "Takuya Imazaki",
-      "url": "https://music.apple.com/jp/album/love-for-the-dawn/6828306001?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/22/fe/c922feda-2987-dfa6-077b-6e3067b10003/4522197170473.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-24",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832594331",
-      "title": "Catarsys",
-      "artist": "Yarge",
-      "url": "https://music.apple.com/jp/album/catarsys/6832594331?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/e8/ef/46e8ef32-c5ac-ef03-753c-4e15154cdd24/711209504052.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-24",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Pop in Spanish",
-        "Music",
-        "Latin"
-      ],
-      "tagline": "New Album"
-    },
-    {
-      "id": "6835660371",
-      "title": "Dune: Spice Wars (Original Video Game Soundtrack)",
-      "artist": "Jesper Kyd",
-      "url": "https://music.apple.com/jp/album/dune-spice-wars-original-video-game-soundtrack/6835660371?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/a7/d3/50a7d376-5d66-3ed9-8e4b-726527fe48d5/196874306567.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-24",
-      "trackCount": 15,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6804843668",
-      "title": "Pretty Without You - EP",
-      "artist": "Kedr Livanskiy",
-      "url": "https://music.apple.com/jp/album/pretty-without-you-ep/6804843668?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/ab/d1/f6abd179-d03a-0ad8-b160-952384ecd47f/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-24",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Electronica",
-        "Music",
-        "Electronic"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6773704672",
-      "title": "Bubblewrapped",
-      "artist": "KinKai",
-      "url": "https://music.apple.com/jp/album/bubblewrapped/6773704672?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/9a/cc/b99accd1-79fe-137c-cefe-233bb127c514/11001.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-24",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music",
-        "Alternative Rap"
-      ],
-      "tagline": "New Album"
-    },
-    {
-      "id": "6822403020",
-      "title": "Lo & Behold",
-      "artist": "Dark Lo",
-      "url": "https://music.apple.com/jp/album/lo-behold/6822403020?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/dd/c7/02ddc70d-e15a-d991-ccf8-6c5abea994fb/885288820126.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-24",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "Rap",
-        "Music",
-        "Hip-Hop/Rap"
       ],
       "tagline": null
     },
