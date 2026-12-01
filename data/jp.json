@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:00:30.910Z",
+  "generatedAt": "2026-12-01T10:00:31.058Z",
   "source": "https://music.apple.com/jp/room/6839813438?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6839813438?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -1473,7 +1473,7 @@
       "artist": "A Joyful Noise & JKriv",
       "url": "https://music.apple.com/jp/album/a-joyful-noise-live-from-public-records/6818471011?l=en-US",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/73/c5/3073c562-cf55-6cde-805f-7c6f90feecfe/4062548141122.png/632x632bb.jpg",
-      "explicit": true,
+      "explicit": false,
       "releaseDate": "2026-11-27",
       "trackCount": 10,
       "kind": "album",
