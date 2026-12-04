@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:00:29.706Z",
+  "generatedAt": "2026-12-04T01:00:31.269Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -220,7 +220,7 @@
         "Alternative",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6820617087",
@@ -318,7 +318,7 @@
         "Alternative",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6827821934",
@@ -508,7 +508,7 @@
         "Country",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Live Album"
     },
     {
       "id": "6827321495",
@@ -1057,6 +1057,23 @@
       "genres": [
         "Country",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6837399431",
+      "title": "SE DEBE TOMAR",
+      "artist": "Jesús Durán",
+      "url": "https://music.apple.com/jp/album/se-debe-tomar/6837399431?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/4a/c1/904ac164-e264-eea4-3f66-c5293c1147db/26UM1IM50096.rgb.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Música Mexicana",
+        "Music",
+        "Latin"
       ],
       "tagline": null
     },
@@ -1900,7 +1917,7 @@
     {
       "id": "6834221479",
       "title": "Miss 101 Mixtape",
-      "artist": "NATHALIA",
+      "artist": "Nathalia",
       "url": "https://music.apple.com/jp/album/miss-101-mixtape/6834221479?l=en-US",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/0f/2e/660f2e4a-1f5e-ad08-880f-f8c689447ba5/26UM1IM16863.rgb.jpg/632x632bb.jpg",
       "explicit": true,
@@ -3188,42 +3205,6 @@
       "tagline": null
     },
     {
-      "id": "6820001696",
-      "title": "Winterhauch",
-      "artist": "Café del Mundo",
-      "url": "https://music.apple.com/jp/album/winterhauch/6820001696?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/ac/b5/c3acb57a-4ec4-86a7-6598-942023f771e0/196874857953.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Classical Crossover",
-        "Music",
-        "Classical",
-        "Guitar",
-        "Holiday",
-        "Christmas: Classical"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838805433",
-      "title": "Musica per alberghi",
-      "artist": "Colapesce",
-      "url": "https://music.apple.com/jp/album/musica-per-alberghi/6838805433?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/ad/8c/27ad8c8c-782a-2143-6910-88dd88d2c073/196875022022.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6834038950",
       "title": "僕の狂ったフェミ彼女 (Soundtrack from the Netflix Film)",
       "artist": "fox capture plan",
@@ -3303,6 +3284,23 @@
       "kind": "album",
       "genres": [
         "Pop in Spanish",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6839391620",
+      "title": "Bragados Y Migajeros En Vivo, Vol. 1",
+      "artist": "Codiciado",
+      "url": "https://music.apple.com/jp/album/bragados-y-migajeros-en-vivo-vol-1/6839391620?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/e7/90/03e79021-7e6d-0047-c135-5e7f033672e6/1200220547388.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-03",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "Música Mexicana",
         "Music",
         "Latin"
       ],
