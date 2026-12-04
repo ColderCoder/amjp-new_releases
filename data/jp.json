@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T23:00:31.433Z",
-  "source": "https://music.apple.com/jp/room/6839813438?l=en-US",
-  "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6839813438?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
+  "generatedAt": "2026-12-04T00:00:29.706Z",
+  "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
+  "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
-  "roomId": "6839813438",
+  "roomId": "6842703413",
   "roomDiscoverySource": "grouping-api",
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
@@ -11,18 +11,101 @@
   "itemCount": 300,
   "items": [
     {
-      "id": "6831304101",
-      "title": "A Room Without Hours",
-      "artist": "Sugar Candy",
-      "url": "https://music.apple.com/jp/album/a-room-without-hours/6831304101?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/0c/4c/3b0c4cde-0971-2a1a-712d-8cd116857464/SCDD-1860.jpg/632x632bb.jpg",
+      "id": "6828241330",
+      "title": "Mingei",
+      "artist": "EVISBEATS, Nagipan",
+      "url": "https://music.apple.com/jp/album/mingei/6828241330?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/09/45/5a0945ed-6dfc-da39-bf7c-80049e0653db/4526180774235.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2027-11-27",
-      "trackCount": 10,
+      "releaseDate": "2026-12-04",
+      "trackCount": 11,
       "kind": "album",
       "genres": [
-        "Worldwide",
+        "Hip-Hop/Rap",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833542950",
+      "title": "Yonakanikikuna! (okazakitaiiku playlist)",
+      "artist": "okazakitaiiku",
+      "url": "https://music.apple.com/jp/album/%E5%A4%9C%E4%B8%AD%E3%81%AB%E8%81%B4%E3%81%8F%E3%81%AA-%E5%B2%A1%E5%B4%8E%E4%BD%93%E8%82%B2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88/6833542950?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/cd/48/4ccd4833-410e-c8ff-0c3c-b08c4d2d4ca1/4547366866681.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6824433934",
+      "title": "Winter, Somewhere - EP",
+      "artist": "Bajune Tobeta",
+      "url": "https://music.apple.com/jp/album/winter-somewhere-ep/6824433934?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/cc/d7/d8ccd7c5-b894-ec32-2f52-4ed42c44641f/4580010329903.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Ambient",
+        "Music",
+        "Electronic"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6812529681",
+      "title": "Endlessly - EP",
+      "artist": "Haruhisa Tanaka",
+      "url": "https://music.apple.com/jp/album/endlessly-ep/6812529681?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/84/01/67840156-3705-efb9-70a5-7de44aee40aa/067003042673.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "Ambient",
+        "Music",
+        "Electronic"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6832484725",
+      "title": "Portal (The Otherside)",
+      "artist": "Balu Brigada",
+      "url": "https://music.apple.com/jp/album/portal-the-otherside/6832484725?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/58/34/7c583433-35da-b0ae-df7a-e497aafcfd3a/1200220460335.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-04",
+      "trackCount": 16,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835270291",
+      "title": "Ace of the Diamond actII -Second Season- Original Soundtrack",
+      "artist": "Hajime Hyakkoku",
+      "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%83%80%E3%82%A4%E3%83%A4%E3%81%AEa-act-second-season-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/6835270291?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/6b/92/786b92b7-7808-e99f-8f46-d586b694d6af/29832.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 32,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music",
+        "Anime"
       ],
       "tagline": null
     },
@@ -89,7 +172,7 @@
         "Music",
         "Ambient"
       ],
-      "tagline": null
+      "tagline": "New Compilation"
     },
     {
       "id": "6836062087",
@@ -187,7 +270,7 @@
         "Music",
         "Ambient"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6807540911",
@@ -203,23 +286,7 @@
         "Alternative",
         "Music"
       ],
-      "tagline": null
-    },
-    {
-      "id": "6832484725",
-      "title": "Portal (The Otherside)",
-      "artist": "Balu Brigada",
-      "url": "https://music.apple.com/jp/album/portal-the-otherside/6832484725?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/58/34/7c583433-35da-b0ae-df7a-e497aafcfd3a/1200220460335.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": null
+      "tagline": "New EP"
     },
     {
       "id": "6804806282",
@@ -235,7 +302,7 @@
         "Alternative",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6810744638",
@@ -407,6 +474,23 @@
         "Hard Rock",
         "Music",
         "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836810706",
+      "title": "Mexa Soul - EP",
+      "artist": "Adriana Ríos",
+      "url": "https://music.apple.com/jp/album/mexa-soul-ep/6836810706?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/1f/f7/4a1ff7ed-2012-25c8-c0cc-d2282689199a/823375612254_Cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Soul",
+        "Music",
+        "R&B/Soul"
       ],
       "tagline": null
     },
@@ -777,6 +861,23 @@
       "tagline": "New Live Album"
     },
     {
+      "id": "6839353994",
+      "title": "Canciones, Amigos Y Borrachera (En Vivo)",
+      "artist": "Grupo 3 Mandos",
+      "url": "https://music.apple.com/jp/album/canciones-amigos-y-borrachera-en-vivo/6839353994?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/32/3d/aa323d85-f982-c73f-e797-fe9859da34e7/26UMGIM26143.rgb.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-04",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Música Mexicana",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6834037280",
       "title": "Grupo Bryndis, Vol.1 (En Vivo Desde El Auditorio Nacional) - EP",
       "artist": "Grupo Bryndis",
@@ -1092,6 +1193,23 @@
       "tagline": null
     },
     {
+      "id": "6837531089",
+      "title": "Nueva Era (Edición Deluxe)",
+      "artist": "Los Rojos",
+      "url": "https://music.apple.com/jp/album/nueva-era-edici%C3%B3n-deluxe/6837531089?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/94/ea/3194eac0-25b4-7c79-0f27-d5281d15b075/26UM1IM48903.rgb.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Música Mexicana",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6829819025",
       "title": "Cicada - EP",
       "artist": "Maisy Owen",
@@ -1345,6 +1463,22 @@
       "tagline": null
     },
     {
+      "id": "6829839283",
+      "title": "Replay",
+      "artist": "Pinguini Tattici Nucleari",
+      "url": "https://music.apple.com/jp/album/replay/6829839283?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/bd/e3/42bde34a-1943-b381-20aa-7e5258af8b74/196874852101.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6831326289",
       "title": "The Moon's Pale Tether - EP",
       "artist": "Piscean Daydreams",
@@ -1392,7 +1526,7 @@
         "Music",
         "Rock"
       ],
-      "tagline": null
+      "tagline": "New EP"
     },
     {
       "id": "6822413007",
@@ -2609,6 +2743,22 @@
       "tagline": null
     },
     {
+      "id": "6838294898",
+      "title": "Rien à prouver",
+      "artist": "Jul",
+      "url": "https://music.apple.com/jp/album/rien-%C3%A0-prouver/6838294898?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/bf/59/66bf5991-c76c-bdd7-68cd-0debc406e714/cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-04",
+      "trackCount": 23,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": "New Album"
+    },
+    {
       "id": "6794885295",
       "title": "Velferdsstaten",
       "artist": "NedoverBakke",
@@ -2956,6 +3106,22 @@
       "tagline": null
     },
     {
+      "id": "6828018449",
+      "title": "I nostri muri le montagne",
+      "artist": "SANTI FRANCESI",
+      "url": "https://music.apple.com/jp/album/i-nostri-muri-le-montagne/6828018449?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/96/44/2b96444c-c28e-62ad-b310-0205eeba786d/196874940440.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6810208103",
       "title": "Hôtel du Désir",
       "artist": "NAVA",
@@ -3058,617 +3224,19 @@
       "tagline": null
     },
     {
-      "id": "6828919818",
-      "title": "Inga 80 (Live)",
-      "artist": "Inga Rumpf",
-      "url": "https://music.apple.com/jp/album/inga-80-live/6828919818?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/1e/fa/cb1efa65-909a-7be0-8c55-a3b0c3fc43f7/cover.jpg/632x632bb.jpg",
+      "id": "6834038950",
+      "title": "僕の狂ったフェミ彼女 (Soundtrack from the Netflix Film)",
+      "artist": "fox capture plan",
+      "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AE%E7%8B%82%E3%81%A3%E3%81%9F%E3%83%95%E3%82%A7%E3%83%9F%E5%BD%BC%E5%A5%B3-soundtrack-from-the-netflix-film/6834038950?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/3f/91/293f91e6-5600-16cb-43e3-a0fbd080146f/810236330990.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 16,
+      "releaseDate": "2026-12-03",
+      "trackCount": 25,
       "kind": "album",
       "genres": [
-        "Rock",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836795113",
-      "title": "Radio Dos Santos",
-      "artist": "Vaz Tè",
-      "url": "https://music.apple.com/jp/album/radio-dos-santos/6836795113?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/78/26/977826da-dc79-e715-e266-6d61b5d1f264/196875013488.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6811904640",
-      "title": "NEMESIS",
-      "artist": "ENNI",
-      "url": "https://music.apple.com/jp/album/nemesis/6811904640?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/d3/8b/b6d38b05-e828-4c23-e310-70a50c416c9d/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836714380",
-      "title": "1 (feat. BAKAN)",
-      "artist": "KAVAK",
-      "url": "https://music.apple.com/jp/album/1-feat-bakan/6836714380?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/bd/42/5ebd4265-c646-537f-1810-e4690d2abe74/711641373421.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "Rap",
+        "Original Score",
         "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6819483612",
-      "title": "Fly",
-      "artist": "Sour Worm",
-      "url": "https://music.apple.com/jp/album/fly/6819483612?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/35/74/b1357402-3544-74cd-f691-7bfb99fc6188/cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Alternative Folk",
-        "Music",
-        "Singer/Songwriter"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6818301752",
-      "title": "nowhere else to be",
-      "artist": "nowhere else to be",
-      "url": "https://music.apple.com/jp/album/nowhere-else-to-be/6818301752?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/b7/0d/b1b70da2-0e6e-dba6-4860-2559b4c8bf9d/885288626209.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 15,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839331168",
-      "title": "Desvelados En Vivo, Vol. 2 (En Vivo)",
-      "artist": "Los Parras",
-      "url": "https://music.apple.com/jp/album/desvelados-en-vivo-vol-2-en-vivo/6839331168?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/fd/8a/5afd8a7c-cadf-f7dc-cd0d-e31885eb5ac3/711641370086.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Música Mexicana",
-        "Music",
-        "Latin"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6827527480",
-      "title": "tusen fåglar över city",
-      "artist": "Matilda Augustine",
-      "url": "https://music.apple.com/jp/album/tusen-f%C3%A5glar-%C3%B6ver-city/6827527480?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/4d/8a/034d8a32-3db3-72bd-98d1-4ddbb0f2685a/7333596578183.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Singer/Songwriter",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6830812216",
-      "title": "EN ATTENDANT LES VRAIES CHOSES",
-      "artist": "Krono",
-      "url": "https://music.apple.com/jp/album/en-attendant-les-vraies-choses/6830812216?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/73/67/5673679c-cdf4-9f78-2225-514d09a8450e/cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836873500",
-      "title": "Les Histoires",
-      "artist": "EMA",
-      "url": "https://music.apple.com/jp/album/les-histoires/6836873500?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/09/30/61093039-8115-ef9b-b667-2f089678b12b/196874858561.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6806323527",
-      "title": "WHAM! 10 Days in China - The Live EP - EP",
-      "artist": "Wham!",
-      "url": "https://music.apple.com/jp/album/wham-10-days-in-china-the-live-ep-ep/6806323527?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/d8/82/9dd882f9-154c-74fe-a689-0e809c56f644/196874733516.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": "New EP"
-    },
-    {
-      "id": "6836766427",
-      "title": "B-Sides & Rarities",
-      "artist": "5 Seconds of Summer",
-      "url": "https://music.apple.com/jp/album/b-sides-rarities/6836766427?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/8a/5c/9b8a5c49-3699-1cb8-d003-9a63fdeb3c16/26UM1IM46160.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 22,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838382138",
-      "title": "Den Värdelösa Huvudfotingen",
-      "artist": "Albert Nobody",
-      "url": "https://music.apple.com/jp/album/den-v%C3%A4rdel%C3%B6sa-huvudfotingen/6838382138?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/2f/77/092f7784-5063-3fa1-edc8-4fdf6b6fc17f/artwork.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music",
-        "Folk"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6824570461",
-      "title": "Winter Sessions Saint-Moritz",
-      "artist": "Buddha Bar",
-      "url": "https://music.apple.com/jp/album/winter-sessions-saint-moritz/6824570461?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/5e/79/da5e794a-7499-6d38-7130-265001904eb1/3596975202190_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 29,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837237898",
-      "title": "Waiting For Your Love",
-      "artist": "Michael Boothman",
-      "url": "https://music.apple.com/jp/album/waiting-for-your-love/6837237898?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/ed/58/67ed58b0-975a-9964-02a3-40eeee6626be/5060571364616_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Funk",
-        "Music",
-        "R&B/Soul",
-        "Soul"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837330975",
-      "title": "BABAIT",
-      "artist": "KAY BE",
-      "url": "https://music.apple.com/jp/album/babait/6837330975?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/98/33/f8983370-88d4-d627-92f8-e6e53f118d03/711641288947.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Alternative Rap",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837330963",
-      "title": "Christmas Carols",
-      "artist": "Sankt Annæ Pigekor, Anne-Terese Sales, Copenhagen Girls' Choir & Benjamin Britten",
-      "url": "https://music.apple.com/jp/album/christmas-carols/6837330963?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/93/c1/fb93c142-92e5-055c-618b-24f164d85bb6/cover_4068992990910.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 20,
-      "kind": "album",
-      "genres": [
-        "Christmas",
-        "Music",
-        "Holiday"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836683247",
-      "title": "The lost highway",
-      "artist": "Audio Club",
-      "url": "https://music.apple.com/jp/album/the-lost-highway/6836683247?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/3b/b8/8a3bb88e-74ed-de23-9493-b77044e3774d/823375610489_Cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Indie Rock",
-        "Music",
-        "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832150961",
-      "title": "Valonpilkahduksia - EP",
-      "artist": "Eereka",
-      "url": "https://music.apple.com/jp/album/valonpilkahduksia-ep/6832150961?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/d2/e3/33d2e3b1-4162-3f15-ca36-67fb5d3657ae/artwork.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music",
-        "Holiday"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836375442",
-      "title": "Мед",
-      "artist": "KRYLATA & Gorim!",
-      "url": "https://music.apple.com/jp/album/%D0%BC%D0%B5%D0%B4/6836375442?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/7b/c0/f67bc05f-51d8-b863-8ccf-f015b12c5b9f/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Indie Pop",
-        "Music",
-        "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6817833466",
-      "title": "Markab (Habibi Funk 037)",
-      "artist": "Kazdoura",
-      "url": "https://music.apple.com/jp/album/markab-habibi-funk-037/6817833466?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/9a/b3/fe9ab34d-b775-d0d0-d610-87c72b3f44e3/840054916724.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Psychedelic",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836808395",
-      "title": "Women Deserve Rage - Live in Tbilissi 2026",
-      "artist": "Imany",
-      "url": "https://music.apple.com/jp/album/women-deserve-rage-live-in-tbilissi-2026/6836808395?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/1b/06/ae1b0691-9ed5-6cd0-c085-7bb3f69f5dd0/26UM1IM49629.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6829756989",
-      "title": "Suicide Disco Vol. 3",
-      "artist": "Years Of Denial",
-      "url": "https://music.apple.com/jp/album/suicide-disco-vol-3/6829756989?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/95/16/0f951648-107b-ab25-587d-fd89ed6fd3ec/4070209017228_3000.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music",
-        "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835344697",
-      "title": "KIDDO",
-      "artist": "ange",
-      "url": "https://music.apple.com/jp/album/kiddo/6835344697?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/df/71/44df7120-e9f8-e5ae-0cf6-4d11e073bf9f/196874932520.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6831409307",
-      "title": "Comfort Zone Vol 1 - EP",
-      "artist": "Boj",
-      "url": "https://music.apple.com/jp/album/comfort-zone-vol-1-ep/6831409307?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/42/eb/f842eb00-13cf-1e14-6441-58b9c439ec2a/8721639600240.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Afrobeats",
-        "Music",
-        "African"
-      ],
-      "tagline": "New EP"
-    },
-    {
-      "id": "6817029855",
-      "title": "Crossing Borders 2",
-      "artist": "La Serenissima & Adrian Chandler",
-      "url": "https://music.apple.com/jp/album/crossing-borders-2/6817029855?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/c0/7c/0fc07c07-a6aa-720f-6134-52aaaf371ce7/635212102329.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 28,
-      "kind": "album",
-      "genres": [
-        "Classical",
-        "Music",
-        "Orchestral",
-        "Baroque Era"
-      ],
-      "tagline": "New Album"
-    },
-    {
-      "id": "6833909910",
-      "title": "Mevlânâ'dan Gönüllere - EP",
-      "artist": "Aylin Şengün Taşçı",
-      "url": "https://music.apple.com/jp/album/mevl%C3%A2n%C3%A2dan-g%C3%B6n%C3%BCllere-ep/6833909910?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/ae/3e/06ae3e8a-d698-72e1-1ef2-859776fea69e/711641140801.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Turkish",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6811977649",
-      "title": "Fifth Quadrant",
-      "artist": "Eric Alexander",
-      "url": "https://music.apple.com/jp/album/fifth-quadrant/6811977649?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/3a/11/633a1171-d519-c9cf-bf27-1affcb28ba0c/885288262049.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Jazz",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838549963",
-      "title": "SäkkiPojat",
-      "artist": "We Talking Guapanese",
-      "url": "https://music.apple.com/jp/album/s%C3%A4kkipojat/6838549963?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/65/aa/4a65aac1-c39e-e8d0-9597-ca7b99485e86/artwork.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835375659",
-      "title": "Azul Profundo",
-      "artist": "Camané",
-      "url": "https://music.apple.com/jp/album/azul-profundo/6835375659?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4e/ac/b04eaca5-9107-30ee-2a44-d40b2f4e9e03/1200220186020.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6822764757",
-      "title": "Messe pour le temps présent, Remixes & Fantaisie",
-      "artist": "Pierre Henry",
-      "url": "https://music.apple.com/jp/album/messe-pour-le-temps-pr%C3%A9sent-remixes-fantaisie/6822764757?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/2d/a2/fc2da2c7-9c77-e726-f89f-349adc7d454f/26UMGIM84552.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 18,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6800336272",
-      "title": "Babylon Falls",
-      "artist": "Mobéy Lola Irizarry",
-      "url": "https://music.apple.com/jp/album/babylon-falls/6800336272?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/56/77/e5567771-4099-895a-67f2-2d02e1fb808c/4062548149067.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-04",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Folk",
-        "Music",
-        "Spoken Word"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6811091861",
-      "title": "Something Greater - EP",
-      "artist": "IFULKI",
-      "url": "https://music.apple.com/jp/album/something-greater-ep/6811091861?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/7b/c6/697bc661-1e80-18a2-ad4f-461d8c69a1bb/5400863215064_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Soul",
-        "Music",
-        "R&B/Soul",
-        "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838320486",
-      "title": "10 ans plus tard (Réédition) - EP",
-      "artist": "Clio",
-      "url": "https://music.apple.com/jp/album/10-ans-plus-tard-r%C3%A9%C3%A9dition-ep/6838320486?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/f0/d8/4df0d872-a734-7be2-dfaa-4e95b50f9f3f/19244.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "French Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6834637938",
-      "title": "Husk Røttene Dine",
-      "artist": "Stive Raymounds",
-      "url": "https://music.apple.com/jp/album/husk-r%C3%B8ttene-dine/6834637938?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/dc/fd/68dcfd85-27cc-5e50-12b1-e76edb00f784/0.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Folk-Rock",
-        "Music",
-        "Singer/Songwriter",
-        "Country"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832644546",
-      "title": "Rosor i snön",
-      "artist": "Vera Vinter",
-      "url": "https://music.apple.com/jp/album/rosor-i-sn%C3%B6n/6832644546?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/ff/91/39ff91c0-b740-2e12-5046-081db7224ef3/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Alternative Folk",
-        "Music",
-        "Singer/Songwriter"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6799142872",
-      "title": "Resurface",
-      "artist": "Turker",
-      "url": "https://music.apple.com/jp/album/resurface/6799142872?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/fb/c6/6bfbc65d-29bd-15af-c6a4-39d98afd5040/00_Cover_Art.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
+        "Soundtrack"
       ],
       "tagline": null
     },
@@ -3757,23 +3325,6 @@
       "tagline": null
     },
     {
-      "id": "6834038950",
-      "title": "僕の狂ったフェミ彼女 (Soundtrack from the Netflix Film)",
-      "artist": "fox capture plan",
-      "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AE%E7%8B%82%E3%81%A3%E3%81%9F%E3%83%95%E3%82%A7%E3%83%9F%E5%BD%BC%E5%A5%B3-soundtrack-from-the-netflix-film/6834038950?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/3f/91/293f91e6-5600-16cb-43e3-a0fbd080146f/810236330990.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-03",
-      "trackCount": 25,
-      "kind": "album",
-      "genres": [
-        "Original Score",
-        "Music",
-        "Soundtrack"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6837518424",
       "title": "La Linea Del Tiempo (Capitulo 1)",
       "artist": "Grupo Maximo Grado",
@@ -3785,6 +3336,23 @@
       "kind": "album",
       "genres": [
         "Música Mexicana",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6830359811",
+      "title": "Hibiscus Girl",
+      "artist": "NISI",
+      "url": "https://music.apple.com/jp/album/hibiscus-girl/6830359811?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/38/f5/6e38f59c-68ae-d98c-3a11-49444a86d18d/1200220403110.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-03",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Pop in Spanish",
         "Music",
         "Latin"
       ],
@@ -3921,50 +3489,33 @@
       "tagline": null
     },
     {
-      "id": "6838387969",
-      "title": "Bodhi Trip",
-      "artist": "Ugo With no H",
-      "url": "https://music.apple.com/jp/album/bodhi-trip/6838387969?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/8f/1c/8f8f1c93-adb3-ce39-9b17-36832d7a7539/823375618904_Cover.jpg/632x632bb.jpg",
+      "id": "6827088470",
+      "title": "CUTIE LAND",
+      "artist": "CUTIE STREET",
+      "url": "https://music.apple.com/jp/album/cutie-land/6827088470?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/d5/2c/4dd52c96-bc10-a908-2209-7cc91af0b6d4/885288824650.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-12-03",
-      "trackCount": 5,
+      "releaseDate": "2026-12-02",
+      "trackCount": 16,
       "kind": "album",
       "genres": [
-        "House",
-        "Music",
-        "Dance"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6820518834",
-      "title": "Joker Remixes - EP",
-      "artist": "PPJ",
-      "url": "https://music.apple.com/jp/album/joker-remixes-ep/6820518834?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/1f/09/811f0962-4bd4-723f-ff1c-1ac6534b8829/3663729478160_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-03",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Electronic",
+        "J-Pop",
         "Music"
       ],
       "tagline": null
     },
     {
-      "id": "6814566840",
-      "title": "si no",
-      "artist": "Dinamarca & emmi",
-      "url": "https://music.apple.com/jp/album/si-no/6814566840?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/97/e1/7097e136-b1ed-2a32-9427-dec278556180/708208050796_cover.jpg/632x632bb.jpg",
+      "id": "6833781978",
+      "title": "Whereabouts?",
+      "artist": "SIRUP",
+      "url": "https://music.apple.com/jp/album/whereabouts/6833781978?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/ff/a0/7dffa021-f35c-0df2-6284-8bb75ab59b17/ANTCD-A0000021590.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-12-03",
+      "releaseDate": "2026-12-02",
       "trackCount": 7,
       "kind": "album",
       "genres": [
-        "Electronic",
+        "R&B/Soul",
         "Music"
       ],
       "tagline": null
@@ -3987,19 +3538,395 @@
       "tagline": null
     },
     {
-      "id": "6831131437",
-      "title": "Exuvia Extended",
-      "artist": "Cage Fight",
-      "url": "https://music.apple.com/jp/album/exuvia-extended/6831131437?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/cd/6d/d2cd6da0-0110-7037-f0ae-1366afeea1b0/5401148014181_cover.jpg/632x632bb.jpg",
+      "id": "6820065608",
+      "title": "ember to ember",
+      "artist": "luvis",
+      "url": "https://music.apple.com/jp/album/ember-to-ember/6820065608?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/2b/ce/592bcee5-14da-9173-4527-2c1ee90aae9a/885288797152.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836719449",
+      "title": "kimiloss (Special Edition)",
+      "artist": "Nogizaka46",
+      "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%83%AD%E3%82%B9-special-edition/6836719449?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/7f/5c/a67f5c8e-20f4-9d49-8bc9-a2fb0c46eb61/4547366870602.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6831446360",
+      "title": "MEGA GOLDEN",
+      "artist": "ONE N' ONLY",
+      "url": "https://music.apple.com/jp/album/mega-golden/6831446360?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/5c/3c/7d5c3c20-79df-faaa-e899-f3bf1d7154d1/26UM1IM44442.rgb.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6831467953",
+      "title": "Echoes - EP",
+      "artist": "Fantastics",
+      "url": "https://music.apple.com/jp/album/echoes-ep/6831467953?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/a5/01/fea501da-77ad-f601-d63b-5b306299a0ca/ticket.uxongaaw.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6832478354",
+      "title": "BIRTH IN BLUE",
+      "artist": "Daoko",
+      "url": "https://music.apple.com/jp/album/birth-in-blue/6832478354?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/68/fc/1268fc8b-c0a6-76a3-d84c-7fe8aadcfd22/4540774650408.jpg/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-12-02",
-      "trackCount": 18,
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833318445",
+      "title": "Miracle",
+      "artist": "Only U",
+      "url": "https://music.apple.com/jp/album/miracle/6833318445?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/c9/f6/52c9f6e9-0ad6-a6e9-04cd-b889b10d7232/4550796541950_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-02",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833451354",
+      "title": "pajama songs",
+      "artist": "Sakura Fujiwara",
+      "url": "https://music.apple.com/jp/album/pajama-songs/6833451354?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/cf/e5/b0cfe5d2-6a32-a9ab-5f44-fa1ed476881a/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6834337966",
+      "title": "死ぬまで騙してあげる",
+      "artist": "甘い暴力",
+      "url": "https://music.apple.com/jp/album/%E6%AD%BB%E3%81%AC%E3%81%BE%E3%81%A7%E9%A8%99%E3%81%97%E3%81%A6%E3%81%82%E3%81%92%E3%82%8B/6834337966?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/a0/9f/36a09ffc-279d-b982-5c25-92c929625d96/CCR-057-0000S.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "J-Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835342476",
+      "title": "Nightmare Syndrome",
+      "artist": "Esupuri",
+      "url": "https://music.apple.com/jp/album/nightmare-syndrome/6835342476?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/e0/cf/62e0cfe9-fcee-d2f1-eea9-1a1fce8f0f00/4547366867251.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Anime",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836198616",
+      "title": "SUNSHINE & MOONLIGHT",
+      "artist": "Casiopea",
+      "url": "https://music.apple.com/jp/album/sunshine-moonlight/6836198616?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/a6/f4/6ea6f451-940e-34fb-89f1-03f50593b4a4/HUCD-10359.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Jazz",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6810987769",
+      "title": "Hundred Birds - EP",
+      "artist": "Magnolian & Karen Aoki",
+      "url": "https://music.apple.com/jp/album/hundred-birds-ep/6810987769?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/63/96/1a639663-2cbc-ee80-a9cb-75677874bbb4/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Indie Pop",
+        "Music",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833719699",
+      "title": "Sonic the Hedgehog Dj Style \"Mosaic\"",
+      "artist": "Tomoya Ohtani, SEGA SOUND TEAM, SEGA GAME MUSIC & SONIC THE HEDGEHOG",
+      "url": "https://music.apple.com/jp/album/sonic-the-hedgehog-dj-style-mosaic/6833719699?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/de/47/bade478b-c466-b678-30d3-42b357dc5190/PA00243077_0_258730_jacket.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 29,
+      "kind": "album",
+      "genres": [
+        "Anime",
+        "Music",
+        "Soundtrack"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6832830854",
+      "title": "Chemical Spark",
+      "artist": "Hakui Koyori",
+      "url": "https://music.apple.com/jp/album/chemical-spark/6832830854?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/de/d7/e2ded777-b31c-afb5-0d65-b2bf3f6bd4bf/ChemicalSpark_tsujo_h1_fix.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833785525",
+      "title": "GENDAI ROCK BAND KAGAKU - EP",
+      "artist": "shukatsu club",
+      "url": "https://music.apple.com/jp/album/gendai-rock-band-kagaku-ep/6833785525?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/90/5a/5e905ad8-2d37-be03-b4cb-e6a62673be8d/4988021873468.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-02",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835345812",
+      "title": "Emerald - EP",
+      "artist": "Hashimero",
+      "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%89-ep/6835345812?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/d0/82/2bd0827d-cbc9-04ea-4bf0-a2812104f020/4547366866780.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Anime",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6831037245",
+      "title": "MEDiCiNEON - EP",
+      "artist": "Nekoze No Navysaison",
+      "url": "https://music.apple.com/jp/album/medicineon-ep/6831037245?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/1b/39/3d1b399d-899e-e13e-6ea3-ecdfbfd05752/885288712230.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833338999",
+      "title": "Through the Night",
+      "artist": "HAGANE",
+      "url": "https://music.apple.com/jp/album/through-the-night/6833338999?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/23/c7/b123c781-0544-74c5-c886-698c58644cd7/PA00244354_0_258868_jacket.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 11,
       "kind": "album",
       "genres": [
         "Metal",
         "Music",
         "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835343769",
+      "title": "SEKAI - EP",
+      "artist": "Lenny code fiction",
+      "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C-ep/6835343769?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/06/a6/8306a6f8-da2f-a475-75de-7a280f7545bd/4547366866674.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833543615",
+      "title": "Schubert: Symphonies No. 1 & No. 3",
+      "artist": "Paavo Järvi & The Deutsche Kammerphilharmonie Bremen",
+      "url": "https://music.apple.com/jp/album/schubert-symphonies-no-1-no-3/6833543615?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/3e/41/b93e4141-54f4-aab7-9b13-9b4550417c47/4547366859720.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Classical",
+        "Music",
+        "Orchestral",
+        "Romantic Era"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6823563355",
+      "title": "MOOOOD",
+      "artist": "GOOD BYE APRIL",
+      "url": "https://music.apple.com/jp/album/mooood/6823563355?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/60/84/e26084a9-a059-842c-15b6-af23723cd676/CRCP-20630.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6817693476",
+      "title": "Dakoku",
+      "artist": "Luciela",
+      "url": "https://music.apple.com/jp/album/%E8%9B%87%E5%93%AD/6817693476?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/cb/eb/7ccbebbc-8b3c-fe9c-edd1-4f70d705780a/885288723793.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833328091",
+      "title": "take me further",
+      "artist": "Shimon Hoshino",
+      "url": "https://music.apple.com/jp/album/take-me-further/6833328091?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/d0/66/b4d06665-b083-c6ac-c38a-7cc87025c20e/4525853906591.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Easy Listening",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833823707",
+      "title": "Kogarashi - EP",
+      "artist": "BLACK BERRY TIMES",
+      "url": "https://music.apple.com/jp/album/kogarashi-ep/6833823707?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/aa/f6/55aaf6ba-7d71-4ef6-56e2-116dda784bfe/bigup14651338.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833363287",
+      "title": "Hey - EP",
+      "artist": "Iga Nana",
+      "url": "https://music.apple.com/jp/album/hey-ep/6833363287?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/44/7b/b0447b95-2014-2cf4-3420-b270ceb17e01/711641229179.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music",
+        "R&B/Soul"
       ],
       "tagline": null
     },
@@ -4021,14 +3948,342 @@
       "tagline": null
     },
     {
-      "id": "6833338999",
-      "title": "Through the Night",
-      "artist": "HAGANE",
-      "url": "https://music.apple.com/jp/album/through-the-night/6833338999?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/23/c7/b123c781-0544-74c5-c886-698c58644cd7/PA00244354_0_258868_jacket.jpg/632x632bb.jpg",
+      "id": "6827794664",
+      "title": "PikaPika Closet",
+      "artist": "Momoko Iwasaki",
+      "url": "https://music.apple.com/jp/album/pikapika-closet/6827794664?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/79/fc/1d79fc02-c7fe-c0ca-58ae-e76f407814da/4525853901497.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6827919085",
+      "title": "untasted - EP",
+      "artist": "tokanoya",
+      "url": "https://music.apple.com/jp/album/untasted-ep/6827919085?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/ba/a3/72baa3d5-58c5-93d7-4a38-2fa38221c76c/4525853902296.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "R&B/Soul",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833730131",
+      "title": "Nekko",
+      "artist": "o_all",
+      "url": "https://music.apple.com/jp/album/nekko/6833730131?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/67/dd/d767dd88-0435-bb36-92f4-f7f19af13dfb/bigup14650731.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6838726471",
+      "title": "Push!! - EP",
+      "artist": "Kaori Maeda",
+      "url": "https://music.apple.com/jp/album/push-ep/6838726471?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/e1/5e/67e15ef3-0797-426d-fef6-7c2a7d9aae23/26UM1IM47797.rgb.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6830127356",
+      "title": "HOME MADE WORKS 3 - EP",
+      "artist": "Gi Gi Giraffe",
+      "url": "https://music.apple.com/jp/album/home-made-works-ep/6830127356?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/9b/5f/c09b5f96-c5cd-344a-c44f-b0b655f3be1a/4500000101432.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6829106672",
+      "title": "Humanoid",
+      "artist": "imanishi",
+      "url": "https://music.apple.com/jp/album/humanoid/6829106672?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/76/af/9776af61-df2d-9587-2b05-c429fc6cfa8e/4550796102953_cover.png/632x632bb.jpg",
       "explicit": false,
       "releaseDate": "2026-12-02",
       "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music",
+        "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833797350",
+      "title": "to be empty - EP",
+      "artist": "usabeni",
+      "url": "https://music.apple.com/jp/album/to-be-empty-ep/6833797350?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/ca/2f/23ca2f28-c4d1-83ff-4252-ad480f6febd0/bigup14650215.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "Electronic",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833338008",
+      "title": "On Associates Songbook Vol. 3 (Memories Version) - EP",
+      "artist": "Lil' Goldwell",
+      "url": "https://music.apple.com/jp/album/on-associates-songbook-vol-3-memories-version-ep/6833338008?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/9f/02/0a9f02e2-107c-aee1-9537-5ca9e9d5b389/PA00244391_0_258772_jacket.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835843813",
+      "title": "Oooka Koota",
+      "artist": "Crazy-K",
+      "url": "https://music.apple.com/jp/album/oooka-koota/6835843813?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a1/3c/41a13c55-f848-9523-75ac-5790f8c76270/4550796748748_cover.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music",
+        "R&B/Soul"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833302554",
+      "title": "Tide",
+      "artist": "Made In Crimson",
+      "url": "https://music.apple.com/jp/album/tide/6833302554?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/32/8c/fb328cf2-3cb5-75c7-5696-911e0e538c40/4550796538066_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-02",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6832927042",
+      "title": "KOUTETSUNOTAIYOU - EP",
+      "artist": "SATSURIKU ROBOT",
+      "url": "https://music.apple.com/jp/album/%E9%8B%BC%E9%89%84%E3%81%AE%E5%A4%AA%E9%99%BD-ep/6832927042?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/9c/62/609c6289-3de7-df54-e861-9531ad1db040/4526180778011.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Metal",
+        "Music",
+        "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833336011",
+      "title": "TOKAI WAKUSEI - EP",
+      "artist": "RUCHKA",
+      "url": "https://music.apple.com/jp/album/tokai-wakusei-ep/6833336011?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/08/58/410858ef-c19d-fd6d-c148-17a66df30710/4525853907697.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music",
+        "J-Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6832840705",
+      "title": "Higher / Circular",
+      "artist": "Shauwow",
+      "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%82%A4%E3%82%A2%E3%83%BC-%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%BC/6832840705?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/a2/e0/c0a2e07b-0027-e5f9-1c12-55b60741bc17/4522197170787.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Electronic",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833837167",
+      "title": "Blue Rose",
+      "artist": "Yuki",
+      "url": "https://music.apple.com/jp/album/blue-rose/6833837167?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/8d/ea/7b8dea1f-e76d-22d1-f5fa-9a0bdcd22dd6/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835332637",
+      "title": "Fuji TV Mokuyou Drama Kyumei Byoto 24 Ji Season6 Original Soundtrack",
+      "artist": "Masahiro Tokuda",
+      "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%E7%B3%BB%E3%83%89%E3%83%A9%E3%83%9E-%E6%95%91%E5%91%BD%E7%97%85%E6%A3%9F24%E6%99%82-%E7%AC%AC6%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/6835332637?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/69/22/b969221c-46af-6590-9932-663d8611fdfa/29830.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 25,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835276221",
+      "title": "Fuji TV Drama PoliticaLupan Original Soundtrack",
+      "artist": "Taisei Iwasaki",
+      "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%E7%B3%BB%E3%83%89%E3%83%A9%E3%83%9E-%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/6835276221?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/06/f5/6c06f545-ec52-2c37-c396-b782755d61dc/29860.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 34,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835309991",
+      "title": "Fuji TV Mokuyou Drama \"Namiurarakani Meotobiyori 2026\" Original Soundtrack",
+      "artist": "Ueda Yoshihei",
+      "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93%E7%B3%BB%E6%9C%A8%E6%9B%9C%E5%8A%87%E5%A0%B4-%E6%B3%A2%E3%81%86%E3%82%89%E3%82%89%E3%81%8B%E3%81%AB-%E3%82%81%E3%81%8A%E3%81%A8%E6%97%A5%E5%92%8C-2026-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/6835309991?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/ad/76/79ad7684-bedb-c748-ebea-5b6514778463/29790.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 22,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836768458",
+      "title": "LiSA BEST -LOUD-",
+      "artist": "LiSA",
+      "url": "https://music.apple.com/jp/album/lisa-best-loud/6836768458?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/76/d3/3e76d345-2b3c-d0b5-2672-55960de8e56e/4547366870701.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 34,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833308829",
+      "title": "KAZUYA KAMENASHI LIVE TOUR 2026 -FROM HERE-",
+      "artist": "Kazuya Kamenashi",
+      "url": "https://music.apple.com/jp/album/kazuya-kamenashi-live-tour-2026-from-here/6833308829?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/05/de/df05deec-7ae7-0c53-b6d9-f779878babb5/4517331102298.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 26,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833411666",
+      "title": "Aooo Live Tour \"RINGRING\" at Zepp Haneda TOKYO",
+      "artist": "Aooo",
+      "url": "https://music.apple.com/jp/album/aooo-live-tour-ringring-at-zepp-haneda-tokyo/6833411666?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/b2/17/a1b2174c-7f1a-353c-85b9-978949aedf27/4547366867558.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-02",
+      "trackCount": 20,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6831131437",
+      "title": "Exuvia Extended",
+      "artist": "Cage Fight",
+      "url": "https://music.apple.com/jp/album/exuvia-extended/6831131437?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/cd/6d/d2cd6da0-0110-7037-f0ae-1366afeea1b0/5401148014181_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-02",
+      "trackCount": 18,
       "kind": "album",
       "genres": [
         "Metal",
@@ -4053,23 +4308,6 @@
         "Christian"
       ],
       "tagline": "New Deluxe Edition"
-    },
-    {
-      "id": "6833719699",
-      "title": "Sonic the Hedgehog Dj Style \"Mosaic\"",
-      "artist": "Tomoya Ohtani, SEGA SOUND TEAM, SEGA GAME MUSIC & SONIC THE HEDGEHOG",
-      "url": "https://music.apple.com/jp/album/sonic-the-hedgehog-dj-style-mosaic/6833719699?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/de/47/bade478b-c466-b678-30d3-42b357dc5190/PA00243077_0_258730_jacket.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-02",
-      "trackCount": 29,
-      "kind": "album",
-      "genres": [
-        "Anime",
-        "Music",
-        "Soundtrack"
-      ],
-      "tagline": null
     },
     {
       "id": "6814827127",
@@ -4156,50 +4394,17 @@
       "tagline": null
     },
     {
-      "id": "6836824646",
-      "title": "EX NIHILO NIHIL",
-      "artist": "Cherry Pie",
-      "url": "https://music.apple.com/jp/album/ex-nihilo-nihil/6836824646?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/d3/2d/0dd32d43-e772-91ac-1d3d-65849707ed91/1200220523436.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-02",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837402390",
-      "title": "NOWA ERA",
-      "artist": "Wiewioor",
-      "url": "https://music.apple.com/jp/album/nowa-era/6837402390?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/4d/c0/e24dc060-cb76-4715-2b01-72838c69fafc/5905802848803.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-02",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Rap",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6830127356",
-      "title": "HOME MADE WORKS 3 - EP",
-      "artist": "Gi Gi Giraffe",
-      "url": "https://music.apple.com/jp/album/home-made-works-ep/6830127356?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/9b/5f/c09b5f96-c5cd-344a-c44f-b0b655f3be1a/4500000101432.jpg/632x632bb.jpg",
+      "id": "6839512011",
+      "title": "Panda Dragon Best Album -Colorful Jewel- (Special Edition)",
+      "artist": "Pandadragon",
+      "url": "https://music.apple.com/jp/album/panda-dragon-best-album-colorful-jewel-special-edition/6839512011?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/7a/aa/947aaa0f-8e4d-9a58-8c8b-52999a796bac/26UM1IM44448.rgb.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-12-02",
-      "trackCount": 6,
+      "releaseDate": "2026-12-01",
+      "trackCount": 18,
       "kind": "album",
       "genres": [
-        "Rock",
+        "J-Pop",
         "Music"
       ],
       "tagline": null
@@ -4289,7 +4494,7 @@
         "Music",
         "Latin"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6838510857",
@@ -4393,88 +4598,66 @@
       "tagline": null
     },
     {
-      "id": "6829218708",
-      "title": "MEMENTO MORI",
-      "artist": "Seeste & The Sound Pollutioners",
-      "url": "https://music.apple.com/jp/album/memento-mori/6829218708?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/e3/67/a9e367cf-8aca-e4fa-15e9-eba9de75736a/7333596671051.jpg/632x632bb.jpg",
+      "id": "6822186663",
+      "title": "Rock & Roll Pretty - EP",
+      "artist": "ME:I",
+      "url": "https://music.apple.com/jp/album/rock-roll-pretty-ep/6822186663?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/a3/0a/77a30a41-d1ef-35f9-5ea7-146c7e89790c/26UM1IM28906.rgb.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-12-01",
-      "trackCount": 9,
+      "releaseDate": "2026-11-30",
+      "trackCount": 4,
       "kind": "album",
       "genres": [
-        "Indie Rock",
-        "Music",
-        "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838406209",
-      "title": "Aina pahempaa - EP",
-      "artist": "RUSTOPORA",
-      "url": "https://music.apple.com/jp/album/aina-pahempaa-ep/6838406209?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/c9/fb/e8c9fbf3-c130-09b9-bd2f-6f8893985a00/artwork.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-01",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Punk",
-        "Music",
-        "Alternative",
-        "Rock",
-        "Metal"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833053205",
-      "title": "Tanssin tuulen tainnoksiin",
-      "artist": "Varmat Päivät",
-      "url": "https://music.apple.com/jp/album/tanssin-tuulen-tainnoksiin/6833053205?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/9e/7a/399e7aba-d938-81e7-8cef-96dcd400b048/artwork.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-01",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Country",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836904321",
-      "title": "På kant med virkeligheden",
-      "artist": "MC Josva",
-      "url": "https://music.apple.com/jp/album/p%C3%A5-kant-med-virkeligheden/6836904321?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/89/fa/5089fad1-0601-85da-d4d3-91c121f2276d/artwork.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-01",
-      "trackCount": 15,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
+        "J-Pop",
         "Music"
       ],
       "tagline": null
     },
     {
-      "id": "6833387647",
-      "title": "Pähkinänsärkijä",
-      "artist": "Pykäri",
-      "url": "https://music.apple.com/jp/album/p%C3%A4hkin%C3%A4ns%C3%A4rkij%C3%A4/6833387647?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/96/be/1a96be01-32a6-390a-980c-53d444e542b0/artwork.jpg/632x632bb.jpg",
+      "id": "6831444962",
+      "title": "Kimini Koishita Shunkan / Cho Zokkon Chu (A+B Edition) - EP",
+      "artist": "NiziIRO Palette",
+      "url": "https://music.apple.com/jp/album/kimini-koishita-shunkan-cho-zokkon-chu-a-b-edition-ep/6831444962?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/8c/c9/f98cc9f0-2c78-7700-297f-04ddd365e0e4/VEATP-46053.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-12-01",
-      "trackCount": 7,
+      "releaseDate": "2026-11-30",
+      "trackCount": 4,
       "kind": "album",
       "genres": [
-        "Pop",
-        "Music",
-        "Holiday"
+        "J-Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "1887467047",
+      "title": "Urban sky+",
+      "artist": "URBANSKY",
+      "url": "https://music.apple.com/jp/album/urban-sky/1887467047?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/9e/b1/229eb192-7478-d0c2-5d0c-deb655481c3c/bigup14374247.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-30",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Electronic",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835296743",
+      "title": "Let's have a blast!",
+      "artist": "Kikunosuke Toya",
+      "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%BC%E3%81%A3%E3%81%A8%E3%82%84%E3%82%8D%E3%81%86%E3%81%9C/6835296743?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/20/82/24208223-4227-0fe9-a275-12fceab5b714/4542696011961.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-30",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "J-Pop",
+        "Music"
       ],
       "tagline": null
     },
@@ -4564,53 +4747,69 @@
       "tagline": null
     },
     {
-      "id": "6836359471",
-      "title": "PLOT TWIST EP",
-      "artist": "Dziwna Wiosna",
-      "url": "https://music.apple.com/jp/album/plot-twist-ep/6836359471?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/bd/55/65bd5560-2e6b-0353-5f97-b68aa71e891b/5905802011894.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-30",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Rock",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838725651",
-      "title": "Jamais dit - Music Monday - EP",
-      "artist": "Ocevne",
-      "url": "https://music.apple.com/jp/album/jamais-dit-music-monday-ep/6838725651?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/48/48/694848b5-0425-d16a-5674-979ed4392299/cover.jpg/632x632bb.jpg",
+      "id": "6833805752",
+      "title": "the infinite farewell",
+      "artist": "the deep sleep",
+      "url": "https://music.apple.com/jp/album/the-infinite-farewell/6833805752?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/9c/44/cb9c4447-e66e-d87a-1e71-742b069fb703/bigup14650223.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-11-30",
-      "trackCount": 5,
+      "releaseDate": "2026-11-29",
+      "trackCount": 11,
       "kind": "album",
       "genres": [
-        "R&B/Soul",
+        "Alternative",
         "Music"
       ],
       "tagline": null
     },
     {
-      "id": "6837439800",
-      "title": "Toxic",
-      "artist": "Tsu Surf",
-      "url": "https://music.apple.com/jp/album/toxic/6837439800?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/70/a2/9870a21d-2eb4-4523-5f30-e63639f72c40/808391417779.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-30",
+      "id": "6833296924",
+      "title": "WHATGARDEN?",
+      "artist": "Lotten follow",
+      "url": "https://music.apple.com/jp/album/whatgarden/6833296924?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/75/a5/4375a5ce-5b4c-2d90-349d-d37b7a1095fc/4500000091214.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-29",
       "trackCount": 10,
       "kind": "album",
       "genres": [
-        "Hip-Hop",
-        "Music",
-        "Hip-Hop/Rap"
+        "Alternative",
+        "Music"
       ],
-      "tagline": "New Album"
+      "tagline": null
+    },
+    {
+      "id": "6833821784",
+      "title": "CULT GERM - EP",
+      "artist": "CULT GERM",
+      "url": "https://music.apple.com/jp/album/cult-germ-ep/6833821784?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1b/33/a11b33ab-1123-dc96-6736-25bf0f704019/bigup14650274.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-29",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833791170",
+      "title": "Hide and Seek Original Soundtrack",
+      "artist": "GaryAshiya, Kohei Shigemori & Gak Sato",
+      "url": "https://music.apple.com/jp/album/hide-and-seek-original-soundtrack/6833791170?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/af/5a/6aaf5a57-822c-9a3c-cd0c-70a60cfc7550/4988021082648.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-11-29",
+      "trackCount": 45,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
     },
     {
       "id": "6835878954",
@@ -4713,188 +4912,6 @@
       "tagline": null
     },
     {
-      "id": "6834767007",
-      "title": "Rum av ljus - EP",
-      "artist": "Pålhed",
-      "url": "https://music.apple.com/jp/album/rum-av-ljus-ep/6834767007?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/d3/ab/4cd3ab0a-fbe6-37b5-2032-5ebd352fb5b5/7333596935818.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-28",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Folk",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6821069828",
-      "title": "Rachmaninoff",
-      "artist": "Mao Fujita, Gewandhausorchester Leipzig & Andris Nelsons",
-      "url": "https://music.apple.com/jp/album/rachmaninoff/6821069828?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/3b/40/5e3b40cc-b9e8-9e71-4bc2-3dbd46a2349e/196874776193.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Classical",
-        "Music",
-        "Piano"
-      ],
-      "tagline": "New Album and Interview"
-    },
-    {
-      "id": "6836122057",
-      "title": "Kiannacore 5 - EP",
-      "artist": "Kianna",
-      "url": "https://music.apple.com/jp/album/kiannacore-5-ep/6836122057?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/27/65/ab276541-3c79-f290-c519-a9563ec779ce/199316864229_cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-27",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835493842",
-      "title": "What Are The Odds (The Afterparty)",
-      "artist": "Jorja Smith",
-      "url": "https://music.apple.com/jp/album/what-are-the-odds-the-afterparty/6835493842?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/d8/2a/d7d82ace-6fb4-9f5c-79db-20802375bf51/711641280330.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-27",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833766884",
-      "title": "WANDANCE the Movie (Original Soundtrack)",
-      "artist": "Ovall, Shingo Suzuki, mabanua & Nenashi",
-      "url": "https://music.apple.com/jp/album/wandance-the-movie-original-soundtrack/6833766884?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/76/ae/1d76ae97-1846-1935-e160-40e118c26a3c/WANDANCE_JKT.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 33,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music",
-        "R&B/Soul"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6831306160",
-      "title": "The Warm Side of Winter",
-      "artist": "JAZZ PARADISE",
-      "url": "https://music.apple.com/jp/album/the-warm-side-of-winter/6831306160?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/9c/1d/359c1d52-18d9-6042-c9df-cbab434a0528/SCDD-1859.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Jazz",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832441769",
-      "title": "ANCHOR",
-      "artist": "ZIPANG OPERA",
-      "url": "https://music.apple.com/jp/album/anchor/6832441769?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/77/6c/09776cfb-3ba3-8075-6a73-4b11b5bf4c5f/711641119555.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 15,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832455202",
-      "title": "Your Story – KIMI NO HANASHI (Original Motion Picture Soundtrack)",
-      "artist": "Hisaki Kato",
-      "url": "https://music.apple.com/jp/album/%E6%98%A0%E7%94%BB-%E5%90%9B%E3%81%AE%E8%A9%B1-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/6832455202?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/fd/cd/a2fdcda4-64e5-1473-1b66-a78cee35da01/FBAC-285_jkt.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 27,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6820421938",
-      "title": "Lyrica Nordica",
-      "artist": "Minami Teramoto & Mizuho Teramoto",
-      "url": "https://music.apple.com/jp/album/lyrica-nordica/6820421938?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/cc/50/e4cc5083-d6da-ab5f-09ba-8d7c750f8dd4/4589538690304.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Classical",
-        "Music",
-        "Violin",
-        "Chamber Music",
-        "Piano"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832943368",
-      "title": "Otozata - EP",
-      "artist": "QN",
-      "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%88%E3%82%B6%E3%82%BF-ep/6832943368?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/5c/73/f35c7334-5e78-62a3-502a-52c8bc4b7696/bigup14647856.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835278043",
-      "title": "Detours - EP",
-      "artist": "Tevral",
-      "url": "https://music.apple.com/jp/album/detours-ep/6835278043?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/70/56/487056d6-3fad-7407-c373-ebf3f3d146aa/11thEP_Detours_jaket_original.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music",
-        "New Age"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6831538458",
       "title": "Sum of Everything - EP",
       "artist": "Bohm",
@@ -4950,40 +4967,6 @@
       "artist": "Jahshii",
       "url": "https://music.apple.com/jp/album/numb-never-underestimate-my-blessings/6834614030?l=en-US",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/11/22/0b11224a-e3f2-2636-079c-bad2dec38a1f/0.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-27",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Modern Dancehall",
-        "Music",
-        "Reggae"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6834158756",
-      "title": "Playground Radio Show 002: Gaia Ekho (DJ Mix)",
-      "artist": "Gaia Ekho",
-      "url": "https://music.apple.com/jp/album/playground-radio-show-002-gaia-ekho-dj-mix/6834158756?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/00/0d/54000dc9-09cc-fab5-c1e7-b15b99aacab7/cf3df4eb-79e8-469f-94d5-25e0fb9e0947.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-27",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "House"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6830915837",
-      "title": "Rep HoodPeckaz",
-      "artist": "Insane7teen",
-      "url": "https://music.apple.com/jp/album/rep-hoodpeckaz/6830915837?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/09/49/400949f3-53b7-e15e-5b01-f16acc95891d/0.jpg/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-11-27",
       "trackCount": 7,
