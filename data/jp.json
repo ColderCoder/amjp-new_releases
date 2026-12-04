@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:00:30.670Z",
+  "generatedAt": "2026-12-04T22:00:31.287Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3275,6 +3275,22 @@
       "tagline": null
     },
     {
+      "id": "6838805433",
+      "title": "Musica per alberghi",
+      "artist": "Colapesce",
+      "url": "https://music.apple.com/jp/album/musica-per-alberghi/6838805433?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/ad/8c/27ad8c8c-782a-2143-6910-88dd88d2c073/196875022022.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6834038950",
       "title": "僕の狂ったフェミ彼女 (Soundtrack from the Netflix Film)",
       "artist": "fox capture plan",
@@ -3354,23 +3370,6 @@
       "kind": "album",
       "genres": [
         "Pop in Spanish",
-        "Music",
-        "Latin"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839391620",
-      "title": "Bragados Y Migajeros En Vivo, Vol. 1",
-      "artist": "Codiciado",
-      "url": "https://music.apple.com/jp/album/bragados-y-migajeros-en-vivo-vol-1/6839391620?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/e7/90/03e79021-7e6d-0047-c135-5e7f033672e6/1200220547388.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-03",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Música Mexicana",
         "Music",
         "Latin"
       ],
