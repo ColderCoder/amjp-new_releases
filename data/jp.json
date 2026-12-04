@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:00:30.979Z",
+  "generatedAt": "2026-12-04T15:00:32.514Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -1659,7 +1659,7 @@
         "Music",
         "Rock"
       ],
-      "tagline": null
+      "tagline": "New Anniversary Remix"
     },
     {
       "id": "6833244191",
@@ -2312,6 +2312,23 @@
         "Christmas",
         "Music",
         "Holiday"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836403375",
+      "title": "Po/wieje - EP",
+      "artist": "maks.tachasiuk",
+      "url": "https://music.apple.com/jp/album/po-wieje-ep/6836403375?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/5d/8f/355d8f39-f125-7333-c40d-a8bb154a4a7c/0001170160730.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "Indie Pop",
+        "Music",
+        "Alternative"
       ],
       "tagline": null
     },
@@ -3254,22 +3271,6 @@
         "Guitar",
         "Holiday",
         "Christmas: Classical"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838805433",
-      "title": "Musica per alberghi",
-      "artist": "Colapesce",
-      "url": "https://music.apple.com/jp/album/musica-per-alberghi/6838805433?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/ad/8c/27ad8c8c-782a-2143-6910-88dd88d2c073/196875022022.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-04",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music"
       ],
       "tagline": null
     },
