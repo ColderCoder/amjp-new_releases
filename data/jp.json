@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:00:30.909Z",
+  "generatedAt": "2026-12-04T08:00:29.750Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3221,6 +3221,59 @@
       "tagline": "New EP"
     },
     {
+      "id": "6836833039",
+      "title": "Et rakastu aamuisin",
+      "artist": "Ananas",
+      "url": "https://music.apple.com/jp/album/et-rakastu-aamuisin/6836833039?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/d0/5d/e0d05d8f-27ae-8f67-d1f3-a44fafdef25d/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Indie Rock",
+        "Music",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6820001696",
+      "title": "Winterhauch",
+      "artist": "Café del Mundo",
+      "url": "https://music.apple.com/jp/album/winterhauch/6820001696?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/ac/b5/c3acb57a-4ec4-86a7-6598-942023f771e0/196874857953.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Classical Crossover",
+        "Music",
+        "Classical",
+        "Guitar",
+        "Holiday",
+        "Christmas: Classical"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6838805433",
+      "title": "Musica per alberghi",
+      "artist": "Colapesce",
+      "url": "https://music.apple.com/jp/album/musica-per-alberghi/6838805433?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/ad/8c/27ad8c8c-782a-2143-6910-88dd88d2c073/196875022022.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6834038950",
       "title": "僕の狂ったフェミ彼女 (Soundtrack from the Netflix Film)",
       "artist": "fox capture plan",
@@ -4596,6 +4649,22 @@
       "tagline": null
     },
     {
+      "id": "6835568056",
+      "title": "We Three Kings - EP",
+      "artist": "Ezra Collective",
+      "url": "https://music.apple.com/jp/album/we-three-kings-ep/6835568056?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/82/a2/0b82a271-8796-ea19-fa09-9950fb1612da/0720841162803_Cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-01",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "Jazz",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6822186663",
       "title": "Rock & Roll Pretty - EP",
       "artist": "ME:I",
@@ -4906,73 +4975,6 @@
         "Metal",
         "Music",
         "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6831538458",
-      "title": "Sum of Everything - EP",
-      "artist": "Bohm",
-      "url": "https://music.apple.com/jp/album/sum-of-everything-ep/6831538458?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/c4/16/52c4162c-b905-ec10-d7be-d5d8d8652c83/8721639627216.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833587943",
-      "title": "Fauna Subacuática",
-      "artist": "La Casa Azul",
-      "url": "https://music.apple.com/jp/album/fauna-subacu%C3%A1tica/6833587943?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/49/e2/e849e2a5-c2fe-f3c0-1774-789c6e55002d/ER-1310.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-27",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music",
-        "R&B/Soul",
-        "Disco"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833678587",
-      "title": "Innocent Man (Deluxe Edition)",
-      "artist": "Mark Morrison",
-      "url": "https://music.apple.com/jp/album/innocent-man-deluxe-edition/6833678587?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/a3/c9/dda3c99e-b150-77e5-9c84-1543186a24e6/5ee0e96b-007e-483c-aa61-d573ec04bdac.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-27",
-      "trackCount": 20,
-      "kind": "album",
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6834614030",
-      "title": "Numb (Never Underestimate My Blessings)",
-      "artist": "Jahshii",
-      "url": "https://music.apple.com/jp/album/numb-never-underestimate-my-blessings/6834614030?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/11/22/0b11224a-e3f2-2636-079c-bad2dec38a1f/0.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-27",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Modern Dancehall",
-        "Music",
-        "Reggae"
       ],
       "tagline": null
     },
