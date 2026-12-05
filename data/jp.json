@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:00:31.609Z",
+  "generatedAt": "2026-12-05T08:00:31.389Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3291,6 +3291,22 @@
       "tagline": null
     },
     {
+      "id": "6828919818",
+      "title": "Inga 80 (Live)",
+      "artist": "Inga Rumpf",
+      "url": "https://music.apple.com/jp/album/inga-80-live/6828919818?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/1e/fa/cb1efa65-909a-7be0-8c55-a3b0c3fc43f7/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 16,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6834038950",
       "title": "僕の狂ったフェミ彼女 (Soundtrack from the Netflix Film)",
       "artist": "fox capture plan",
@@ -4665,6 +4681,23 @@
       "tagline": null
     },
     {
+      "id": "6829218708",
+      "title": "MEMENTO MORI",
+      "artist": "Seeste & The Sound Pollutioners",
+      "url": "https://music.apple.com/jp/album/memento-mori/6829218708?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/e3/67/a9e367cf-8aca-e4fa-15e9-eba9de75736a/7333596671051.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-01",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Indie Rock",
+        "Music",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6822186663",
       "title": "Rock & Roll Pretty - EP",
       "artist": "ME:I",
@@ -4943,40 +4976,6 @@
         "Electronic"
       ],
       "tagline": "New DJ Mix"
-    },
-    {
-      "id": "6830299086",
-      "title": "Nere på slipen",
-      "artist": "Chris De Main",
-      "url": "https://music.apple.com/jp/album/nere-p%C3%A5-slipen/6830299086?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/1a/64/941a6481-6ea2-f45a-faf6-108bfe61f005/715778651599_cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-28",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Singer/Songwriter",
-        "Music",
-        "Folk-Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837579130",
-      "title": "Dreadspire (demo) - EP",
-      "artist": "Dreadspire",
-      "url": "https://music.apple.com/jp/album/dreadspire-demo-ep/6837579130?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/37/7b/42377b1a-3924-2931-c31e-11e32856caf3/artwork.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-28",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
     },
     {
       "id": "6834074783",
