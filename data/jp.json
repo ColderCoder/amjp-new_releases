@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:00:32.056Z",
+  "generatedAt": "2026-12-06T08:00:32.109Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3307,6 +3307,106 @@
       "tagline": null
     },
     {
+      "id": "6811904640",
+      "title": "NEMESIS",
+      "artist": "ENNI",
+      "url": "https://music.apple.com/jp/album/nemesis/6811904640?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/d3/8b/b6d38b05-e828-4c23-e310-70a50c416c9d/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835838325",
+      "title": "ANCHE IO HO PAURA",
+      "artist": "Fares",
+      "url": "https://music.apple.com/jp/album/anche-io-ho-paura/6835838325?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/19/37/961937ac-3d13-dc34-aa75-4bca3c1dc0a4/196874955895.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-04",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6839335706",
+      "title": "SEXTO SENTIDO - EP",
+      "artist": "Ela Taubert",
+      "url": "https://music.apple.com/jp/album/sexto-sentido-ep/6839335706?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/86/6f/2b866f52-ffcd-dcf6-1965-df937441ed90/26UM1IM51066.rgb.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-04",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "Pop in Spanish",
+        "Music",
+        "Latin"
+      ],
+      "tagline": "New EP"
+    },
+    {
+      "id": "6836714380",
+      "title": "1 (feat. BAKAN)",
+      "artist": "KAVAK",
+      "url": "https://music.apple.com/jp/album/1-feat-bakan/6836714380?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/bd/42/5ebd4265-c646-537f-1810-e4690d2abe74/711641373421.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-04",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Rap",
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6818611389",
+      "title": "Honestly",
+      "artist": "Mai Mai",
+      "url": "https://music.apple.com/jp/album/honestly/6818611389?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/17/3c/43173c2a-05cb-fbf9-5608-d5a6c65946f1/093624815976.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-04",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "R&B/Soul",
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6819483612",
+      "title": "Fly",
+      "artist": "Sour Worm",
+      "url": "https://music.apple.com/jp/album/fly/6819483612?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/35/74/b1357402-3544-74cd-f691-7bfb99fc6188/cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-04",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Alternative Folk",
+        "Music",
+        "Singer/Songwriter"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6834038950",
       "title": "僕の狂ったフェミ彼女 (Soundtrack from the Netflix Film)",
       "artist": "fox capture plan",
@@ -3568,6 +3668,23 @@
       "genres": [
         "Children's Music",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6838387969",
+      "title": "Bodhi Trip",
+      "artist": "Ugo With no H",
+      "url": "https://music.apple.com/jp/album/bodhi-trip/6838387969?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/8f/1c/8f8f1c93-adb3-ce39-9b17-36832d7a7539/823375618904_Cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-03",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "House",
+        "Music",
+        "Dance"
       ],
       "tagline": null
     },
@@ -4843,120 +4960,6 @@
         "Rock",
         "Music",
         "Hard Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833805752",
-      "title": "the infinite farewell",
-      "artist": "the deep sleep",
-      "url": "https://music.apple.com/jp/album/the-infinite-farewell/6833805752?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/9c/44/cb9c4447-e66e-d87a-1e71-742b069fb703/bigup14650223.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-29",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833296924",
-      "title": "WHATGARDEN?",
-      "artist": "Lotten follow",
-      "url": "https://music.apple.com/jp/album/whatgarden/6833296924?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/75/a5/4375a5ce-5b4c-2d90-349d-d37b7a1095fc/4500000091214.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-29",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833821784",
-      "title": "CULT GERM - EP",
-      "artist": "CULT GERM",
-      "url": "https://music.apple.com/jp/album/cult-germ-ep/6833821784?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1b/33/a11b33ab-1123-dc96-6736-25bf0f704019/bigup14650274.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-29",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833791170",
-      "title": "Hide and Seek Original Soundtrack",
-      "artist": "GaryAshiya, Kohei Shigemori & Gak Sato",
-      "url": "https://music.apple.com/jp/album/hide-and-seek-original-soundtrack/6833791170?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/af/5a/6aaf5a57-822c-9a3c-cd0c-70a60cfc7550/4988021082648.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-29",
-      "trackCount": 45,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835878954",
-      "title": "Dansmusik på svenska - EP",
-      "artist": "Janne Eriksson",
-      "url": "https://music.apple.com/jp/album/dansmusik-p%C3%A5-svenska-ep/6835878954?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/84/87/f78487a7-05b6-2f5e-237e-93bfe6285486/7321170985489.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-29",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Country",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838071821",
-      "title": "Hiljaisuuden meri - EP",
-      "artist": "Kohei",
-      "url": "https://music.apple.com/jp/album/hiljaisuuden-meri-ep/6838071821?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/c5/5d/c6c55d54-13a5-ca12-bfc9-c4ad35c82c69/artwork.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-29",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Rock",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835111447",
-      "title": "Portkodsmiljonären",
-      "artist": "Ängskolan",
-      "url": "https://music.apple.com/jp/album/portkodsmiljon%C3%A4ren/6835111447?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/cc/36/fbcc3629-729a-9339-f898-9fcbae4af293/7333596951788.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-11-29",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Pop/Rock",
-        "Music",
-        "Pop"
       ],
       "tagline": null
     },
