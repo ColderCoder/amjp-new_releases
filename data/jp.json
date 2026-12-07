@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:00:32.109Z",
+  "generatedAt": "2026-12-07T03:00:32.016Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -4016,22 +4016,6 @@
       "tagline": null
     },
     {
-      "id": "6835343769",
-      "title": "SEKAI - EP",
-      "artist": "Lenny code fiction",
-      "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C-ep/6835343769?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/06/a6/8306a6f8-da2f-a475-75de-7a280f7545bd/4547366866674.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-02",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6833543615",
       "title": "Schubert: Symphonies No. 1 & No. 3",
       "artist": "Paavo Järvi & The Deutsche Kammerphilharmonie Bremen",
@@ -4811,6 +4795,25 @@
         "Indie Rock",
         "Music",
         "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6838406209",
+      "title": "Aina pahempaa - EP",
+      "artist": "RUSTOPORA",
+      "url": "https://music.apple.com/jp/album/aina-pahempaa-ep/6838406209?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/c9/fb/e8c9fbf3-c130-09b9-bd2f-6f8893985a00/artwork.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-01",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Punk",
+        "Music",
+        "Alternative",
+        "Rock",
+        "Metal"
       ],
       "tagline": null
     },
