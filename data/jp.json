@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:00:30.535Z",
+  "generatedAt": "2026-12-07T16:00:30.675Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3633,7 +3633,9 @@
       "kind": "album",
       "genres": [
         "Pop",
-        "Music"
+        "Music",
+        "Alternative",
+        "Indie Pop"
       ],
       "tagline": null
     },
