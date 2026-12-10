@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:00:30.423Z",
+  "generatedAt": "2026-12-10T22:00:31.389Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -156,7 +156,7 @@
         "Soundtrack",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Soundtrack"
     },
     {
       "id": "6844787605",
@@ -172,7 +172,7 @@
         "Soundtrack",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Soundtrack"
     },
     {
       "id": "6842633100",
@@ -368,7 +368,7 @@
         "Music",
         "Rock"
       ],
-      "tagline": null
+      "tagline": "New Live Album"
     },
     {
       "id": "6836075733",
@@ -433,7 +433,7 @@
         "Soundtrack",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Soundtrack"
     },
     {
       "id": "6836999138",
@@ -549,7 +549,7 @@
         "Rock",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Deluxe Edition"
     },
     {
       "id": "6829779645",
@@ -583,7 +583,7 @@
         "Classical",
         "Classical Crossover"
       ],
-      "tagline": null
+      "tagline": "New Soundtrack"
     },
     {
       "id": "6810405298",
@@ -600,7 +600,7 @@
         "Music",
         "Singer/Songwriter"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6836306176",
@@ -765,7 +765,7 @@
         "Music",
         "Christian"
       ],
-      "tagline": null
+      "tagline": "New Live Album"
     },
     {
       "id": "6842595922",
@@ -781,7 +781,7 @@
         "R&B/Soul",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Deluxe Edition"
     },
     {
       "id": "6826209551",
@@ -2477,6 +2477,24 @@
       "tagline": null
     },
     {
+      "id": "6842943900",
+      "title": "Staan & Kyk",
+      "artist": "Mas Musiq & Scotts Maphuma",
+      "url": "https://music.apple.com/jp/album/staan-kyk/6842943900?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/3c/e9/e23ce9a6-c9b3-fb8a-882c-40ca8b7d551c/ticket.hfpvcjlm.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Amapiano",
+        "Music",
+        "African",
+        "Dance"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6832644512",
       "title": "game pass. - EP",
       "artist": "Ahmed, With Love.",
@@ -3919,22 +3937,6 @@
       "tagline": null
     },
     {
-      "id": "6837030583",
-      "title": "DONY WONTANA",
-      "artist": "Dw",
-      "url": "https://music.apple.com/jp/album/dony-wontana/6837030583?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/d5/c4/93d5c4c1-8deb-77c2-c02a-cc1db1f330f3/26UM1IM43239.rgb.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-11",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6827669720",
       "title": "Euphoria - EP",
       "artist": "Dillon Francis",
@@ -4101,7 +4103,7 @@
         "Hip-Hop/Rap",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Live Album"
     },
     {
       "id": "6828887098",
@@ -4583,7 +4585,7 @@
         "Music",
         "Latin"
       ],
-      "tagline": null
+      "tagline": "New EP"
     },
     {
       "id": "6843156215",
