@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:00:29.832Z",
+  "generatedAt": "2026-12-10T20:00:31.147Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -56,7 +56,7 @@
         "Dance",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6838856415",
@@ -140,7 +140,7 @@
         "Music",
         "Hip-Hop/Rap"
       ],
-      "tagline": null
+      "tagline": "New Deluxe Edition"
     },
     {
       "id": "6836041016",
@@ -270,7 +270,7 @@
         "Christian",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New EP"
     },
     {
       "id": "6842175190",
@@ -401,7 +401,7 @@
         "Music",
         "House"
       ],
-      "tagline": null
+      "tagline": "New Fitness DJ Mix"
     },
     {
       "id": "6819304599",
@@ -715,7 +715,7 @@
         "Folk",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Deluxe Edition"
     },
     {
       "id": "6814651927",
@@ -731,7 +731,7 @@
         "Rock",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Deluxe Edition"
     },
     {
       "id": "6838858024",
@@ -851,7 +851,7 @@
         "Music",
         "Amapiano"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6814539769",
@@ -1757,6 +1757,22 @@
         "Indie Pop",
         "Music",
         "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6830351592",
+      "title": "Enfants du Destin (Acoustic)",
+      "artist": "Médine",
+      "url": "https://music.apple.com/jp/album/enfants-du-destin-acoustic/6830351592?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/f7/a1/48f7a1d3-08ed-4ccf-b01d-1da4dc33ff9e/cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 15,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "tagline": null
     },
@@ -3263,7 +3279,7 @@
         "African",
         "Dance"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6830824501",
@@ -4535,22 +4551,6 @@
       "tagline": null
     },
     {
-      "id": "6840082277",
-      "title": "PARADIS 404",
-      "artist": "Yamê & Phazz",
-      "url": "https://music.apple.com/jp/album/paradis-404/6840082277?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/73/47/22734747-655a-73ff-0d4b-20698dd1f102/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-09",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6833570173",
       "title": "Room for the Elephant",
       "artist": "Nils Frahm",
@@ -4566,7 +4566,7 @@
         "Electronic",
         "Electronica"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6838503072",
