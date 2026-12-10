@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:00:31.389Z",
+  "generatedAt": "2026-12-10T23:00:30.900Z",
   "source": "https://music.apple.com/jp/room/6842703413?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6842703413?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -237,7 +237,7 @@
         "Country",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Release"
     },
     {
       "id": "6843383689",
@@ -1293,6 +1293,22 @@
       "tagline": null
     },
     {
+      "id": "6839285906",
+      "title": "felice sì, ma tutto sbagliato",
+      "artist": "Marco Mengoni",
+      "url": "https://music.apple.com/jp/album/felice-s%C3%AC-ma-tutto-sbagliato/6839285906?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/35/0c/0d350c92-c782-ccea-a050-f5eba1201497/196874975190.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6818654177",
       "title": "ty4beingthere",
       "artist": "Martian Subculture",
@@ -1477,7 +1493,7 @@
         "Rock",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6829271093",
@@ -2144,6 +2160,24 @@
       "tagline": null
     },
     {
+      "id": "6836433499",
+      "title": "De las Canciones Infinitas",
+      "artist": "Various Artists",
+      "url": "https://music.apple.com/jp/album/de-las-canciones-infinitas/6836433499?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/ba/b2/8cbab232-1970-62db-ceaa-3dec253f81b5/196874978498.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Rock y Alternativo",
+        "Music",
+        "Latin",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6814404911",
       "title": "The hollow of ferns",
       "artist": "Qunfan Wen",
@@ -2222,6 +2256,22 @@
       "kind": "album",
       "genres": [
         "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6839668673",
+      "title": "RAHMA wa SABR",
+      "artist": "Zamdane",
+      "url": "https://music.apple.com/jp/album/rahma-wa-sabr/6839668673?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/18/0b/81180bf3-2dbb-92cc-d0d1-0e35ea81560c/26SYMIM39135.rgb.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 32,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
         "Music"
       ],
       "tagline": null
@@ -3400,6 +3450,22 @@
       "tagline": null
     },
     {
+      "id": "6840950814",
+      "title": "Il seme nell'arancia",
+      "artist": "OCCHI",
+      "url": "https://music.apple.com/jp/album/il-seme-nellarancia/6840950814?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/16/6b/18166b4a-52c9-977e-7ebc-67a376e52763/196875045120.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6828135116",
       "title": "Klepto",
       "artist": "Muff Potter",
@@ -3620,6 +3686,22 @@
       "tagline": null
     },
     {
+      "id": "6841492958",
+      "title": "Combien pour la nuit (Remixes)",
+      "artist": "Mylène Farmer & DJ Snake",
+      "url": "https://music.apple.com/jp/album/combien-pour-la-nuit-remixes/6841492958?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/f2/d2/17f2d216-ef92-617f-4b53-6f83a9d15196/196875042372.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "French Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6835574064",
       "title": "In between waves - EP",
       "artist": "Zoe's Shanghai",
@@ -3806,137 +3888,6 @@
       "tagline": null
     },
     {
-      "id": "6836984020",
-      "title": "AYASOFYA",
-      "artist": "Godelieve",
-      "url": "https://music.apple.com/jp/album/ayasofya/6836984020?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/d4/f2/46d4f2d9-1a0d-7de4-72d2-c2811a965c66/cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-11",
-      "trackCount": 17,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839322344",
-      "title": "GRWM",
-      "artist": "Nahaze",
-      "url": "https://music.apple.com/jp/album/grwm/6839322344?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/9b/4d/e39b4ddc-bc2b-b8b3-e3ea-f9d95ef1a44a/cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-11",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6815848438",
-      "title": "Rock Will Never Die",
-      "artist": "Dalton",
-      "url": "https://music.apple.com/jp/album/rock-will-never-die/6815848438?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/d4/5a/b9d45a7d-2eec-606b-d1d3-b4a013d905c4/885288707380.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Hard Rock",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6840727441",
-      "title": "HOMENAJE - EP",
-      "artist": "Tatiana Delalvz",
-      "url": "https://music.apple.com/jp/album/homenaje-ep/6840727441?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/cc/29/cacc29be-bf8d-81a0-7abb-d6a733fbf296/711641386759.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842560906",
-      "title": "Genesis404",
-      "artist": "Mizzy Miles",
-      "url": "https://music.apple.com/jp/album/genesis404/6842560906?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/d3/32/8cd33215-f22c-3793-0b2f-dd7f663dd677/196875059462.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 18,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839928769",
-      "title": "Bamsestunder – nya sånger i Rune Andréassons värld!",
-      "artist": "Bamse",
-      "url": "https://music.apple.com/jp/album/bamsestunder-nya-s%C3%A5nger-i-rune-andr%C3%A9assons-v%C3%A4rld/6839928769?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/8f/51/0b8f5189-460b-d791-b412-1421de0ba285/26UM1IM52681.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Children's Music",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6840232566",
-      "title": "Mixmag Türkiye Frekans: UTKU (TR) [DJ Mix]",
-      "artist": "UTKU (TR)",
-      "url": "https://music.apple.com/jp/album/mixmag-t%C3%BCrkiye-frekans-utku-tr-dj-mix/6840232566?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/a0/ec/50a0ec76-fd6d-f3e7-46ca-ad3bd19b1155/62bce700-2ebc-436d-a126-cdd9c95b0858.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 15,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838172536",
-      "title": "UNISON",
-      "artist": "Eli Miles",
-      "url": "https://music.apple.com/jp/album/unison/6838172536?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/58/c0/f558c026-0830-468d-8b24-072266157886/artwork.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-11",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6827669720",
       "title": "Euphoria - EP",
       "artist": "Dillon Francis",
@@ -4036,6 +3987,22 @@
         "Dance",
         "Music",
         "Techno"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6844202113",
+      "title": "DU PAIN ET DES JEUX",
+      "artist": "Alpha Wann",
+      "url": "https://music.apple.com/jp/album/du-pain-et-des-jeux/6844202113?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/7f/fe/9d7ffe9d-0f33-f88c-bee2-a80d282522cf/3663729477507_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-10",
+      "trackCount": 18,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "tagline": null
     },
@@ -4173,6 +4140,39 @@
       "tagline": null
     },
     {
+      "id": "6843981762",
+      "title": "tfkpourlafindumonde? - EP",
+      "artist": "ฌอน",
+      "url": "https://music.apple.com/jp/album/tfkpourlafindumonde-ep/6843981762?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/1d/83/011d83ae-fe87-334a-b75a-cde5c149e6f1/26SYMIM39397.rgb.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-10",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6841930225",
+      "title": "HARLEM",
+      "artist": "LATACHE1.7",
+      "url": "https://music.apple.com/jp/album/harlem/6841930225?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/12/38/6312384b-d8c2-5525-aff4-337631409a5e/1200220583423.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-10",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Rap",
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6837365580",
       "title": "Titik Pulang - EP",
       "artist": "Budi Doremi",
@@ -4222,6 +4222,22 @@
       "tagline": null
     },
     {
+      "id": "6840173444",
+      "title": "Romance",
+      "artist": "Quest",
+      "url": "https://music.apple.com/jp/album/romance/6840173444?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/7b/68/657b6880-c8cf-90fe-aca5-1de167e96451/1200220562862.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-10",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6843200124",
       "title": "Keep God First (10 Year Anniversary)",
       "artist": "Murda Beatz",
@@ -4255,20 +4271,21 @@
       "tagline": null
     },
     {
-      "id": "6829569260",
-      "title": "PARASIT",
-      "artist": "BLÄCK",
-      "url": "https://music.apple.com/jp/album/parasit/6829569260?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/84/0a/e3840a89-2bbd-e30d-8a0e-82bc03eb2d19/artwork.jpg/632x632bb.jpg",
+      "id": "6833672886",
+      "title": "THE LOVE OF POPPA - EP",
+      "artist": "Bryartz",
+      "url": "https://music.apple.com/jp/album/the-love-of-poppa-ep/6833672886?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/67/a2/8567a2a9-bbee-e73f-3087-ff7244d983d3/0.jpg/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-12-10",
-      "trackCount": 12,
+      "trackCount": 5,
       "kind": "album",
       "genres": [
-        "Punk",
+        "Afro-Beat",
         "Music",
-        "Alternative",
-        "Rock"
+        "African",
+        "Latin",
+        "Urbano latino"
       ],
       "tagline": null
     },
@@ -4734,23 +4751,6 @@
       "genres": [
         "Pop",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836027066",
-      "title": "Vini & Lucas no Sem Filtro (Ao Vivo) - EP",
-      "artist": "Vini & Lucas",
-      "url": "https://music.apple.com/jp/album/vini-lucas-no-sem-filtro-ao-vivo-ep/6836027066?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/25/95/bc2595e3-e8ca-97b1-490d-3add5a55d318/0.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Sertanejo",
-        "Music",
-        "Brazilian"
       ],
       "tagline": null
     },
