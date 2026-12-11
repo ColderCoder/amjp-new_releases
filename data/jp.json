@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:00:30.311Z",
+  "generatedAt": "2026-12-11T18:00:32.126Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -470,27 +470,10 @@
       "tagline": "New Album"
     },
     {
-      "id": "6818546489",
-      "title": "In Waves (Original Soundtrack)",
-      "artist": "Oklou & Rob",
-      "url": "https://music.apple.com/jp/album/in-waves-original-soundtrack/6818546489?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/f6/cd/62f6cddb-14b8-c790-e04f-c1a86be67d91/5056556179559_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 23,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music",
-        "Soundtrack"
-      ],
-      "tagline": "New Soundtrack"
-    },
-    {
       "id": "6842152146",
-      "title": "Live At The Palladium",
+      "title": "Live At The London Palladium",
       "artist": "Lola Young",
-      "url": "https://music.apple.com/jp/album/live-at-the-palladium/6842152146?l=en-US",
+      "url": "https://music.apple.com/jp/album/live-at-the-london-palladium/6842152146?l=en-US",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/63/f4/4063f4f3-9c29-d203-0fcb-87b6573b1234/26UM1IM50030.rgb.jpg/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-12-11",
@@ -1645,7 +1628,7 @@
       "artist": "Maz",
       "url": "https://music.apple.com/jp/album/loveandpain-ep/6816996526?l=en-US",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/f6/fb/39f6fb14-ef76-db46-fb4d-4d9784f79322/69056.jpg/632x632bb.jpg",
-      "explicit": false,
+      "explicit": true,
       "releaseDate": "2026-12-11",
       "trackCount": 5,
       "kind": "album",
@@ -3139,6 +3122,22 @@
         "Indie Pop",
         "Music",
         "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6841022215",
+      "title": "Get It Done",
+      "artist": "The Waxidermist & Zenover",
+      "url": "https://music.apple.com/jp/album/get-it-done/6841022215?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/2d/53/192d5365-b97d-61c0-4230-6c8aca845be9/3663729490711_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "tagline": null
     },
