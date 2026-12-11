@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:00:32.126Z",
+  "generatedAt": "2026-12-11T19:00:31.783Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -353,6 +353,22 @@
         "Music"
       ],
       "tagline": "New Album"
+    },
+    {
+      "id": "6844822230",
+      "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
+      "artist": "RAYE & Tom Richards",
+      "url": "https://music.apple.com/jp/album/this-symphony-may-contain-hope/6844822230?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/43/f6/a843f641-02cd-dfb5-73c5-186092aff0d4/711641518686.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 24,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": "New Live Album"
     },
     {
       "id": "6838856415",
@@ -910,7 +926,7 @@
         "Alternative",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Live Album"
     },
     {
       "id": "6837335705",
@@ -3122,22 +3138,6 @@
         "Indie Pop",
         "Music",
         "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841022215",
-      "title": "Get It Done",
-      "artist": "The Waxidermist & Zenover",
-      "url": "https://music.apple.com/jp/album/get-it-done/6841022215?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/2d/53/192d5365-b97d-61c0-4230-6c8aca845be9/3663729490711_cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-11",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
       ],
       "tagline": null
     },
