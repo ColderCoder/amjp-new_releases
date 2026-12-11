@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:00:30.853Z",
+  "generatedAt": "2026-12-11T12:00:31.295Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2579,7 +2579,7 @@
       "title": "Gschänk - EP",
       "artist": "Adrian Stern",
       "url": "https://music.apple.com/jp/album/gsch%C3%A4nk-ep/6841950445?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/1f/19/eb1f1953-f686-7b58-b4be-a5538ba285b2/cover_4062851386074.jpg/632x632bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/78/ac/5678ac0f-3d8a-9ddc-6a0b-d89814c50787/cover_4062851386074.jpg/632x632bb.jpg",
       "explicit": false,
       "releaseDate": "2026-12-11",
       "trackCount": 4,
@@ -3122,6 +3122,23 @@
         "Music",
         "Dance",
         "Techno"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6828811837",
+      "title": "L'amour, la gloire, la beauté",
+      "artist": "Lesneu & Djokovic",
+      "url": "https://music.apple.com/jp/album/lamour-la-gloire-la-beaut%C3%A9/6828811837?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/39/c7/1239c7ce-4d88-ad36-9fc0-bfa994d06190/3663729480590_cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Indie Pop",
+        "Music",
+        "Alternative"
       ],
       "tagline": null
     },
@@ -4524,22 +4541,6 @@
         "House",
         "Music",
         "Dance"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832543571",
-      "title": "Lone Whitethorn / Heave - Single",
-      "artist": "Orbital",
-      "url": "https://music.apple.com/jp/album/lone-whitethorn-heave-single/6832543571?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/58/c5/6558c528-9d6e-7c98-ea8e-d72f59c2b5b3/5061130110255.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-09",
-      "trackCount": 2,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
       ],
       "tagline": null
     },
