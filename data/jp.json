@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:00:30.780Z",
+  "generatedAt": "2026-12-11T05:00:31.395Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -651,6 +651,22 @@
       "tagline": "New Fitness DJ Mix"
     },
     {
+      "id": "6825850871",
+      "title": "3121 (Expanded Edition)",
+      "artist": "Prince",
+      "url": "https://music.apple.com/jp/album/3121-expanded-edition/6825850871?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/10/d3/f110d32d-983c-bb02-6394-c1e657a56825/196874845950.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 22,
+      "kind": "album",
+      "genres": [
+        "R&B/Soul",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6819304599",
       "title": "pb band live 25 at power station",
       "artist": "Panda Bear",
@@ -858,6 +874,22 @@
       "explicit": false,
       "releaseDate": "2026-12-11",
       "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6839385586",
+      "title": "P-Valley: Episode 3 (Music From the Original TV Series) - EP",
+      "artist": "P-Valley",
+      "url": "https://music.apple.com/jp/album/p-valley-episode-3-music-from-the-original-tv-series-ep/6839385586?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/38/f2/c238f26f-1f23-b0e4-f659-1ff2fcddada8/093624810445.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 4,
       "kind": "album",
       "genres": [
         "Soundtrack",
@@ -1282,6 +1314,23 @@
         "Alternative Folk",
         "Music",
         "Singer/Songwriter"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836647927",
+      "title": "BY EDLG (Vol. 1)",
+      "artist": "El de La Guitarra",
+      "url": "https://music.apple.com/jp/album/by-edlg-vol-1/6836647927?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/8b/6a/618b6a17-1715-88cc-b37e-e7dbea282e17/612735705619_cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Música Mexicana",
+        "Music",
+        "Latin"
       ],
       "tagline": null
     },
@@ -3073,55 +3122,6 @@
         "Music",
         "Dance",
         "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6828811837",
-      "title": "L'amour, la gloire, la beauté",
-      "artist": "Lesneu & Djokovic",
-      "url": "https://music.apple.com/jp/album/lamour-la-gloire-la-beaut%C3%A9/6828811837?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/39/c7/1239c7ce-4d88-ad36-9fc0-bfa994d06190/3663729480590_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Indie Pop",
-        "Music",
-        "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841022215",
-      "title": "Get It Done",
-      "artist": "The Waxidermist & Zenover",
-      "url": "https://music.apple.com/jp/album/get-it-done/6841022215?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/2d/53/192d5365-b97d-61c0-4230-6c8aca845be9/3663729490711_cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-11",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838965487",
-      "title": "DEEPDOWN EP - EP",
-      "artist": "GEJA",
-      "url": "https://music.apple.com/jp/album/deepdown-ep-ep/6838965487?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/d9/73/98d97336-ecd1-8151-18ce-3bc0be0b36d8/artwork.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
       ],
       "tagline": null
     },
