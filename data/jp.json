@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:00:31.398Z",
+  "generatedAt": "2026-12-12T08:00:30.587Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3141,6 +3141,89 @@
       "tagline": null
     },
     {
+      "id": "6837053968",
+      "title": "Delivery On Duty, Pt. 3 - Single",
+      "artist": "shokh",
+      "url": "https://music.apple.com/jp/album/delivery-on-duty-pt-3-single/6837053968?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/62/84/b26284ea-a7b2-cc02-4f26-7e9b2fde8250/840200581929_cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 2,
+      "kind": "album",
+      "genres": [
+        "Electronic",
+        "Music",
+        "Dance",
+        "Techno"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6828811837",
+      "title": "L'amour, la gloire, la beauté",
+      "artist": "Lesneu & Djokovic",
+      "url": "https://music.apple.com/jp/album/lamour-la-gloire-la-beaut%C3%A9/6828811837?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/39/c7/1239c7ce-4d88-ad36-9fc0-bfa994d06190/3663729480590_cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Indie Pop",
+        "Music",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6841022215",
+      "title": "Get It Done",
+      "artist": "The Waxidermist & Zenover",
+      "url": "https://music.apple.com/jp/album/get-it-done/6841022215?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/2d/53/192d5365-b97d-61c0-4230-6c8aca845be9/3663729490711_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6838965487",
+      "title": "DEEPDOWN EP - EP",
+      "artist": "GEJA",
+      "url": "https://music.apple.com/jp/album/deepdown-ep-ep/6838965487?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/d9/73/98d97336-ecd1-8151-18ce-3bc0be0b36d8/artwork.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6829790269",
+      "title": "Tata Carolina (Colonna Sonora Ufficiale)",
+      "artist": "Carolina Benvenga",
+      "url": "https://music.apple.com/jp/album/tata-carolina-colonna-sonora-ufficiale/6829790269?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/71/12/917112ba-fc2d-6f13-2a19-358d0700876e/196874762929.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Children's Music",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6837226240",
       "title": "2:FACE - EP",
       "artist": "TAKARA",
@@ -4909,87 +4992,6 @@
         "Music"
       ],
       "tagline": null
-    },
-    {
-      "id": "6838520726",
-      "title": "Hakone Ekiden:Our Story Original Soundtrack",
-      "artist": "Masahiro Tokuda",
-      "url": "https://music.apple.com/jp/album/hakone-ekiden-our-story-original-soundtrack/6838520726?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/b1/96/56b196ac-2a45-e431-fb9f-8b1ed8b886ea/4988021873505.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-05",
-      "trackCount": 24,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839489816",
-      "title": "Witch on the Holy Night Original Soundtrack",
-      "artist": "Hideyuki Fukasawa",
-      "url": "https://music.apple.com/jp/album/%E5%8A%87%E5%A0%B4%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%AE%E5%A4%9C-original-soundtrack/6839489816?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/2b/7c/c12b7c64-7d84-f850-0876-b388012a0658/4534530167347.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-05",
-      "trackCount": 40,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836708302",
-      "title": "Scandalous Life",
-      "artist": "Scandalous T",
-      "url": "https://music.apple.com/jp/album/scandalous-life/6836708302?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/26/88/9f2688ee-9ddd-c019-0383-cd7d9ae76fab/4500000104600.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-05",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835322385",
-      "title": "LiVE is Smile Always 15 at KUROKO-kun Hall",
-      "artist": "LiSA",
-      "url": "https://music.apple.com/jp/album/live-is-smile-always-15-at-kuroko-kun-hall/6835322385?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/bb/0e/babb0ea9-4153-ed17-c09f-fe174e59fa90/4547366868548.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-05",
-      "trackCount": 23,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842202091",
-      "title": "Mount Marci II",
-      "artist": "Roc Marciano",
-      "url": "https://music.apple.com/jp/album/mount-marci-ii/6842202091?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/0d/14/fe0d14f3-0bda-7fc9-79f8-91ff40e80780/8721741111030.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-05",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": "New Album"
     }
   ]
 }
