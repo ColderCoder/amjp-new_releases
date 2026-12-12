@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:00:31.258Z",
+  "generatedAt": "2026-12-12T00:00:30.923Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3040,6 +3040,24 @@
       "tagline": null
     },
     {
+      "id": "6806238805",
+      "title": "Playlist do Pura, Ep. 04 (Ao Vivo) - EP",
+      "artist": "Pura Atração",
+      "url": "https://music.apple.com/jp/album/playlist-do-pura-ep-04-ao-vivo-ep/6806238805?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/83/d5/5f83d5ac-3556-4153-c7d4-1197d3dee94f/0.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Pagode",
+        "Music",
+        "Brazilian",
+        "Samba"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6836719051",
       "title": "Bırak Böyle Kalsın",
       "artist": "Durukan Betses",
@@ -3121,23 +3139,6 @@
         "Music",
         "Dance",
         "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6828811837",
-      "title": "L'amour, la gloire, la beauté",
-      "artist": "Lesneu & Djokovic",
-      "url": "https://music.apple.com/jp/album/lamour-la-gloire-la-beaut%C3%A9/6828811837?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/39/c7/1239c7ce-4d88-ad36-9fc0-bfa994d06190/3663729480590_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Indie Pop",
-        "Music",
-        "Alternative"
       ],
       "tagline": null
     },
