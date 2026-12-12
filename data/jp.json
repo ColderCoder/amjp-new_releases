@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:00:30.923Z",
+  "generatedAt": "2026-12-12T05:00:31.398Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -10,6 +10,22 @@
   "requestedSectionTitle": "New This Week",
   "itemCount": 300,
   "items": [
+    {
+      "id": "6839351321",
+      "title": "the eternal sunshine tour live",
+      "artist": "Ariana Grande",
+      "url": "https://music.apple.com/jp/album/the-eternal-sunshine-tour-live/6839351321?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-12",
+      "trackCount": 24,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music"
+      ],
+      "tagline": "New Live Album"
+    },
     {
       "id": "6838899045",
       "title": "Las Que Nunca Fallan (En Vivo)",
@@ -3121,24 +3137,6 @@
         "Indie Pop",
         "Music",
         "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837053968",
-      "title": "Delivery On Duty, Pt. 3 - Single",
-      "artist": "shokh",
-      "url": "https://music.apple.com/jp/album/delivery-on-duty-pt-3-single/6837053968?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/62/84/b26284ea-a7b2-cc02-4f26-7e9b2fde8250/840200581929_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 2,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music",
-        "Dance",
-        "Techno"
       ],
       "tagline": null
     },
