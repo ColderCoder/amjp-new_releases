@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:00:30.587Z",
+  "generatedAt": "2026-12-13T08:00:30.289Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3224,6 +3224,57 @@
       "tagline": null
     },
     {
+      "id": "6841420189",
+      "title": "93%",
+      "artist": "Sicario Jr",
+      "url": "https://music.apple.com/jp/album/93/6841420189?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/c5/b9/85c5b9f6-a200-2483-8fa2-b436420ec588/artwork.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6837363753",
+      "title": "Sana Öyle Gelmiş - EP",
+      "artist": "Reyna Toyrana",
+      "url": "https://music.apple.com/jp/album/sana-%C3%B6yle-gelmi%C5%9F-ep/6837363753?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/0c/9d/a40c9dba-3196-b3a9-aa6a-28641a9bb781/0.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Pop",
+        "Music",
+        "Alternative",
+        "Turkish Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6811079556",
+      "title": "1994",
+      "artist": "Yiğit Seferoğlu",
+      "url": "https://music.apple.com/jp/album/1994/6811079556?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/60/43/4b60436c-5e10-3447-af84-2596f648112f/0.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Singer/Songwriter",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6837226240",
       "title": "2:FACE - EP",
       "artist": "TAKARA",
@@ -3654,6 +3705,23 @@
         "Sertanejo",
         "Music",
         "Brazilian"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6835823889",
+      "title": "Den Stora Frågan",
+      "artist": "Sjömansföreningen",
+      "url": "https://music.apple.com/jp/album/den-stora-fr%C3%A5gan/6835823889?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/8c/ab/868cabf0-04dc-e7ad-b5ee-0f065bdbab08/711641301271.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-10",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "Punk",
+        "Music",
+        "Alternative"
       ],
       "tagline": null
     },
@@ -4925,71 +4993,6 @@
         "Música Mexicana",
         "Music",
         "Latin"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839012234",
-      "title": "WALK OF MY LIVE",
-      "artist": "Kumi Koda",
-      "url": "https://music.apple.com/jp/album/walk-of-my-live/6839012234?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/85/b6/f885b6b6-e1c6-2b51-b095-f1f556acf8de/ANTCD-A0000021773.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-06",
-      "trackCount": 20,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6795361213",
-      "title": "Oru Ye Ye Ye - People’s World Step 4 - EP",
-      "artist": "Prince Omo Lawal-Osula And His Royal Music Messengers Of Africa",
-      "url": "https://music.apple.com/jp/album/oru-ye-ye-ye-peoples-world-step-4-ep/6795361213?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/7c/71/e37c71ad-ea28-b438-c0b1-02db5213d71f/67820.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-06",
-      "trackCount": 2,
-      "kind": "album",
-      "genres": [
-        "Jazz",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6832996736",
-      "title": "Świątecznie - EP",
-      "artist": "Miko Blascello",
-      "url": "https://music.apple.com/jp/album/%C5%9Bwi%C4%85tecznie-ep/6832996736?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/76/c8/5f76c89b-c22c-47a2-683d-6a12581d8254/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-06",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Classical Crossover",
-        "Music",
-        "Classical"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839175446",
-      "title": "Orbit Orbit (Instrumental)",
-      "artist": "Caparezza",
-      "url": "https://music.apple.com/jp/album/orbit-orbit-instrumental/6839175446?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/10/f6/9210f605-d7ab-4630-7100-9c24c4574fa8/4099964310085.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-06",
-      "trackCount": 14,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
       ],
       "tagline": null
     }
