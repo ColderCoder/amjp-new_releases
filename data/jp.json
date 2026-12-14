@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:00:30.289Z",
+  "generatedAt": "2026-12-14T08:00:30.933Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3275,6 +3275,110 @@
       "tagline": null
     },
     {
+      "id": "6835720275",
+      "title": "Filth Rock III",
+      "artist": "Warhawk",
+      "url": "https://music.apple.com/jp/album/filth-rock-iii/6835720275?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/01/41/27014137-f5d6-666f-78a1-5fe29fe52315/131011.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Alternative",
+        "Punk"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842545890",
+      "title": "KOOM cz I - EP",
+      "artist": "Tymek",
+      "url": "https://music.apple.com/jp/album/koom-cz-i-ep/6842545890?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/bc/17/fcbc1700-927b-d552-85e4-ab8f670ce774/196875062998.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6838703188",
+      "title": "Jatkoaika",
+      "artist": "Antavat Kädet",
+      "url": "https://music.apple.com/jp/album/jatkoaika/6838703188?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/34/98/b434983a-b8aa-4c09-620d-d59827e64432/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Alternative",
+        "Punk"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6839035484",
+      "title": "YPYKUE",
+      "artist": "Claudio Agá",
+      "url": "https://music.apple.com/jp/album/ypykue/6839035484?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/59/14/165914af-7be4-354b-d4fe-0f3c9f168a0e/0631685114227.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "MPB",
+        "Music",
+        "Brazilian"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6820023871",
+      "title": "If I Were a Bird",
+      "artist": "Suwon Yim",
+      "url": "https://music.apple.com/jp/album/if-i-were-a-bird/6820023871?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/b6/18/36b6180d-528e-ffd9-1256-7c0d4a94eb4d/3663729477699_cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 7,
+      "kind": "album",
+      "genres": [
+        "Classical Crossover",
+        "Music",
+        "Classical",
+        "Piano"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842862870",
+      "title": "Livrai-Me dos Bons",
+      "artist": "Kant",
+      "url": "https://music.apple.com/jp/album/livrai-me-dos-bons/6842862870?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/03/23/fb032355-6af5-cb9c-c34d-7179c794ac3d/0.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music",
+        "Rock"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6837226240",
       "title": "2:FACE - EP",
       "artist": "TAKARA",
@@ -4893,106 +4997,6 @@
       "genres": [
         "Pop",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6830447143",
-      "title": "Thirsty_Remember Take - EP",
-      "artist": "OisicleMelonpan",
-      "url": "https://music.apple.com/jp/album/thirsty-remember-take-ep/6830447143?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/3c/43/a23c4358-48ec-2cae-c799-3ec1e7994d89/TFDS-01438.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-07",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835802487",
-      "title": "COLORFUL",
-      "artist": "SHAMO×COMAME×CANECO×HABU",
-      "url": "https://music.apple.com/jp/album/colorful/6835802487?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/1f/44/351f44b4-331a-bc43-35ae-9ac79196969c/4500000099227.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-07",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835784908",
-      "title": "Hump Back 2016-2026",
-      "artist": "Hump Back",
-      "url": "https://music.apple.com/jp/album/hump-back-2016-2026/6835784908?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/d2/f1/42d2f152-06aa-b1eb-ce3c-0572a4fe46c3/4573623373951.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-07",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835603489",
-      "title": "A Great Big Holiday Jam '26",
-      "artist": "Bryan Adams",
-      "url": "https://music.apple.com/jp/album/a-great-big-holiday-jam-26/6835603489?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/2f/fe/672ffeb2-4a5a-17d2-b933-fb854f19a1b4/5059449486734.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-07",
-      "trackCount": 14,
-      "kind": "album",
-      "genres": [
-        "Christmas: Rock",
-        "Music",
-        "Holiday"
-      ],
-      "tagline": "New Album"
-    },
-    {
-      "id": "6827718966",
-      "title": "¡Ay Corazón! - EP",
-      "artist": "Yuridia",
-      "url": "https://music.apple.com/jp/album/ay-coraz%C3%B3n-ep/6827718966?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/92/2e/92922e3e-fc8b-07fe-5268-e338dd5088ae/196874898819.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-07",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Latin",
-        "Music",
-        "Música Mexicana"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839279309",
-      "title": "En Vivo Desde El Domo Care",
-      "artist": "El Chicanazo La Reunión",
-      "url": "https://music.apple.com/jp/album/en-vivo-desde-el-domo-care/6839279309?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/ea/68/feea6874-0909-e86f-1e12-355e10800361/823375624738_Cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-07",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Música Mexicana",
-        "Music",
-        "Latin"
       ],
       "tagline": null
     }
