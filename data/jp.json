@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:00:31.629Z",
+  "generatedAt": "2026-12-14T22:00:31.381Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3714,23 +3714,6 @@
       "tagline": null
     },
     {
-      "id": "6839746144",
-      "title": "Rubel & Orquestra (Ao Vivo)",
-      "artist": "Rubel",
-      "url": "https://music.apple.com/jp/album/rubel-orquestra-ao-vivo/6839746144?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/d1/d6/71d1d6e0-e2db-37a9-0bf7-0e66d236e534/711641324393.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-10",
-      "trackCount": 20,
-      "kind": "album",
-      "genres": [
-        "MPB",
-        "Music",
-        "Brazilian"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6843981762",
       "title": "tfkpourlafindumonde? - EP",
       "artist": "ฌอน",
@@ -3826,6 +3809,22 @@
         "Punk",
         "Music",
         "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6840173444",
+      "title": "Romance",
+      "artist": "Quest",
+      "url": "https://music.apple.com/jp/album/romance/6840173444?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/7b/68/657b6880-c8cf-90fe-aca5-1de167e96451/1200220562862.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-10",
+      "trackCount": 9,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
       ],
       "tagline": null
     },
