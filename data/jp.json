@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:00:30.856Z",
+  "generatedAt": "2026-12-15T18:00:31.066Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -1007,22 +1007,6 @@
       "kind": "album",
       "genres": [
         "Folk",
-        "Music"
-      ],
-      "tagline": "New Deluxe Edition"
-    },
-    {
-      "id": "6814651927",
-      "title": "Turnstiles - 50th Anniversary",
-      "artist": "Billy Joel",
-      "url": "https://music.apple.com/jp/album/turnstiles-50th-anniversary/6814651927?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/dc/67/b0dc6744-98a6-e39d-57db-6c7ac7972876/196874806500.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-11",
-      "trackCount": 67,
-      "kind": "album",
-      "genres": [
-        "Rock",
         "Music"
       ],
       "tagline": "New Deluxe Edition"
@@ -3545,6 +3529,22 @@
         "Music"
       ],
       "tagline": "New EP"
+    },
+    {
+      "id": "6830187242",
+      "title": "Nach Uns Die Sintflut",
+      "artist": "Harpyie",
+      "url": "https://music.apple.com/jp/album/nach-uns-die-sintflut/6830187242?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/ad/a1/dfada1d1-1782-b474-dd36-c18cfc0b8383/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music"
+      ],
+      "tagline": null
     },
     {
       "id": "6837226240",
