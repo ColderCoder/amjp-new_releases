@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:00:31.381Z",
+  "generatedAt": "2026-12-15T08:00:30.856Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -3379,6 +3379,174 @@
       "tagline": null
     },
     {
+      "id": "6840081597",
+      "title": "DERNIER ECHEC",
+      "artist": "Frs taga",
+      "url": "https://music.apple.com/jp/album/dernier-echec/6840081597?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/7b/24/a97b241f-b95d-6152-ba49-908d132a7671/3596975226592_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 15,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6841701275",
+      "title": "Buck 30 - Single",
+      "artist": "Big Mo & Graham Barham",
+      "url": "https://music.apple.com/jp/album/buck-30-single/6841701275?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/fe/2c/5dfe2ce0-bd20-7432-d590-9bb3410abcb0/808391418592.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 1,
+      "kind": "single",
+      "genres": [
+        "Hip-Hop",
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6834427060",
+      "title": "Squaring the Circle",
+      "artist": "HONEYMOAN",
+      "url": "https://music.apple.com/jp/album/squaring-the-circle/6834427060?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/65/57/d8655797-8dd5-eb5f-510f-53d101e56689/artwork.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Alternative"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833131339",
+      "title": "Solo Eight (Vol. 2)",
+      "artist": "Marc Djokic",
+      "url": "https://music.apple.com/jp/album/solo-eight-vol-2/6833131339?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/32/d7/b432d7db-7bdd-7873-7deb-3abc4db88956/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 17,
+      "kind": "album",
+      "genres": [
+        "Classical",
+        "Music",
+        "Solo Instrumental",
+        "Violin"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "1872707083",
+      "title": "Giya Kancheli: Simple Music For Piano",
+      "artist": "Olga Jegunova",
+      "url": "https://music.apple.com/jp/album/giya-kancheli-simple-music-for-piano/1872707083?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/e0/84/d6e084c1-4071-c526-f10e-b977482be3a7/820200023971.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 33,
+      "kind": "album",
+      "genres": [
+        "Classical",
+        "Music",
+        "Solo Instrumental",
+        "Piano"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6812089858",
+      "title": "À Sombra do Mar - EP",
+      "artist": "Inês é Morta",
+      "url": "https://music.apple.com/jp/album/%C3%A0-sombra-do-mar-ep/6812089858?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/dd/03/93dd03eb-dca5-af89-e9f3-28b974b9430e/0.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Alternative",
+        "Punk"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6844248351",
+      "title": "Mile High Pack - EP",
+      "artist": "Lithe",
+      "url": "https://music.apple.com/jp/album/mile-high-pack-ep/6844248351?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/e8/7f/7ce87fa6-0ef4-8c5c-1ce6-214c36f2aea0/075679541499.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6838503409",
+      "title": "Hetkiä hiljaisuudessa",
+      "artist": "Trio Ajankajo",
+      "url": "https://music.apple.com/jp/album/hetki%C3%A4-hiljaisuudessa/6838503409?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/52/f6/c252f6c6-46ea-168a-782c-5b1e92a2efc4/6420617452865.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Christian",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6839044247",
+      "title": "Fête foraine (Édition deluxe)",
+      "artist": "Christophe Maé",
+      "url": "https://music.apple.com/jp/album/f%C3%AAte-foraine-%C3%A9dition-deluxe/6839044247?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/9e/1d/639e1d39-ba5e-651b-fe0b-bcf2759c2b11/1200220523856.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 15,
+      "kind": "album",
+      "genres": [
+        "French Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6837420972",
+      "title": "HBK - EP",
+      "artist": "Gabzy",
+      "url": "https://music.apple.com/jp/album/hbk-ep/6837420972?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/8a/13/048a1304-c238-0c6d-3065-522315f4b602/4863628.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-11",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "R&B/Soul",
+        "Music"
+      ],
+      "tagline": "New EP"
+    },
+    {
       "id": "6837226240",
       "title": "2:FACE - EP",
       "artist": "TAKARA",
@@ -3825,6 +3993,23 @@
       "genres": [
         "Hip-Hop/Rap",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6840127940",
+      "title": "Dilsinho do Velho Testamento - Vol.1 (Ao Vivo)",
+      "artist": "Dilsinho",
+      "url": "https://music.apple.com/jp/album/dilsinho-do-velho-testamento-vol-1-ao-vivo/6840127940?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/9e/af/0a9eaf6f-875d-e373-51b4-8227af660025/196875037354.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-10",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Pagode",
+        "Music",
+        "Brazilian"
       ],
       "tagline": null
     },
@@ -4811,191 +4996,6 @@
         "Music",
         "Singer/Songwriter",
         "Contemporary Singer/Songwriter"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6825716862",
-      "title": "N=MIXX -Japanese ver.- - EP",
-      "artist": "NMIXX",
-      "url": "https://music.apple.com/jp/album/n-mixx-japanese-ver-ep/6825716862?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/f2/d9/8cf2d965-7445-8979-9435-a8f0ee3e1316/1200220359806.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "K-Pop",
-        "Music",
-        "Pop"
-      ],
-      "tagline": "New EP"
-    },
-    {
-      "id": "6833721622",
-      "title": "Love & Raw",
-      "artist": "EXILE TAKAHIRO",
-      "url": "https://music.apple.com/jp/album/love-raw/6833721622?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/b2/cf/b0b2cf06-3eb3-a2a5-7fbd-8584ef7be50d/ANTCD-A0000021574.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 15,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6833570173",
-      "title": "Room for the Elephant",
-      "artist": "Nils Frahm",
-      "url": "https://music.apple.com/jp/album/room-for-the-elephant/6833570173?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/5c/5a/d15c5a34-d509-61aa-11dc-7aa317f6e6a7/4069472018117_3000.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Ambient",
-        "Music",
-        "Electronic",
-        "Electronica"
-      ],
-      "tagline": "New Album"
-    },
-    {
-      "id": "6838503072",
-      "title": "PISCIS - EP",
-      "artist": "Jere Klein",
-      "url": "https://music.apple.com/jp/album/piscis-ep/6838503072?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/85/0d/6c850db6-d890-8cfe-7bd5-1c57012b3ddf/711641186205.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Urbano latino",
-        "Music",
-        "Latin"
-      ],
-      "tagline": "New EP"
-    },
-    {
-      "id": "6843156215",
-      "title": "Sessions",
-      "artist": "Yung Miami",
-      "url": "https://music.apple.com/jp/album/sessions/6843156215?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/fc/74/06fc7443-8506-70ba-6c77-c9fd281a33d3/26UM1IM55865.rgb.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-08",
-      "trackCount": 3,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": "Sessions"
-    },
-    {
-      "id": "6841415341",
-      "title": "Planet Crafter - The Magnetaris (Original Game Soundtrack) - EP",
-      "artist": "Benjamin Young",
-      "url": "https://music.apple.com/jp/album/planet-crafter-the-magnetaris-original-game-soundtrack-ep/6841415341?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/74/4f/88744f15-6e27-382b-8afb-a6a4211e5494/3663729491329_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music",
-        "Electronic",
-        "Ambient"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6838361976",
-      "title": "Atrabancado - EP",
-      "artist": "DNZA, Undrwght & Entrañas",
-      "url": "https://music.apple.com/jp/album/atrabancado-ep/6838361976?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/fe/8d/6afe8d40-26ea-2da3-4bea-e3103514f971/840200581967_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music",
-        "Dance"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6821106216",
-      "title": "Fragile Wine - EP",
-      "artist": "Mary McGuinness",
-      "url": "https://music.apple.com/jp/album/fragile-wine-ep/6821106216?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/35/9a/29359ab3-b1b5-b94f-f640-28a2062901b2/885288811803.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Country",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835412346",
-      "title": "Void Transmission - EP",
-      "artist": "Åre:gone",
-      "url": "https://music.apple.com/jp/album/void-transmission-ep/6835412346?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/bc/31/99bc31a3-7a6c-ef77-27da-f9c7c9502d03/8718723334679.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6840326902",
-      "title": "Pala elämää",
-      "artist": "Viis pientä",
-      "url": "https://music.apple.com/jp/album/pala-el%C3%A4m%C3%A4%C3%A4/6840326902?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/1d/ca/c61dca7b-b82d-4509-5b0b-6fb58fde5adf/711641407942.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Rock",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839970691",
-      "title": "CHƯƠNG 2: BỐC ĐỒNG VÀ CÒN NHIỀU KHỜ DẠI - Single",
-      "artist": "Chi Xê",
-      "url": "https://music.apple.com/jp/album/ch%C6%B0%C6%A1ng-2-b%E1%BB%91c-%C4%91%E1%BB%93ng-v%C3%A0-c%C3%B2n-nhi%E1%BB%81u-kh%E1%BB%9D-d%E1%BA%A1i-single/6839970691?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/6e/34/046e3409-0e5d-0ef6-a812-45e258635bde/26UM1IM52887.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-08",
-      "trackCount": 3,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
       ],
       "tagline": null
     }
