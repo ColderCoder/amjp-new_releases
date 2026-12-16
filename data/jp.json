@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:00:31.758Z",
+  "generatedAt": "2026-12-16T12:00:31.280Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2958,6 +2958,23 @@
       "tagline": null
     },
     {
+      "id": "6841930225",
+      "title": "HARLEM",
+      "artist": "LATACHE1.7",
+      "url": "https://music.apple.com/jp/album/harlem/6841930225?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/12/38/6312384b-d8c2-5525-aff4-337631409a5e/1200220583423.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-11",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Rap",
+        "Music",
+        "Hip-Hop/Rap"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6830046502",
       "title": "Yksityistilaisuus - EP",
       "artist": "Eino Runovaara",
@@ -4761,23 +4778,6 @@
       "genres": [
         "Hip-Hop/Rap",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841930225",
-      "title": "HARLEM",
-      "artist": "LATACHE1.7",
-      "url": "https://music.apple.com/jp/album/harlem/6841930225?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/12/38/6312384b-d8c2-5525-aff4-337631409a5e/1200220583423.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-10",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Rap",
-        "Music",
-        "Hip-Hop/Rap"
       ],
       "tagline": null
     },
