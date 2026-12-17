@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:00:31.793Z",
+  "generatedAt": "2026-12-17T20:00:32.798Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -425,6 +425,23 @@
         "Classical Crossover",
         "Music",
         "Classical"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6841213997",
+      "title": "SANTOS - EP",
+      "artist": "rocco",
+      "url": "https://music.apple.com/jp/album/santos-ep/6841213997?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/e8/14/23e814a4-ce4e-8e50-5d44-2bba838ffb90/823375633778_Cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop",
+        "Music",
+        "Hip-Hop/Rap"
       ],
       "tagline": null
     },
@@ -3619,22 +3636,6 @@
       "tagline": null
     },
     {
-      "id": "6839489183",
-      "title": "Metasequoia Ep - EP",
-      "artist": "blend house & sucola",
-      "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%82%BF%E3%82%BB%E3%82%B3%E3%82%A4%E3%82%A2-ep-ep/6839489183?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/41/ae/ee41aeb1-8130-9750-c3f3-01729c48113c/bigup14673175.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-16",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6805646334",
       "title": "Uncharted",
       "artist": "Less Than Jake",
@@ -3843,7 +3844,7 @@
       "title": "NYE 2027 (DJ Mix)",
       "artist": "BAMBII",
       "url": "https://music.apple.com/jp/album/nye-2027-dj-mix/6842734161?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/07/21/59072119-d432-7eab-e093-dd8d40685466/024e957b-66ac-48b2-beb5-160e6d0e5cb5.jpg/632x632bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/5f/e6/b75fe659-ef1b-aa86-3a8f-92c930df7bd9/7403b603-1ba0-4e29-8e3e-3b8acac8db9a.png/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-12-15",
       "trackCount": 35,
@@ -4862,7 +4863,7 @@
       "title": "Head Trip (DJ Mix)",
       "artist": "Dom Dolla & KETTAMA",
       "url": "https://music.apple.com/jp/album/head-trip-dj-mix/6847880121?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/0d/f6/0f0df6d4-10e8-d2c5-068f-aeafcf9eec26/4ede89fd-1eec-4585-9550-9454db8e86bd.png/632x632bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/e1/0a/e5e10a33-b0ef-2ef9-50a1-a85b3a9a97d4/a7da5935-37ed-47c8-9abd-ff65cee58152.jpg/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-10-11",
       "trackCount": 30,
