@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:00:31.980Z",
+  "generatedAt": "2026-12-17T23:00:30.698Z",
   "source": "https://music.apple.com/jp/room/6845791472?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6845791472?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -963,6 +963,22 @@
       "kind": "album",
       "genres": [
         "Pop",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6841393427",
+      "title": "Victoria 2 - EP",
+      "artist": "Indochine",
+      "url": "https://music.apple.com/jp/album/victoria-2-ep/6841393427?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/c8/c5/6bc8c522-9219-934c-e2d7-d3b8a4be3d26/196875028000.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Rock",
         "Music"
       ],
       "tagline": null
@@ -2587,6 +2603,23 @@
       "tagline": null
     },
     {
+      "id": "6845223735",
+      "title": "LA GALERÍA - EP",
+      "artist": "Juseph",
+      "url": "https://music.apple.com/jp/album/la-galer%C3%ADa-ep/6845223735?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/fa/19/a2fa19c1-95ec-2aa6-df3d-43440b1edc39/711641537038.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Urbano latino",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6843206503",
       "title": "Faux Poly Mix Series 006: Neida (DJ Mix)",
       "artist": "Neida",
@@ -2725,6 +2758,23 @@
         "Soundtrack"
       ],
       "tagline": null
+    },
+    {
+      "id": "6841713290",
+      "title": "SWAGUU (DELUXE)",
+      "artist": "Seyi Vibez",
+      "url": "https://music.apple.com/jp/album/swaguu-deluxe/6841713290?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/0a/25/210a2511-09f3-975f-1757-ce20121fa089/199316866919_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-17",
+      "trackCount": 20,
+      "kind": "album",
+      "genres": [
+        "Afrobeats",
+        "Music",
+        "African"
+      ],
+      "tagline": "New Album"
     },
     {
       "id": "6845201554",
@@ -2935,6 +2985,23 @@
       "tagline": null
     },
     {
+      "id": "6841688323",
+      "title": "Sinfønico",
+      "artist": "Pablo Alborán",
+      "url": "https://music.apple.com/jp/album/sinf%C3%B8nico/6841688323?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/de/af/cfdeaffc-3c35-21ef-0c00-a040820547dc/1200220518371.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-17",
+      "trackCount": 21,
+      "kind": "album",
+      "genres": [
+        "Pop in Spanish",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6841204508",
       "title": "Murda Season",
       "artist": "BabyBoyy",
@@ -3071,7 +3138,7 @@
         "Alternative",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Release"
     },
     {
       "id": "6839217616",
@@ -3583,55 +3650,6 @@
       "genres": [
         "J-Pop",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842260117",
-      "title": "Puzzle - EP",
-      "artist": "Yusei Yagi",
-      "url": "https://music.apple.com/jp/album/puzzle-ep/6842260117?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/89/6f/49896f11-098e-69ba-a5f0-92954363d0a7/26UM1IM52486.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-16",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839115133",
-      "title": "Junk Pop REMIXES - EP",
-      "artist": "ผ้าอ้อม99999",
-      "url": "https://music.apple.com/jp/album/junk-pop-remixes-ep/6839115133?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/ff/70/2cff707b-cd6b-0709-e557-8f2f7b0b8194/711641392972.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-16",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839065094",
-      "title": "Song, Song, Song, Song - EP",
-      "artist": "Massage Attack",
-      "url": "https://music.apple.com/jp/album/song-song-song-song-ep/6839065094?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/52/7e/a6527e0d-4776-a742-ef78-9971784f75bc/4525853912097.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-16",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Rock",
-        "Music",
-        "Alternative"
       ],
       "tagline": null
     },
@@ -4232,23 +4250,6 @@
         "Hip-Hop/Rap",
         "Music",
         "New Age"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6834773335",
-      "title": "Soraneirinamaakubi",
-      "artist": "Uutubo",
-      "url": "https://music.apple.com/jp/album/soraneirinamaakubi/6834773335?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/ec/c4/75ecc4fa-24f2-20af-6dbe-0facfc93713c/4550796668657_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-12",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music",
-        "Alternative"
       ],
       "tagline": null
     },
