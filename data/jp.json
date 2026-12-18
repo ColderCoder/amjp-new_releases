@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:00:30.870Z",
+  "generatedAt": "2026-12-18T03:00:30.610Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2289,6 +2289,23 @@
       "tagline": null
     },
     {
+      "id": "6838857254",
+      "title": "Concreto quente, Vol. 2",
+      "artist": "Thiago França & A Espetacular Charanga do França",
+      "url": "https://music.apple.com/jp/album/concreto-quente-vol-2/6838857254?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/60/47/326047a6-739d-6f5a-23bb-f2cafe7745c7/8721639832870.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 17,
+      "kind": "album",
+      "genres": [
+        "Brazilian",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6846210621",
       "title": "Zoo Crew",
       "artist": "THF LIL LAW",
@@ -2585,23 +2602,6 @@
       "genres": [
         "Electronic",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6843190927",
-      "title": "Dure Vie 271: Cinthie (DJ Mix)",
-      "artist": "Cinthie",
-      "url": "https://music.apple.com/jp/album/dure-vie-271-cinthie-dj-mix/6843190927?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/27/7e/88277e9c-3885-ad9c-9716-419e93b93b58/69d1a97f-f2ee-4d06-8a33-4eb975679094.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-18",
-      "trackCount": 14,
-      "kind": "album",
-      "genres": [
-        "House",
-        "Music",
-        "Dance"
       ],
       "tagline": null
     },
