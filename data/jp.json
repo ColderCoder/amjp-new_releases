@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:00:30.703Z",
+  "generatedAt": "2026-12-18T13:00:33.399Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -174,6 +174,23 @@
         "Music"
       ],
       "tagline": null
+    },
+    {
+      "id": "6848977358",
+      "title": "Apple Music Live",
+      "artist": "Baby Keem",
+      "url": "https://music.apple.com/jp/album/apple-music-live/6848977358?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/f0/ae/c3f0aebc-da84-7783-c870-40d7b3419a06/196875115533.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 40,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music",
+        "Rap"
+      ],
+      "tagline": "Exclusive Album"
     },
     {
       "id": "6833975353",
@@ -2619,22 +2636,6 @@
         "House",
         "Music",
         "Dance"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836827938",
-      "title": "Radio Citizen Reworks & Remixes",
-      "artist": "Radio Citizen",
-      "url": "https://music.apple.com/jp/album/radio-citizen-reworks-remixes/6836827938?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/17/1d/47171dc1-edda-d412-9eb6-490c14c63eae/70455.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-18",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
       ],
       "tagline": null
     },
