@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:00:30.610Z",
+  "generatedAt": "2026-12-18T05:00:30.703Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -293,6 +293,23 @@
         "Hip-Hop/Rap"
       ],
       "tagline": null
+    },
+    {
+      "id": "6845759311",
+      "title": "Una Vez Mas",
+      "artist": "Herencia De Grandes",
+      "url": "https://music.apple.com/jp/album/una-vez-mas/6845759311?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/83/52/bf83522f-7f91-2bac-09cb-1e63e37316f2/196875089193.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 15,
+      "kind": "album",
+      "genres": [
+        "Música Mexicana",
+        "Music",
+        "Latin"
+      ],
+      "tagline": "New Album"
     },
     {
       "id": "6844826328",
@@ -609,6 +626,22 @@
         "Hip-Hop",
         "Music",
         "Hip-Hop/Rap"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6844335211",
+      "title": "P-Valley: Episode 4 (Music From the Original TV Series) - Single",
+      "artist": "P-Valley",
+      "url": "https://music.apple.com/jp/album/p-valley-episode-4-music-from-the-original-tv-series-single/6844335211?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/74/14/057414a1-dc28-aea4-d82f-75700ccec3ad/093624810438.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 3,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
       ],
       "tagline": null
     },
@@ -3892,22 +3925,6 @@
       "tagline": null
     },
     {
-      "id": "6843186863",
-      "title": "Zombie Walker - EP",
-      "artist": "Deema",
-      "url": "https://music.apple.com/jp/album/zombie-walker-ep/6843186863?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/b5/66/a9b56665-4636-8b42-4389-ec8b7b4c0017/075679542007.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-16",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6838227684",
       "title": "The Gradation",
       "artist": "KOZ",
@@ -4452,23 +4469,6 @@
         "Original Score",
         "Music",
         "Soundtrack"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6835534086",
-      "title": "תירוצים וסיבות",
-      "artist": "Ori Marom",
-      "url": "https://music.apple.com/jp/album/%D7%AA%D7%99%D7%A8%D7%95%D7%A6%D7%99%D7%9D-%D7%95%D7%A1%D7%99%D7%91%D7%95%D7%AA/6835534086?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/e2/ea/a5e2eaa8-4d12-f654-52e0-87bf5466286b/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-13",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Indie Rock",
-        "Music",
-        "Alternative"
       ],
       "tagline": null
     },
