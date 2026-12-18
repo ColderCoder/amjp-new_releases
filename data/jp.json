@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:00:31.847Z",
+  "generatedAt": "2026-12-18T01:00:32.014Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -87,6 +87,23 @@
       "genres": [
         "J-Pop",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6833896635",
+      "title": "Pulse",
+      "artist": "山田玲",
+      "url": "https://music.apple.com/jp/album/pulse/6833896635?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/6f/96/dd6f961f-ed96-c7ce-2a36-00c2f9c52c86/4582530660825_cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Jazz",
+        "Music",
+        "Instrumental"
       ],
       "tagline": null
     },
@@ -224,7 +241,7 @@
         "Music",
         "Soundtrack"
       ],
-      "tagline": null
+      "tagline": "New Soundtrack"
     },
     {
       "id": "6842996876",
@@ -406,7 +423,7 @@
         "Music",
         "Hip-Hop/Rap"
       ],
-      "tagline": null
+      "tagline": "New DJ Mix"
     },
     {
       "id": "6837362660",
@@ -439,7 +456,7 @@
         "Children's Music",
         "Music"
       ],
-      "tagline": null
+      "tagline": "New Album"
     },
     {
       "id": "6843150277",
@@ -456,7 +473,7 @@
         "Music",
         "Soundtrack"
       ],
-      "tagline": null
+      "tagline": "New EP"
     },
     {
       "id": "6833816064",
@@ -627,6 +644,24 @@
         "Music",
         "Latin",
         "Pop in Spanish"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6843270310",
+      "title": "Race Day Rev-Up: Las Vegas (DJ Mix)",
+      "artist": "Siobhan Bell",
+      "url": "https://music.apple.com/jp/album/race-day-rev-up-las-vegas-dj-mix/6843270310?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/08/52/510852ad-ff43-3702-fdaa-c610488b39b0/0cd0ab19-549e-47f6-8b78-6949a4cf1714.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 25,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "R&B/Soul",
+        "Contemporary R&B"
       ],
       "tagline": null
     },
@@ -1573,6 +1608,25 @@
       "genres": [
         "Hip-Hop/Rap",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842236847",
+      "title": "Elevator Music: Mia Moretti (DJ Mix)",
+      "artist": "Mia Moretti",
+      "url": "https://music.apple.com/jp/album/elevator-music-mia-moretti-dj-mix/6842236847?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/c2/12/63c212ee-7f65-a2a5-747b-396459ad161c/897fc87f-c789-4697-ba7d-30891a896186.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 17,
+      "kind": "album",
+      "genres": [
+        "House",
+        "Music",
+        "Dance",
+        "R&B/Soul",
+        "Disco"
       ],
       "tagline": null
     },
@@ -2548,40 +2602,6 @@
         "House",
         "Music",
         "Dance"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844830770",
-      "title": "Dure Vie 305: Zaatar (DJ Mix)",
-      "artist": "Zaatar زَعْتَر⁩",
-      "url": "https://music.apple.com/jp/album/dure-vie-305-zaatar-dj-mix/6844830770?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/67/3b/35673b6d-0489-8126-41e0-d6174614c376/7d3c4f95-2a05-48c0-88f9-326d02a36b73.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-18",
-      "trackCount": 17,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6817546609",
-      "title": "First Contact - EP",
-      "artist": "Kontact",
-      "url": "https://music.apple.com/jp/album/first-contact-ep/6817546609?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/d7/17/22d717e9-040c-dd84-c330-5a9b7fcb848d/885288717747.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-18",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock"
       ],
       "tagline": null
     },
@@ -4436,24 +4456,6 @@
       "tagline": null
     },
     {
-      "id": "6833021038",
-      "title": "Fly Intergalactic Gangsta Schitt",
-      "artist": "Tripmastaz",
-      "url": "https://music.apple.com/jp/album/fly-intergalactic-gangsta-schitt/6833021038?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/45/36/284536d1-a7e2-1f64-cf17-27e321bae1dc/4070209016351_3000.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Techno",
-        "Music",
-        "Dance",
-        "Electronic"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6835534086",
       "title": "תירוצים וסיבות",
       "artist": "Ori Marom",
@@ -4725,23 +4727,6 @@
       "tagline": null
     },
     {
-      "id": "6845262073",
-      "title": "Hardwell at EDC Orlando 2026: Kinetic Field Stage (DJ Mix)",
-      "artist": "Hardwell",
-      "url": "https://music.apple.com/jp/album/hardwell-at-edc-orlando-2026-kinetic-field-stage-dj-mix/6845262073?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/6a/f6/526af6c5-dedd-c20d-fe40-1aed535a5463/471744bd-8c22-4c1c-995a-c0cd4acc293d.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-11-08",
-      "trackCount": 26,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "Electronic"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6842167870",
       "title": "ALVES at EDC Orlando 2026: Stereo Bloom Stage (DJ Mix)",
       "artist": "ALVES",
@@ -4876,6 +4861,23 @@
         "House",
         "Music",
         "Dance"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6845217655",
+      "title": "Diplo's Run Club: Diplo in New York, 2026 (DJ Mix)",
+      "artist": "Diplo",
+      "url": "https://music.apple.com/jp/album/diplos-run-club-diplo-in-new-york-2026-dj-mix/6845217655?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/14/d3/d814d317-66e3-b1ad-cf3a-7891635ddef9/3e8c7eee-cefb-48e7-a545-3a170d060ef6.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-10-24",
+      "trackCount": 37,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "Electronic"
       ],
       "tagline": null
     },
