@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:00:32.634Z",
+  "generatedAt": "2026-12-19T08:00:30.478Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2639,6 +2639,73 @@
       "tagline": null
     },
     {
+      "id": "6844861752",
+      "title": "DeePleasure 2026, Vol. 15 (DJ Mix)",
+      "artist": "Leslie JayCee & Bowen",
+      "url": "https://music.apple.com/jp/album/deepleasure-2026-vol-15-dj-mix/6844861752?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/19/dd/4c19dd8f-d935-2c13-b07f-f607fe6548cb/d9b487df-e77d-4d40-a787-e55af648d21d.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 25,
+      "kind": "album",
+      "genres": [
+        "House",
+        "Music",
+        "Dance"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836827938",
+      "title": "Radio Citizen Reworks & Remixes",
+      "artist": "Radio Citizen",
+      "url": "https://music.apple.com/jp/album/radio-citizen-reworks-remixes/6836827938?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/17/1d/47171dc1-edda-d412-9eb6-490c14c63eae/70455.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Electronic",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6843190927",
+      "title": "Dure Vie 271: Cinthie (DJ Mix)",
+      "artist": "Cinthie",
+      "url": "https://music.apple.com/jp/album/dure-vie-271-cinthie-dj-mix/6843190927?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/27/7e/88277e9c-3885-ad9c-9716-419e93b93b58/69d1a97f-f2ee-4d06-8a33-4eb975679094.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "House",
+        "Music",
+        "Dance"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6844830770",
+      "title": "Dure Vie 305: Zaatar (DJ Mix)",
+      "artist": "Zaatar زَعْتَر⁩",
+      "url": "https://music.apple.com/jp/album/dure-vie-305-zaatar-dj-mix/6844830770?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/67/3b/35673b6d-0489-8126-41e0-d6174614c376/7d3c4f95-2a05-48c0-88f9-326d02a36b73.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 17,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "Techno"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6838718679",
       "title": "Lost Boy",
       "artist": "Ryota Kawabata",
@@ -3925,6 +3992,22 @@
       "tagline": null
     },
     {
+      "id": "6843186863",
+      "title": "Zombie Walker - EP",
+      "artist": "Deema",
+      "url": "https://music.apple.com/jp/album/zombie-walker-ep/6843186863?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/b5/66/a9b56665-4636-8b42-4389-ec8b7b4c0017/075679542007.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-16",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6838227684",
       "title": "The Gradation",
       "artist": "KOZ",
@@ -4473,100 +4556,19 @@
       "tagline": null
     },
     {
-      "id": "6839327093",
-      "title": "Dopa",
-      "artist": "lj",
-      "url": "https://music.apple.com/jp/album/dopa/6839327093?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/31/21/d9312143-11d6-d8e4-31ba-ab3c25b45b53/4550797005512_cover.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-12",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music",
-        "New Age"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6834773335",
-      "title": "Soraneirinamaakubi",
-      "artist": "Uutubo",
-      "url": "https://music.apple.com/jp/album/soraneirinamaakubi/6834773335?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/ec/c4/75ecc4fa-24f2-20af-6dbe-0facfc93713c/4550796668657_cover.jpg/632x632bb.jpg",
+      "id": "6835534086",
+      "title": "תירוצים וסיבות",
+      "artist": "Ori Marom",
+      "url": "https://music.apple.com/jp/album/%D7%AA%D7%99%D7%A8%D7%95%D7%A6%D7%99%D7%9D-%D7%95%D7%A1%D7%99%D7%91%D7%95%D7%AA/6835534086?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/e2/ea/a5e2eaa8-4d12-f654-52e0-87bf5466286b/cover.jpg/632x632bb.jpg",
       "explicit": false,
-      "releaseDate": "2026-12-12",
-      "trackCount": 8,
+      "releaseDate": "2026-12-13",
+      "trackCount": 12,
       "kind": "album",
       "genres": [
-        "J-Pop",
+        "Indie Rock",
         "Music",
         "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837172793",
-      "title": "infinity - EP",
-      "artist": "NEWTREND",
-      "url": "https://music.apple.com/jp/album/infinity-ep/6837172793?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/6c/99/ab6c9945-4863-1a2a-7a65-7ef07e8ed5ee/VEATP-46130.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-12",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836072471",
-      "title": "The Thanx",
-      "artist": "TOMY",
-      "url": "https://music.apple.com/jp/album/the-thanx/6836072471?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/cb/ba/bbcbbad3-177b-96c4-940f-e5f922f61f56/4550796789284_cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-12",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6840847043",
-      "title": "Zepp Live Tour \"Blue Adolescence\" at Zepp Haneda(TOKYO)",
-      "artist": "Soma Saito",
-      "url": "https://music.apple.com/jp/album/zepp-live-tour-blue-adolescence-at-zepp-haneda-tokyo/6840847043?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/e0/58/b0e058a6-fc33-4272-08d5-2edfa7eda53e/4547366870640.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-12",
-      "trackCount": 18,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842334565",
-      "title": "TEAM KAWAII LAB. HOLIDAY COLLECTION - EP",
-      "artist": "Various Artists",
-      "url": "https://music.apple.com/jp/album/team-kawaii-lab-holiday-collection-ep/6842334565?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/7e/e3/9b7ee3a6-313b-e40a-5da9-720867151a40/711641348344.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-12",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
       ],
       "tagline": null
     },
