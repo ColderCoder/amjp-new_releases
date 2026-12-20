@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:00:32.056Z",
+  "generatedAt": "2026-12-20T15:00:31.289Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -10,6 +10,23 @@
   "requestedSectionTitle": "New This Week",
   "itemCount": 300,
   "items": [
+    {
+      "id": "6845515308",
+      "title": "Christmas with Delta (Live at Apple Music Hall) - EP",
+      "artist": "Delta Goodrem",
+      "url": "https://music.apple.com/jp/album/christmas-with-delta-live-at-apple-music-hall-ep/6845515308?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/38/8d/13388d3d-917d-000d-709f-4bb84165efa7/5037300096384.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-21",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Christmas",
+        "Music",
+        "Holiday"
+      ],
+      "tagline": null
+    },
     {
       "id": "6845291710",
       "title": "Welcome 2 The Real World - EP",
@@ -2689,40 +2706,6 @@
       "tagline": null
     },
     {
-      "id": "6844830770",
-      "title": "Dure Vie 305: Zaatar (DJ Mix)",
-      "artist": "Zaatar زَعْتَر⁩",
-      "url": "https://music.apple.com/jp/album/dure-vie-305-zaatar-dj-mix/6844830770?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/67/3b/35673b6d-0489-8126-41e0-d6174614c376/7d3c4f95-2a05-48c0-88f9-326d02a36b73.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-18",
-      "trackCount": 17,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6817546609",
-      "title": "First Contact - EP",
-      "artist": "Kontact",
-      "url": "https://music.apple.com/jp/album/first-contact-ep/6817546609?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/d7/17/22d717e9-040c-dd84-c330-5a9b7fcb848d/885288717747.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-18",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6838718679",
       "title": "Lost Boy",
       "artist": "Ryota Kawabata",
@@ -4897,6 +4880,23 @@
         "Dance",
         "Music",
         "House"
+      ],
+      "tagline": "Exclusive DJ Mix"
+    },
+    {
+      "id": "6847315714",
+      "title": "Head Trip (DJ Mix)",
+      "artist": "Calvin Harris",
+      "url": "https://music.apple.com/jp/album/head-trip-dj-mix/6847315714?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ca/00/a4ca0017-90fc-b06a-1535-af5d862cfe46/44b80510-f512-40b2-a366-4941e8c515e8.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-10-11",
+      "trackCount": 21,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "Electronic"
       ],
       "tagline": "Exclusive DJ Mix"
     },
