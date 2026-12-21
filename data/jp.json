@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:00:31.891Z",
+  "generatedAt": "2026-12-21T20:00:31.861Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -4417,7 +4417,7 @@
       "title": "NYE 2027 (DJ Mix)",
       "artist": "BAMBII",
       "url": "https://music.apple.com/jp/album/nye-2027-dj-mix/6842734161?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/5f/e6/b75fe659-ef1b-aa86-3a8f-92c930df7bd9/7403b603-1ba0-4e29-8e3e-3b8acac8db9a.png/632x632bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/b7/d1/fab7d157-f9ba-80f6-3729-98409d2d6598/cb42ebef-9a77-4b58-a4bf-f8b3e74b57db.png/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-12-15",
       "trackCount": 35,
@@ -4433,14 +4433,15 @@
       "title": "NYE 2027 (DJ Mix)",
       "artist": "Alesso",
       "url": "https://music.apple.com/jp/album/nye-2027-dj-mix/6842211880?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/92/65/83926589-6dc5-d2cf-d067-81e134f1ebff/a3472759-fc14-4871-9c91-ec4c578a91dc.jpg/632x632bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/632x632bb.jpg",
       "explicit": true,
       "releaseDate": "2026-12-15",
       "trackCount": 18,
       "kind": "album",
       "genres": [
         "Dance",
-        "Music"
+        "Music",
+        "Electronic"
       ],
       "tagline": "Exclusive DJ Mix"
     },
