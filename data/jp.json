@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:00:30.338Z",
+  "generatedAt": "2026-12-21T05:00:33.236Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -25,7 +25,24 @@
         "Music",
         "Holiday"
       ],
-      "tagline": null
+      "tagline": "Christmas EP"
+    },
+    {
+      "id": "6845700015",
+      "title": "To Die For Love (Original Soundtrack)",
+      "artist": "Barlow & Bear",
+      "url": "https://music.apple.com/jp/album/to-die-for-love-original-soundtrack/6845700015?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/4a/87/dd4a8752-325d-60d6-4cb3-2d9164347286/075679541864.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-21",
+      "trackCount": 16,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music",
+        "Musicals"
+      ],
+      "tagline": "New Soundtrack"
     },
     {
       "id": "6837435313",
@@ -3988,22 +4005,6 @@
         "Dance",
         "Music",
         "House"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6843186863",
-      "title": "Zombie Walker - EP",
-      "artist": "Deema",
-      "url": "https://music.apple.com/jp/album/zombie-walker-ep/6843186863?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/b5/66/a9b56665-4636-8b42-4389-ec8b7b4c0017/075679542007.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-16",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
       ],
       "tagline": null
     },
