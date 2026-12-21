@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:00:31.289Z",
+  "generatedAt": "2026-12-21T03:00:30.338Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -26,6 +26,23 @@
         "Holiday"
       ],
       "tagline": null
+    },
+    {
+      "id": "6837435313",
+      "title": "The Gilded Age: Season 4 (Soundtrack from the HBO® Original Series)",
+      "artist": "Harry Gregson-Williams & Rupert Gregson-Williams",
+      "url": "https://music.apple.com/jp/album/the-gilded-age-season-4-soundtrack-from-the-hbo/6837435313?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/37/3a/a8373ad7-0c3f-e51f-2a66-5a9187a1e229/794043230820.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-20",
+      "trackCount": 29,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music",
+        "Pop"
+      ],
+      "tagline": "New Soundtrack"
     },
     {
       "id": "6845291710",
@@ -2685,23 +2702,6 @@
       "genres": [
         "Electronic",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6843190927",
-      "title": "Dure Vie 271: Cinthie (DJ Mix)",
-      "artist": "Cinthie",
-      "url": "https://music.apple.com/jp/album/dure-vie-271-cinthie-dj-mix/6843190927?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/27/7e/88277e9c-3885-ad9c-9716-419e93b93b58/69d1a97f-f2ee-4d06-8a33-4eb975679094.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-18",
-      "trackCount": 14,
-      "kind": "album",
-      "genres": [
-        "House",
-        "Music",
-        "Dance"
       ],
       "tagline": null
     },
