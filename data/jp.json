@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:00:33.236Z",
+  "generatedAt": "2026-12-21T08:00:30.526Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2723,6 +2723,123 @@
       "tagline": null
     },
     {
+      "id": "6843190927",
+      "title": "Dure Vie 271: Cinthie (DJ Mix)",
+      "artist": "Cinthie",
+      "url": "https://music.apple.com/jp/album/dure-vie-271-cinthie-dj-mix/6843190927?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/27/7e/88277e9c-3885-ad9c-9716-419e93b93b58/69d1a97f-f2ee-4d06-8a33-4eb975679094.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "House",
+        "Music",
+        "Dance"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6844830770",
+      "title": "Dure Vie 305: Zaatar (DJ Mix)",
+      "artist": "Zaatar زَعْتَر⁩",
+      "url": "https://music.apple.com/jp/album/dure-vie-305-zaatar-dj-mix/6844830770?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/67/3b/35673b6d-0489-8126-41e0-d6174614c376/7d3c4f95-2a05-48c0-88f9-326d02a36b73.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 17,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "Techno"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6817546609",
+      "title": "First Contact - EP",
+      "artist": "Kontact",
+      "url": "https://music.apple.com/jp/album/first-contact-ep/6817546609?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/d7/17/22d717e9-040c-dd84-c330-5a9b7fcb848d/885288717747.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Metal",
+        "Music",
+        "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6817016005",
+      "title": "Hide And Seek",
+      "artist": "The Erinyes",
+      "url": "https://music.apple.com/jp/album/hide-and-seek/6817016005?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/43/f0/0a43f0f0-dd9a-2d85-ce42-15904cdaf070/820233504812.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Metal",
+        "Music",
+        "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6844714899",
+      "title": "Yacht House Summer, Vol. 2 (DJ Mix)",
+      "artist": "Party Pupils",
+      "url": "https://music.apple.com/jp/album/yacht-house-summer-vol-2-dj-mix/6844714899?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/4c/e9/fb4ce97c-632f-f4cb-b74a-9abe7029ef96/640b638b-efe3-4d22-9150-9b1fa114506d.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "House"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6831728512",
+      "title": "NO1LIVESFOREVER",
+      "artist": "Meechy Darko, Zombie Juice, 2DEAD BOYZ & Flatbush Zombies",
+      "url": "https://music.apple.com/jp/album/no1livesforever/6831728512?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/24/24/f42424b6-eaba-fb3f-9902-5874608b84f4/708208566150_cover.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6830158775",
+      "title": "Anason Radyo",
+      "artist": "Ayyuka",
+      "url": "https://music.apple.com/jp/album/anason-radyo/6830158775?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/7c/c1/5d7cc15c-8eba-8e6a-2876-76bbc43dacdf/823375575580_Cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6838718679",
       "title": "Lost Boy",
       "artist": "Ryota Kawabata",
@@ -3149,6 +3266,24 @@
         "Music",
         "African",
         "Afrobeats"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842740862",
+      "title": "Sala de MACHINA, Vol. 08: Mau Moctezuma (DJ Mix)",
+      "artist": "Mau Moctezuma",
+      "url": "https://music.apple.com/jp/album/sala-de-machina-vol-08-mau-moctezuma-dj-mix/6842740862?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/a8/66/5ca866b6-04f9-be4f-443d-ba2f4abaea47/1594b6d1-ac43-4e29-a45f-e3da0c4a7bbb.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-17",
+      "trackCount": 55,
+      "kind": "album",
+      "genres": [
+        "Contemporary Latin",
+        "Music",
+        "Latin",
+        "Dance"
       ],
       "tagline": null
     },
@@ -4009,6 +4144,39 @@
       "tagline": null
     },
     {
+      "id": "6843186863",
+      "title": "Zombie Walker - EP",
+      "artist": "Deema",
+      "url": "https://music.apple.com/jp/album/zombie-walker-ep/6843186863?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/b5/66/a9b56665-4636-8b42-4389-ec8b7b4c0017/075679542007.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-16",
+      "trackCount": 5,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop/Rap",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6845358792",
+      "title": "Apple Music Live",
+      "artist": "Burna Boy",
+      "url": "https://music.apple.com/jp/album/apple-music-live/6845358792?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/a1/18/4fa118a1-21db-9494-2ea9-b9452a6157c6/075679546494.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-16",
+      "trackCount": 30,
+      "kind": "album",
+      "genres": [
+        "Afro-fusion",
+        "Music",
+        "African"
+      ],
+      "tagline": "Exclusive Album"
+    },
+    {
       "id": "6838227684",
       "title": "The Gradation",
       "artist": "KOZ",
@@ -4376,187 +4544,6 @@
       "tagline": null
     },
     {
-      "id": "6837140051",
-      "title": "PERIOD.",
-      "artist": "IMP.",
-      "url": "https://music.apple.com/jp/album/period/6837140051?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/b2/dc/f2b2dcd7-ec4e-d9a4-227f-42f586ed6552/4570199894095.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 14,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839139363",
-      "title": "Mukiaokka",
-      "artist": "Yuma",
-      "url": "https://music.apple.com/jp/album/mukiaokka/6839139363?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/40/6d/dc406d3e-b8a0-6626-5b2f-69490565ad16/26UM1IM36069.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6845749443",
-      "title": "Sessions",
-      "artist": "Remi Wolf",
-      "url": "https://music.apple.com/jp/album/sessions/6845749443?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/c4/3c/2bc43c59-57bf-5fc1-1e3f-b3f25dc842a1/26UM1IM57592.rgb.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-14",
-      "trackCount": 3,
-      "kind": "album",
-      "genres": [
-        "Pop",
-        "Music"
-      ],
-      "tagline": "Apple Music Sessions"
-    },
-    {
-      "id": "6835894305",
-      "title": "Anomalies",
-      "artist": "Endash",
-      "url": "https://music.apple.com/jp/album/anomalies/6835894305?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/2c/42/0d2c4290-bd14-cb8f-78c7-00dd01748250/4070209017792_3000.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844390606",
-      "title": "SPACED [01]",
-      "artist": "deca joins",
-      "url": "https://music.apple.com/jp/album/spaced-01/6844390606?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/23/9e/cd239e8a-3a16-8d39-bee8-27abcfa4ae66/193017217322.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844701858",
-      "title": "Rite of Passage - EP",
-      "artist": "Chad Bogus",
-      "url": "https://music.apple.com/jp/album/rite-of-passage-ep/6844701858?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/42/1d/5f421d84-55d1-d077-e2f4-5ea06554f37c/8721741187448.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Instrumental",
-        "Music",
-        "Jazz"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844524823",
-      "title": "KOE02 - EP",
-      "artist": "Vieras . .",
-      "url": "https://music.apple.com/jp/album/koe02-ep/6844524823?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/79/2b/ae792b1c-137f-8e20-e394-519d1e36cc64/5064172890826_cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-14",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6840037840",
-      "title": "SEND IT",
-      "artist": "Polyester the Saint",
-      "url": "https://music.apple.com/jp/album/send-it/6840037840?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/9c/b7/1b9cb7d5-c065-de42-d059-624b4d4a5db3/711209821661.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-14",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836709806",
-      "title": "Immersion",
-      "artist": "Kike Pravda",
-      "url": "https://music.apple.com/jp/album/immersion/6836709806?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/c1/3b/fbc13b9b-b7c5-e05f-2c9d-ff2edebb6f66/6154318817813.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6831748619",
-      "title": "Mirassol Encounter - EP",
-      "artist": "Nait Zabes",
-      "url": "https://music.apple.com/jp/album/mirassol-encounter-ep/6831748619?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/d3/e5/30d3e5f9-092e-4c69-14c8-66261392bfcf/8718723333986.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Dance",
-        "Music",
-        "Techno"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836938968",
-      "title": "La Cage: Saison 2 (Bande originale de la série Netflix)",
-      "artist": "38ème Donne",
-      "url": "https://music.apple.com/jp/album/la-cage-saison-2-bande-originale-de-la-s%C3%A9rie-netflix/6836938968?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/9a/0a/059a0af9-857d-8a52-a46a-0ea0f384387e/711641338499.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-14",
-      "trackCount": 50,
-      "kind": "album",
-      "genres": [
-        "Original Score",
-        "Music",
-        "Soundtrack"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6841745453",
       "title": "Sala de MACHINA, Vol. 04: The Wookies (DJ Mix)",
       "artist": "The Wookies",
@@ -4709,6 +4696,23 @@
         "House",
         "Music",
         "Dance"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6845262073",
+      "title": "Hardwell at EDC Orlando 2026: Kinetic Field Stage (DJ Mix)",
+      "artist": "Hardwell",
+      "url": "https://music.apple.com/jp/album/hardwell-at-edc-orlando-2026-kinetic-field-stage-dj-mix/6845262073?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/6a/f6/526af6c5-dedd-c20d-fe40-1aed535a5463/471744bd-8c22-4c1c-995a-c0cd4acc293d.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-08",
+      "trackCount": 26,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "Electronic"
       ],
       "tagline": null
     },
