@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:00:30.894Z",
+  "generatedAt": "2026-12-22T08:00:30.393Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -2840,6 +2840,112 @@
       "tagline": null
     },
     {
+      "id": "6844861379",
+      "title": "JCM 2026, Vol. 15 (DJ Mix)",
+      "artist": "Leslie JayCee",
+      "url": "https://music.apple.com/jp/album/jcm-2026-vol-15-dj-mix/6844861379?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/df/3c/16df3c69-5246-4bab-589d-afa394ca975a/83eabb1d-ee6a-4179-a6cd-ca62b43f21ba.png/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 26,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "Electronic"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6845223735",
+      "title": "LA GALERÍA - EP",
+      "artist": "Juseph",
+      "url": "https://music.apple.com/jp/album/la-galer%C3%ADa-ep/6845223735?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/fa/19/a2fa19c1-95ec-2aa6-df3d-43440b1edc39/711641537038.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Urbano latino",
+        "Music",
+        "Latin"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6843206503",
+      "title": "Faux Poly Mix Series 006: Neida (DJ Mix)",
+      "artist": "Neida",
+      "url": "https://music.apple.com/jp/album/faux-poly-mix-series-006-neida-dj-mix/6843206503?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/6c/09/656c0977-b2d6-1fd6-a254-11cbe4a6952f/b57be2ee-41e8-498f-a4dc-28d0fb1b693d.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 22,
+      "kind": "album",
+      "genres": [
+        "Techno",
+        "Music",
+        "Dance",
+        "Electronic",
+        "Bass"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6845454665",
+      "title": "Mixmag China presents Cvalda: Palette 031 (DJ Mix)",
+      "artist": "Cvalda",
+      "url": "https://music.apple.com/jp/album/mixmag-china-presents-cvalda-palette-031-dj-mix/6845454665?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/d4/65/4cd4654a-d018-9720-26be-e3130bcf2f76/7a469819-783e-4bef-86ab-5ba713bf3f06.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-18",
+      "trackCount": 18,
+      "kind": "album",
+      "genres": [
+        "Rock",
+        "Music",
+        "Electronic",
+        "Bass"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842187929",
+      "title": "Synth Quest II & III",
+      "artist": "Various Artists",
+      "url": "https://music.apple.com/jp/album/synth-quest-ii-iii/6842187929?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/b0/c9/fbb0c9f5-9962-a3d0-0831-cfdf302b10ef/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 19,
+      "kind": "album",
+      "genres": [
+        "Electronica",
+        "Music",
+        "Electronic"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6839611032",
+      "title": "Undone - Single",
+      "artist": "Andras & Maria Minerva",
+      "url": "https://music.apple.com/jp/album/undone-single/6839611032?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/66/2d/de662db7-7767-79ac-bf00-690ebfef4c9b/4070209018041_3000.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-18",
+      "trackCount": 3,
+      "kind": "album",
+      "genres": [
+        "Electronica",
+        "Music",
+        "Electronic",
+        "Ambient"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6838718679",
       "title": "Lost Boy",
       "artist": "Ryota Kawabata",
@@ -3284,6 +3390,40 @@
         "Music",
         "Latin",
         "Dance"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6846234963",
+      "title": "Beats In Space 233: Tim Sweeney (DJ Mix)",
+      "artist": "Tim Sweeney",
+      "url": "https://music.apple.com/jp/album/beats-in-space-233-tim-sweeney-dj-mix/6846234963?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/79/9c/da799c1b-e33c-c795-cce6-c36e4e04f5db/7adffe2b-e209-4474-b393-1f774ab082a7.png/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-17",
+      "trackCount": 19,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "Electronic"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842142940",
+      "title": "PMW - Side B - unhappy",
+      "artist": "Robb Bank$",
+      "url": "https://music.apple.com/jp/album/pmw-side-b-unhappy/6842142940?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/01/ca/b801ca4e-ba08-78aa-23f0-539a58a44e9b/808391419438.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-17",
+      "trackCount": 14,
+      "kind": "album",
+      "genres": [
+        "Hip-Hop",
+        "Music",
+        "Hip-Hop/Rap"
       ],
       "tagline": null
     },
@@ -4177,89 +4317,6 @@
       "tagline": "Exclusive Album"
     },
     {
-      "id": "6838227684",
-      "title": "The Gradation",
-      "artist": "KOZ",
-      "url": "https://music.apple.com/jp/album/the-gradation/6838227684?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/be/d0/45bed019-3e92-a605-c628-63e06da85ae3/4500000104617.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6839584127",
-      "title": "LA LA LA LOVE SONGS - EP",
-      "artist": "Toshinobu Kubota",
-      "url": "https://music.apple.com/jp/album/la-la-la-love-songs-ep/6839584127?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/d9/e8/34d9e876-0bdb-0a95-dfe5-3af3f6a5c7e7/4547366871425.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "R&B/Soul",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6805646334",
-      "title": "Uncharted",
-      "artist": "Less Than Jake",
-      "url": "https://music.apple.com/jp/album/uncharted/6805646334?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/1e/8b/9a1e8be2-9780-c26c-3de0-191e231f1f4f/885288392647.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-15",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Punk",
-        "Music",
-        "Alternative"
-      ],
-      "tagline": "New Album"
-    },
-    {
-      "id": "6845737861",
-      "title": "Sessions",
-      "artist": "Love Spells",
-      "url": "https://music.apple.com/jp/album/sessions/6845737861?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/c8/e7/70c8e7cb-27d1-9d72-1bc2-d0a5e8ef3275/196875065739.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 3,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music",
-        "Indie Rock"
-      ],
-      "tagline": "Apple Music Sessions"
-    },
-    {
-      "id": "6844427279",
-      "title": "是名王菲 - EP",
-      "artist": "Faye Wong",
-      "url": "https://music.apple.com/jp/album/%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-ep/6844427279?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Mandopop",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6841239010",
       "title": "NYE 2027 (DJ Mix)",
       "artist": "Daphni",
@@ -4463,88 +4520,6 @@
       "tagline": "Exclusive DJ Mix"
     },
     {
-      "id": "6842731852",
-      "title": "Tem Que Haver Mais",
-      "artist": "Aline Barros",
-      "url": "https://music.apple.com/jp/album/tem-que-haver-mais/6842731852?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/87/65/3a8765b6-614e-68a9-fac7-c4d860d4db44/1200220590957.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Christian",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841572506",
-      "title": "art_eries",
-      "artist": "Grabek",
-      "url": "https://music.apple.com/jp/album/art-eries/6841572506?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/89/25/bf892592-4b07-0a1b-298a-2d0f09920a3c/5905802845345.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Ambient",
-        "Music",
-        "Electronic"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841050954",
-      "title": "Running from the Light - Single",
-      "artist": "Bronx7",
-      "url": "https://music.apple.com/jp/album/running-from-the-light-single/6841050954?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/59/fb/5f59fb4b-7b70-c1da-addf-a62e8baf1e00/5905802845215.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 1,
-      "kind": "single",
-      "genres": [
-        "Electronic",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6843121839",
-      "title": "Running & Supa Cheeks - Single",
-      "artist": "Omaar",
-      "url": "https://music.apple.com/jp/album/running-supa-cheeks-single/6843121839?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/20/41/d6204114-1f08-194e-143c-4b18581d9af3/840200582049_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-15",
-      "trackCount": 2,
-      "kind": "album",
-      "genres": [
-        "Electronic",
-        "Music",
-        "Dance"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842138877",
-      "title": "terradeninguem.com - EP",
-      "artist": "Racionais MC's",
-      "url": "https://music.apple.com/jp/album/terradeninguem-com-ep/6842138877?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/e2/d1/ede2d1b0-89c3-85d7-4981-58f8a8f44b9c/0.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-15",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6841745453",
       "title": "Sala de MACHINA, Vol. 04: The Wookies (DJ Mix)",
       "artist": "The Wookies",
@@ -4574,6 +4549,23 @@
       "genres": [
         "Dance",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6845901072",
+      "title": "Max Styler at Nu Moda San Diego, Nov 28, 2026 (DJ Mix)",
+      "artist": "Max Styler",
+      "url": "https://music.apple.com/jp/album/max-styler-at-nu-moda-san-diego-nov-28-2026-dj-mix/6845901072?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/15/df/b415dfa3-f7e3-0199-8b4f-4e561433b033/d7e8b1aa-48fe-4b72-a24c-1e96e1bd01ad.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-11-28",
+      "trackCount": 45,
+      "kind": "album",
+      "genres": [
+        "Dance",
+        "Music",
+        "House"
       ],
       "tagline": null
     },
@@ -4989,6 +4981,23 @@
         "Dance",
         "Music",
         "House"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6841731932",
+      "title": "DJ Rush at Kappa FuturFestival 2025 (DJ Mix)",
+      "artist": "DJ Rush",
+      "url": "https://music.apple.com/jp/album/dj-rush-at-kappa-futurfestival-2025-dj-mix/6841731932?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/89/8b/20898b39-5ef8-6ac6-6096-cb66349f3ebd/c0e260aa-7ecf-4bbc-9b64-21479dd5882c.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-07-05",
+      "trackCount": 26,
+      "kind": "album",
+      "genres": [
+        "Techno",
+        "Music",
+        "Dance"
       ],
       "tagline": null
     },
