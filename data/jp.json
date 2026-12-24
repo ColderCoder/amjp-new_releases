@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:00:32.350Z",
+  "generatedAt": "2026-12-24T23:00:30.723Z",
   "source": "https://music.apple.com/jp/room/6848867264?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6848867264?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,7 +8,7 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 179,
+  "itemCount": 180,
   "items": [
     {
       "id": "6824900438",
@@ -192,6 +192,23 @@
       "genres": [
         "R&B/Soul",
         "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6832519088",
+      "title": "CODE NOIR",
+      "artist": "Gazo & Freeze Corleone",
+      "url": "https://music.apple.com/jp/album/code-noir/6832519088?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-25",
+      "trackCount": 10,
+      "kind": "album",
+      "genres": [
+        "Rap",
+        "Music",
+        "Hip-Hop/Rap"
       ],
       "tagline": null
     },
