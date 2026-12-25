@@ -1,12 +1,11 @@
 {
   "version": 1,
   "catalogItemLimit": 300,
-  "contentHash": "c68840d68d29c82a4ee351052a1c6b6623b7693abb074d4cc5d154bc24ecab1b",
-  "contentUpdatedAt": "2026-12-25T00:00:30.523Z",
-  "lastPublishedAt": "2026-12-25T00:00:30.523Z",
+  "contentHash": "06b63d87f7579cce972fbd619a5525189cc563cb15c1dffeb4dd903c52fcde09",
+  "contentUpdatedAt": "2026-12-25T04:00:31.367Z",
+  "lastPublishedAt": "2026-12-25T04:00:31.367Z",
   "channelId": "-1003991834153",
   "knownItemIds": [
-    "6838623055",
     "6822615438",
     "6826084848",
     "6839028204",
@@ -346,6 +345,7 @@
     "6841774877",
     "6850558587",
     "6842391802",
+    "6850388816",
     "6841062627",
     "6847776462",
     "6847837877",
@@ -1009,5 +1009,7 @@
     "6824900438",
     "6832519088"
   ],
-  "pendingTelegramItemIds": []
+  "pendingTelegramItemIds": [
+    "6850388816"
+  ]
 }
