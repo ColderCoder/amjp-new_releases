@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:00:31.367Z",
+  "generatedAt": "2026-12-25T05:00:30.588Z",
   "source": "https://music.apple.com/jp/room/6851889663?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6851889663?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,7 +8,7 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 172,
+  "itemCount": 173,
   "items": [
     {
       "id": "6824900438",
@@ -219,6 +219,22 @@
       "explicit": false,
       "releaseDate": "2026-12-25",
       "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6848901461",
+      "title": "P-Valley: Episode 5 (Music From the Original TV Series) - EP",
+      "artist": "P-Valley",
+      "url": "https://music.apple.com/jp/album/p-valley-episode-5-music-from-the-original-tv-series-ep/6848901461?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/8d/2d/258d2d67-4914-5a24-0ef3-839695a6e0ec/093624810414.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-25",
+      "trackCount": 4,
       "kind": "album",
       "genres": [
         "Soundtrack",
