@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:00:31.062Z",
+  "generatedAt": "2026-12-27T08:00:31.333Z",
   "source": "https://music.apple.com/jp/room/6851889663?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6851889663?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,7 +8,7 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 138,
+  "itemCount": 134,
   "items": [
     {
       "id": "6824900438",
@@ -2172,72 +2172,6 @@
         "Alternative Rap",
         "Music",
         "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842360819",
-      "title": "Rapstar 2026 Rapstar Camp",
-      "artist": "Various Artists",
-      "url": "https://music.apple.com/jp/album/rapstar-2026-rapstar-camp/6842360819?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/4c/97/c64c9790-7623-90c1-9b93-afee237275e9/4550797230808_cover.png/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-20",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841306139",
-      "title": "VERTEX FORCE Original Soundtrack Vol.3",
-      "artist": "NOBUAKI NOBUSAWA",
-      "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-vol-3/6841306139?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/63/86/2563866b-83ea-b49c-bc1e-e811d765d59a/4534530167378.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-20",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Anime",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6837435313",
-      "title": "The Gilded Age: Season 4 (Soundtrack from the HBO® Original Series)",
-      "artist": "Harry Gregson-Williams & Rupert Gregson-Williams",
-      "url": "https://music.apple.com/jp/album/the-gilded-age-season-4-soundtrack-from-the-hbo/6837435313?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/37/3a/a8373ad7-0c3f-e51f-2a66-5a9187a1e229/794043230820.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-20",
-      "trackCount": 29,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music",
-        "Pop"
-      ],
-      "tagline": "New Soundtrack"
-    },
-    {
-      "id": "6850182010",
-      "title": "独白 - EP",
-      "artist": "Yichun Shan",
-      "url": "https://music.apple.com/jp/album/%E7%8B%AC%E7%99%BD-ep/6850182010?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/a4/53/08a453a8-ffd6-266e-2531-0414b22e853c/196875121268.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-20",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Mandopop",
-        "Music",
-        "Pop"
       ],
       "tagline": null
     },
