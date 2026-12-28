@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:00:31.124Z",
+  "generatedAt": "2026-12-28T08:00:30.526Z",
   "source": "https://music.apple.com/jp/room/6851889663?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6851889663?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,7 +8,7 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 136,
+  "itemCount": 128,
   "items": [
     {
       "id": "6824900438",
@@ -2073,138 +2073,6 @@
         "Mandopop",
         "Music",
         "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842926845",
-      "title": "REBON / BUGS LIFE / DIGITAL GIRL (Deluxe)",
-      "artist": "Number_i",
-      "url": "https://music.apple.com/jp/album/rebon-bugs-life-digital-girl-deluxe/6842926845?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/b4/3c/26b43cfe-8ee3-8c9f-3949-d600ff4c1f78/1200220588107.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-21",
-      "trackCount": 7,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6840844245",
-      "title": "STAY GOLD - EP",
-      "artist": "KENT AYUSTE",
-      "url": "https://music.apple.com/jp/album/stay-gold-ep/6840844245?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/3e/b9/953eb94c-cfe8-5b09-d83a-3139ad49502d/4500000104747.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-21",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6845382464",
-      "title": "MY FIRST KENTY CHO KYUN! PLAYLIST 2026",
-      "artist": "Kento Nakajima",
-      "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%82%B1%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC-%E8%B6%85-%E3%82%AD%E3%83%A5%E3%83%B3-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%882026/6845382464?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/c4/b8/24c4b898-e544-d507-6b6a-94574c5011ae/4547366873078.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-21",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6845341232",
-      "title": "ALL IN - EP",
-      "artist": "ITZY",
-      "url": "https://music.apple.com/jp/album/all-in-ep/6845341232?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/41/4e/53414e8a-9d5f-bc87-f0a9-715b2cc5ed88/1200220613229.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-21",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "K-Pop",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6845700015",
-      "title": "To Die For Love (Original Soundtrack)",
-      "artist": "Barlow & Bear",
-      "url": "https://music.apple.com/jp/album/to-die-for-love-original-soundtrack/6845700015?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/4a/87/dd4a8752-325d-60d6-4cb3-2d9164347286/075679541864.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-21",
-      "trackCount": 16,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music",
-        "Musicals"
-      ],
-      "tagline": "New Soundtrack"
-    },
-    {
-      "id": "6842497634",
-      "title": "Le Noël sans fin de la famille Berger (Bande originale du téléfilm)",
-      "artist": "Sébastien Baret",
-      "url": "https://music.apple.com/jp/album/le-no%C3%ABl-sans-fin-de-la-famille-berger-bande/6842497634?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/53/02/b95302de-36a2-3237-e704-77671cd1509c/3663729490377_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-21",
-      "trackCount": 25,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842828787",
-      "title": "Bora Viver (Ao Vivo)",
-      "artist": "Fiduma e Jeca & Léo & Raphael",
-      "url": "https://music.apple.com/jp/album/bora-viver-ao-vivo/6842828787?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/7d/7c/157d7cc0-7968-7865-b59b-18371491b3c8/0.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-21",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Sertanejo",
-        "Music",
-        "Brazilian"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6845620282",
-      "title": "_US - EP",
-      "artist": "Kamau & Late 4 Dinner",
-      "url": "https://music.apple.com/jp/album/us-ep/6845620282?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/1a/ba/471aba1a-e705-657d-f6ee-b22b6d54f5d8/717400058820_cover.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-21",
-      "trackCount": 5,
-      "kind": "album",
-      "genres": [
-        "Alternative Rap",
-        "Music",
-        "Hip-Hop/Rap"
       ],
       "tagline": null
     },
