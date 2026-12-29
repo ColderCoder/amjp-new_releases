@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:00:30.404Z",
+  "generatedAt": "2026-12-29T08:00:30.837Z",
   "source": "https://music.apple.com/jp/room/6851889663?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6851889663?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,7 +8,7 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 129,
+  "itemCount": 121,
   "items": [
     {
       "id": "6824900438",
@@ -1952,143 +1952,6 @@
         "Brazilian",
         "Music",
         "Pagode"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841765654",
-      "title": "What a Life - EP",
-      "artist": "Y2",
-      "url": "https://music.apple.com/jp/album/what-a-life-ep/6841765654?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/52/78/85527837-3924-a39b-b3c5-a4c57cef1cb7/4550797182312_cover.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-22",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music",
-        "R&B/Soul"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6843088081",
-      "title": "2 Loyal 2 Fold",
-      "artist": "Cardo 2 Loyal",
-      "url": "https://music.apple.com/jp/album/2-loyal-2-fold/6843088081?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/7f/0e/167f0edd-3598-743c-7980-cd0b20656ff2/808391419803.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-22",
-      "trackCount": 25,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6846223513",
-      "title": "Load Trip",
-      "artist": "Bani",
-      "url": "https://music.apple.com/jp/album/load-trip/6846223513?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/3d/64/f53d64f8-1ee6-c961-5b64-b3c2d6d1d8ba/196875086376.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-22",
-      "trackCount": 17,
-      "kind": "album",
-      "genres": [
-        "Rap",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6846848393",
-      "title": "The Four Commandments of Captain Swag - EP",
-      "artist": "Captain Swag",
-      "url": "https://music.apple.com/jp/album/the-four-commandments-of-captain-swag-ep/6846848393?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/f3/b2/c1f3b2b7-b765-4a02-2ecd-7a862dea2fdb/808391421295.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-22",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop",
-        "Music",
-        "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6834395803",
-      "title": "False Colors",
-      "artist": "Dead Reckoning",
-      "url": "https://music.apple.com/jp/album/false-colors/6834395803?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/8e/a7/948ea76b-8db9-f013-6ad2-6afa7eff6908/1666562.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-22",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock",
-        "Hard Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844681689",
-      "title": "Eterno Invierno, Vol. 2",
-      "artist": "Onemillionkisses",
-      "url": "https://music.apple.com/jp/album/eterno-invierno-vol-2/6844681689?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/37/ed/5437ed82-e42d-c146-baa9-5965d6245d3f/711641495369.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-22",
-      "trackCount": 14,
-      "kind": "album",
-      "genres": [
-        "Urbano latino",
-        "Music",
-        "Latin"
-      ],
-      "tagline": "New Release"
-    },
-    {
-      "id": "6842391930",
-      "title": "You",
-      "artist": "A-Lin",
-      "url": "https://music.apple.com/jp/album/you/6842391930?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/5d/a3/775da335-6e92-09be-be4a-fdd3321ee341/196875041818.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-22",
-      "trackCount": 9,
-      "kind": "album",
-      "genres": [
-        "Mandopop",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6848078346",
-      "title": "BZARCO",
-      "artist": "BZARCO",
-      "url": "https://music.apple.com/jp/album/bzarco/6848078346?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/59/9a/88599a77-b41a-d4d9-d2c8-a05318c28902/26UM1IM57710.rgb.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-22",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "Mandopop",
-        "Music",
-        "Pop"
       ],
       "tagline": null
     },
