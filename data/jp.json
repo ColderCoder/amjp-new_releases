@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:00:30.822Z",
+  "generatedAt": "2026-12-31T19:00:33.363Z",
   "source": "https://music.apple.com/jp/room/6851889663?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6851889663?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,8 +8,42 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 41,
+  "itemCount": 47,
   "items": [
+    {
+      "id": "6842156436",
+      "title": "I Carry The Light Of A New Day - EP",
+      "artist": "Dream Unending",
+      "url": "https://music.apple.com/jp/album/i-carry-the-light-of-a-new-day-ep/6842156436?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/e0/ff/45e0ff9d-4da5-4dee-0476-e30a12c980ce/810079502738.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2027-01-01",
+      "trackCount": 2,
+      "kind": "album",
+      "genres": [
+        "Death Metal/Black Metal",
+        "Music",
+        "Rock"
+      ],
+      "tagline": "New EP"
+    },
+    {
+      "id": "6808634880",
+      "title": "Das Herz ist schwer",
+      "artist": "Callejon",
+      "url": "https://music.apple.com/jp/album/das-herz-ist-schwer/6808634880?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/09/39/fb0939e8-6e8e-5ea2-7bbe-ceb3787451b8/885288118735.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2027-01-01",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Metal",
+        "Music",
+        "Rock"
+      ],
+      "tagline": null
+    },
     {
       "id": "6847012909",
       "title": "Ancient Sin - EP",
@@ -24,6 +58,40 @@
         "Metal",
         "Music",
         "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842847441",
+      "title": "Half Moon (Deluxe)",
+      "artist": "Maggie Rose",
+      "url": "https://music.apple.com/jp/album/half-moon-deluxe/6842847441?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/6d/1b/266d1bb7-e1cf-098d-7bee-eb5a64967c40/823375641285_Cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2027-01-01",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Americana",
+        "Music",
+        "Country"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6847681128",
+      "title": "Cómo perderlo todo (Banda sonora de la serie de Netflix)",
+      "artist": "Santiago Uribe, Juan Felipe Uribe, Runa & paccino",
+      "url": "https://music.apple.com/jp/album/c%C3%B3mo-perderlo-todo-banda-sonora-de-la-serie-de-netflix/6847681128?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/14/f4/d314f47c-385c-4c34-dee4-6af928d5c1b8/810236331287.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2027-01-01",
+      "trackCount": 28,
+      "kind": "album",
+      "genres": [
+        "Original Score",
+        "Music",
+        "Soundtrack"
       ],
       "tagline": null
     },
@@ -75,40 +143,6 @@
         "Hip-Hop",
         "Music",
         "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842156436",
-      "title": "I Carry The Light Of A New Day - EP",
-      "artist": "Dream Unending",
-      "url": "https://music.apple.com/jp/album/i-carry-the-light-of-a-new-day-ep/6842156436?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/e0/ff/45e0ff9d-4da5-4dee-0476-e30a12c980ce/810079502738.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2027-01-01",
-      "trackCount": 2,
-      "kind": "album",
-      "genres": [
-        "Death Metal/Black Metal",
-        "Music",
-        "Rock"
-      ],
-      "tagline": "New EP"
-    },
-    {
-      "id": "6808634880",
-      "title": "Das Herz ist schwer",
-      "artist": "Callejon",
-      "url": "https://music.apple.com/jp/album/das-herz-ist-schwer/6808634880?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/09/39/fb0939e8-6e8e-5ea2-7bbe-ceb3787451b8/885288118735.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2027-01-01",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock"
       ],
       "tagline": null
     },
@@ -193,23 +227,6 @@
         "Hip-Hop",
         "Music",
         "Hip-Hop/Rap"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842847441",
-      "title": "Half Moon (Deluxe)",
-      "artist": "Maggie Rose",
-      "url": "https://music.apple.com/jp/album/half-moon-deluxe/6842847441?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/6d/1b/266d1bb7-e1cf-098d-7bee-eb5a64967c40/823375641285_Cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2027-01-01",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "Americana",
-        "Music",
-        "Country"
       ],
       "tagline": null
     },
@@ -301,6 +318,22 @@
       "tagline": "New DJ Mix"
     },
     {
+      "id": "6845629717",
+      "title": "i just want next year to be better",
+      "artist": "bby",
+      "url": "https://music.apple.com/jp/album/i-just-want-next-year-to-be-better/6845629717?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/f2/02/47f20232-121a-81f0-feb4-90cfa7fe849b/711641439110.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-30",
+      "trackCount": 8,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music"
+      ],
+      "tagline": null
+    },
+    {
       "id": "6849448723",
       "title": "03",
       "artist": "Gareth.T",
@@ -318,18 +351,19 @@
       "tagline": null
     },
     {
-      "id": "6845629717",
-      "title": "i just want next year to be better",
-      "artist": "bby",
-      "url": "https://music.apple.com/jp/album/i-just-want-next-year-to-be-better/6845629717?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/f2/02/47f20232-121a-81f0-feb4-90cfa7fe849b/711641439110.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-30",
-      "trackCount": 8,
+      "id": "6844221174",
+      "title": "Burn Brightly - EP",
+      "artist": "Candle",
+      "url": "https://music.apple.com/jp/album/burn-brightly-ep/6844221174?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/38/2d/a7382dcb-8734-3615-24c0-10e43717507e/131656.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-29",
+      "trackCount": 4,
       "kind": "album",
       "genres": [
-        "Alternative",
-        "Music"
+        "Indie Rock",
+        "Music",
+        "Alternative"
       ],
       "tagline": null
     },
@@ -397,23 +431,6 @@
       "genres": [
         "Pop",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844221174",
-      "title": "Burn Brightly - EP",
-      "artist": "Candle",
-      "url": "https://music.apple.com/jp/album/burn-brightly-ep/6844221174?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/38/2d/a7382dcb-8734-3615-24c0-10e43717507e/131656.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-29",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Indie Rock",
-        "Music",
-        "Alternative"
       ],
       "tagline": null
     },
@@ -645,6 +662,92 @@
         "Metal",
         "Music",
         "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6802261205",
+      "title": "Wild Hunt",
+      "artist": "Manntra",
+      "url": "https://music.apple.com/jp/album/wild-hunt/6802261205?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/b4/a7/e4b4a707-87ec-02ca-5567-40c4368846c8/810185195510.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-25",
+      "trackCount": 11,
+      "kind": "album",
+      "genres": [
+        "Metal",
+        "Music",
+        "Rock"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6806984193",
+      "title": "May the Sky Be the Limit - EP",
+      "artist": "A SOMBER FUNERAL",
+      "url": "https://music.apple.com/jp/album/may-the-sky-be-the-limit-ep/6806984193?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/3e/11/d73e118f-f755-7dc8-7f90-6926fab552a5/cover.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-25",
+      "trackCount": 4,
+      "kind": "album",
+      "genres": [
+        "Metal",
+        "Music",
+        "Rock",
+        "Death Metal/Black Metal"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6828405505",
+      "title": "PSYCHOLOGICALLY RAPED",
+      "artist": "Misanthropik Torment",
+      "url": "https://music.apple.com/jp/album/psychologically-raped/6828405505?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/1a/00/021a00b1-7c4e-5088-a168-4d7e34ea54d2/490508.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2026-12-25",
+      "trackCount": 13,
+      "kind": "album",
+      "genres": [
+        "Alternative",
+        "Music",
+        "Rock",
+        "Metal"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6845149274",
+      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\") - Single",
+      "artist": "Hans Zimmer, Kara Talve & Anže Rozman",
+      "url": "https://music.apple.com/jp/album/the-boy-who-lived-from-harry-potter-and/6845149274?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/6d/ec/406dec86-720d-d2d3-61e5-db5ac05adc64/794043229725.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-25",
+      "trackCount": 1,
+      "kind": "single",
+      "genres": [
+        "Soundtrack",
+        "Music",
+        "Pop"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6836231693",
+      "title": "Halcyon Daze (Original Motion Picture Soundtrack)",
+      "artist": "Jonathan Beachy",
+      "url": "https://music.apple.com/jp/album/halcyon-daze-original-motion-picture-soundtrack/6836231693?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/40/5e/23405e7f-eec3-aca8-1899-0f4a1ce4cd4b/artwork.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-25",
+      "trackCount": 27,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
       ],
       "tagline": null
     },
