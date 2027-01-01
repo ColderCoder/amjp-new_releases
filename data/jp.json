@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:00:30.428Z",
+  "generatedAt": "2027-01-01T08:00:31.863Z",
   "source": "https://music.apple.com/jp/room/6854868660?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6854868660?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,7 +8,7 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 39,
+  "itemCount": 30,
   "items": [
     {
       "id": "6850382052",
@@ -512,160 +512,6 @@
       "genres": [
         "Hip-Hop/Rap",
         "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6802261205",
-      "title": "Wild Hunt",
-      "artist": "Manntra",
-      "url": "https://music.apple.com/jp/album/wild-hunt/6802261205?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/b4/a7/e4b4a707-87ec-02ca-5567-40c4368846c8/810185195510.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6806984193",
-      "title": "May the Sky Be the Limit - EP",
-      "artist": "A SOMBER FUNERAL",
-      "url": "https://music.apple.com/jp/album/may-the-sky-be-the-limit-ep/6806984193?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/3e/11/d73e118f-f755-7dc8-7f90-6926fab552a5/cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock",
-        "Death Metal/Black Metal"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6828405505",
-      "title": "PSYCHOLOGICALLY RAPED",
-      "artist": "Misanthropik Torment",
-      "url": "https://music.apple.com/jp/album/psychologically-raped/6828405505?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/1a/00/021a00b1-7c4e-5088-a168-4d7e34ea54d2/490508.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-25",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "Alternative",
-        "Music",
-        "Rock",
-        "Metal"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842391802",
-      "title": "Kick Down the WWWall (Live in Tokyo 2026)",
-      "artist": "ASTERISM",
-      "url": "https://music.apple.com/jp/album/kick-down-the-wwwall-live-in-tokyo-2026/6842391802?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/97/8a/3b978ae2-8793-8197-37da-8445af1345a2/4547366840063.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6845149274",
-      "title": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\") - Single",
-      "artist": "Hans Zimmer, Kara Talve & Anže Rozman",
-      "url": "https://music.apple.com/jp/album/the-boy-who-lived-from-harry-potter-and/6845149274?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/6d/ec/406dec86-720d-d2d3-61e5-db5ac05adc64/794043229725.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 1,
-      "kind": "single",
-      "genres": [
-        "Soundtrack",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6836231693",
-      "title": "Halcyon Daze (Original Motion Picture Soundtrack)",
-      "artist": "Jonathan Beachy",
-      "url": "https://music.apple.com/jp/album/halcyon-daze-original-motion-picture-soundtrack/6836231693?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/40/5e/23405e7f-eec3-aca8-1899-0f4a1ce4cd4b/artwork.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 27,
-      "kind": "album",
-      "genres": [
-        "Soundtrack",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6849448454",
-      "title": "Puras Mías. Las Que Faltaron (En Vivo)",
-      "artist": "Bobby Pulido",
-      "url": "https://music.apple.com/jp/album/puras-m%C3%ADas-las-que-faltaron-en-vivo/6849448454?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/01/12/5801122e-fa95-6233-5bbb-9b1bc7019a89/26UM1IM60189.rgb.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 13,
-      "kind": "album",
-      "genres": [
-        "Música Mexicana",
-        "Music",
-        "Latin"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844822479",
-      "title": "Locked In Time",
-      "artist": "Patti蔡宥綺",
-      "url": "https://music.apple.com/jp/album/%E5%A7%8B%E7%B5%82%E5%B9%B4%E8%BC%95/6844822479?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/c5/b8/d3c5b841-1080-afff-b5f6-ae8fe03019d9/4710149728531_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Mandopop",
-        "Music",
-        "Pop"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6850646370",
-      "title": "HELP - EP",
-      "artist": "Canfree",
-      "url": "https://music.apple.com/jp/album/%E6%95%91%E5%91%BD-ep/6850646370?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/55/ac/8155ac1e-0f2c-8a7e-f5a1-d724fbc0f881/4711499358874.jpg/632x632bb.jpg",
-      "explicit": true,
-      "releaseDate": "2026-12-25",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Chinese Hip-Hop",
-        "Music",
-        "Hip-Hop/Rap"
       ],
       "tagline": null
     }
