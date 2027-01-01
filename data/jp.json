@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T19:00:33.363Z",
-  "source": "https://music.apple.com/jp/room/6851889663?l=en-US",
-  "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6851889663?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
+  "generatedAt": "2027-01-01T00:00:30.761Z",
+  "source": "https://music.apple.com/jp/room/6854868660?l=en-US",
+  "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6854868660?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
-  "roomId": "6851889663",
+  "roomId": "6854868660",
   "roomDiscoverySource": "grouping-api",
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 47,
+  "itemCount": 38,
   "items": [
     {
       "id": "6842156436",
@@ -500,172 +500,6 @@
       "tagline": null
     },
     {
-      "id": "6842015832",
-      "title": "Synapusyu Song Collection 8",
-      "artist": "Various Artists",
-      "url": "https://music.apple.com/jp/album/synapusyu-song-collection-8/6842015832?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/6f/a8/c26fa8ca-5b5c-c487-295f-7d1b4c737da4/4550797218660_cover.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Children's Music",
-        "Music",
-        "Soundtrack"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6844833473",
-      "title": "The Weight of a Feather",
-      "artist": "Sugar Candy",
-      "url": "https://music.apple.com/jp/album/the-weight-of-a-feather/6844833473?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/db/20/bbdb204f-bf07-45af-65f9-4b6f87fc63fd/SCDD-1864.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 10,
-      "kind": "album",
-      "genres": [
-        "Worldwide",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6843967183",
-      "title": "Almost Remembering",
-      "artist": "Yuka Nagase",
-      "url": "https://music.apple.com/jp/album/almost-remembering/6843967183?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/ba/65/61ba6512-00fc-ed44-ad11-5d6d859ecb50/4550797393237_cover.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 11,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music",
-        "Alternative"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6845293008",
-      "title": "Yumi Matsuzawa Kidousenkan Nadesico 30th Anniversary Cover Selection",
-      "artist": "Yumi Matsuzawa",
-      "url": "https://music.apple.com/jp/album/yumi-matsuzawa-kidousenkan-nadesico-30th-anniversary/6845293008?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/03/26/a40326f8-3ace-2476-0311-70acc3373343/NOPA-9057.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music",
-        "Anime"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841359977",
-      "title": "PAST MADE ME - EP",
-      "artist": "Akadaruma & Housai Beats",
-      "url": "https://music.apple.com/jp/album/past-made-me-ep/6841359977?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/18/16/a618168c-4e32-3fce-c406-35d61e6b27a0/bigup14676513.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 6,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841761473",
-      "title": "anaguma / REIMEI SESSION - EP",
-      "artist": "Anaguma & REIMEI SESSION",
-      "url": "https://music.apple.com/jp/album/anaguma-reimei-session-ep/6841761473?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/89/57/a089576a-e945-bb15-a4a7-a094fbad996d/4525853914398.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Rock",
-        "Music",
-        "R&B/Soul"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6846778562",
-      "title": "Stillness in Motion - EP",
-      "artist": "Tevral",
-      "url": "https://music.apple.com/jp/album/stillness-in-motion-ep/6846778562?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/38/11/5a381156-e445-07f2-a746-f943a93132b4/12th_EP_Stillness_in_Motion_jacket.png/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 4,
-      "kind": "album",
-      "genres": [
-        "Hip-Hop/Rap",
-        "Music",
-        "Instrumental"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6841774877",
-      "title": "FanTastic Anthem",
-      "artist": "Nakayama Fumika",
-      "url": "https://music.apple.com/jp/album/fantastic-anthem/6841774877?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/22/9c/dc229c3a-5e82-10da-a87e-10dfc2dd86e5/4526180775560.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 8,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6850558587",
-      "title": "Beyond the Sea : Live at FREE TIDE (Kanadevia Hall)",
-      "artist": "Yo-Sea",
-      "url": "https://music.apple.com/jp/album/beyond-the-sea-live-at-free-tide-kanadevia-hall/6850558587?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/a2/f8/daa2f87f-7c83-658c-dbb4-a9d8fff5488a/4547366877977.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 20,
-      "kind": "album",
-      "genres": [
-        "J-Pop",
-        "Music"
-      ],
-      "tagline": null
-    },
-    {
-      "id": "6842391802",
-      "title": "Kick Down the WWWall (Live in Tokyo 2026)",
-      "artist": "ASTERISM",
-      "url": "https://music.apple.com/jp/album/kick-down-the-wwwall-live-in-tokyo-2026/6842391802?l=en-US",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/97/8a/3b978ae2-8793-8197-37da-8445af1345a2/4547366840063.jpg/632x632bb.jpg",
-      "explicit": false,
-      "releaseDate": "2026-12-25",
-      "trackCount": 12,
-      "kind": "album",
-      "genres": [
-        "Metal",
-        "Music",
-        "Rock"
-      ],
-      "tagline": null
-    },
-    {
       "id": "6802261205",
       "title": "Wild Hunt",
       "artist": "Manntra",
@@ -715,6 +549,23 @@
         "Music",
         "Rock",
         "Metal"
+      ],
+      "tagline": null
+    },
+    {
+      "id": "6842391802",
+      "title": "Kick Down the WWWall (Live in Tokyo 2026)",
+      "artist": "ASTERISM",
+      "url": "https://music.apple.com/jp/album/kick-down-the-wwwall-live-in-tokyo-2026/6842391802?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/97/8a/3b978ae2-8793-8197-37da-8445af1345a2/4547366840063.jpg/632x632bb.jpg",
+      "explicit": false,
+      "releaseDate": "2026-12-25",
+      "trackCount": 12,
+      "kind": "album",
+      "genres": [
+        "Metal",
+        "Music",
+        "Rock"
       ],
       "tagline": null
     },
