@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:00:30.761Z",
+  "generatedAt": "2027-01-01T05:00:30.428Z",
   "source": "https://music.apple.com/jp/room/6854868660?l=en-US",
   "apiSource": "https://amp-api.music.apple.com/v1/editorial/jp/rooms/6854868660?l=en-US&art%5Burl%5D=f&format%5Bresources%5D=map&limit%5Bcontents%5D=300&platform=web",
   "storefront": "jp",
@@ -8,8 +8,24 @@
   "roomDiscoveryUrl": "https://amp-api.music.apple.com/v1/editorial/jp/groupings?name=music&l=en-US&format%5Bresources%5D=map&platform=web&tabs=nonsubscriber&omit%5Bresource%3Aartists%5D=autos&relate%5Bsongs%5D=albums&include%5Balbums%5D=artists&include%5Bsongs%5D=artists&include%5Bmusic-videos%5D=artists&include%5Bstations%5D=events%2Cradio-show&extend%5Bstation-events%5D=editorialVideo&fields%5Bartists%5D=name%2Curl%2Cartwork%2CeditorialArtwork%2CgenreNames%2CplainEditorialNotes&fields%5Balbums%5D=artistName%2CartistUrl%2Cartwork%2CcontentRating%2CeditorialArtwork%2CplainEditorialNotes%2Cname%2CplayParams%2CreleaseDate%2Curl%2CtrackCount&art%5Burl%5D=f&extend=editorialArtwork&extend=artistUrl&extend=plainEditorialNotes",
   "sectionTitle": "New This Week",
   "requestedSectionTitle": "New This Week",
-  "itemCount": 38,
+  "itemCount": 39,
   "items": [
+    {
+      "id": "6850382052",
+      "title": "P-Valley: Episode 6 (Music From the Original TV Series) - EP",
+      "artist": "P-Valley",
+      "url": "https://music.apple.com/jp/album/p-valley-episode-6-music-from-the-original-tv-series-ep/6850382052?l=en-US",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/cf/20/96cf2011-c8eb-cfc4-dac9-520e6c23eec3/093624810407.jpg/632x632bb.jpg",
+      "explicit": true,
+      "releaseDate": "2027-01-01",
+      "trackCount": 6,
+      "kind": "album",
+      "genres": [
+        "Soundtrack",
+        "Music"
+      ],
+      "tagline": null
+    },
     {
       "id": "6842156436",
       "title": "I Carry The Light Of A New Day - EP",
